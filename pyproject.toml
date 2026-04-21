@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fluidft"
+version = "0.1.0"
+description = "Fluid Resilience: a grammar-driven fault-tolerance framework for distributed PyTorch training."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Bill Qian"}]
+license = {text = "MIT"}
+dependencies = [
+    "torch>=2.4",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+detector = [
+    # NVRx is imported lazily; install nvidia-resiliency-ext separately if you want
+    # heartbeat / straggler detection.
+]
+test = [
+    "pytest>=7",
+    "pytest-timeout",
+]
+
+[tool.setuptools.packages.find]
+include = ["fluidft*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]

@@ -1,0 +1,254 @@
+--- a/torch/distributed/tensor/_redistribute.py
++++ b/torch/distributed/tensor/_redistribute.py
+@@ -1444,6 +1444,237 @@ def _gen_transform_infos(
+     )
+ 
+ 
++# --- fluidft bridge-PG provider ---------------------------------------------
++# fluidft installs a callable here at import time. The callable returns a
++# `(bridge_pg, publisher_global_rank)` tuple or `None` when no bridge PG is
++# active. We keep the indirection so that the patched _redistribute.py does
++# not import fluidft eagerly (avoiding an import cycle when torch is loaded
++# before fluidft).
++_fluidft_bridge_pg_provider = None  # type: ignore[var-annotated]
++
++
++def _fluidft_get_bridge_pg():
++    if _fluidft_bridge_pg_provider is None:
++        return None
++    return _fluidft_bridge_pg_provider()
++
++
++def _fluidft_cross_mesh_redistribute(
++    local_tensor: torch.Tensor,
++    current_spec: DTensorSpec,
++    target_spec: DTensorSpec,
++    *,
++    async_op: bool = False,
++) -> torch.Tensor:
++    """Cross-mesh redistribute supporting the shrink subcase (target ⊆ source).
++
++    Algorithm:
++      1. allgather `local_tensor` along every Shard dim of `current_spec` over
++         the current mesh to materialize the full logical tensor on each
++         participating rank. Replicated dims contribute no data movement;
++         Partial dims are first reduced.
++      2. If this rank is in `target_spec.mesh`, slice the full tensor down to
++         the per-rank shard implied by `target_spec.placements` and the rank's
++         position in the target mesh. Otherwise return an empty tensor of
++         the same dtype/device (the rank is being dropped).
++
++    This is correct for any cross-mesh transfer where every rank in
++    `target_spec.mesh` is also in `current_spec.mesh`. It costs one allgather
++    on the source mesh and zero collectives on the target mesh -- equivalent
++    to `full_tensor() + distribute_tensor()` but keeping the data on-device.
++
++    The fully general case (Grow: target has ranks not in source) is handled
++    by `_fluidft_grow_redistribute` below; we dispatch to it when this
++    helper detects a target rank that is not in the source mesh.
++    """
++    src_mesh = current_spec.mesh
++    dst_mesh = target_spec.mesh
++    placements = current_spec.placements
++    target_placements = target_spec.placements
++
++    # Decide which subcase we are in.
++    src_ranks = set(int(r) for r in src_mesh.mesh.flatten().tolist())
++    dst_ranks = set(int(r) for r in dst_mesh.mesh.flatten().tolist())
++    if not dst_ranks.issubset(src_ranks):
++        provider_out = _fluidft_get_bridge_pg()
++        if provider_out is None:
++            raise RuntimeError(
++                "fluidft cross-mesh redistribute: target mesh has ranks "
++                f"{sorted(dst_ranks - src_ranks)} not in source mesh "
++                f"{sorted(src_ranks)}. This is the Grow case and requires "
++                "an active bridge process group. Wrap the call in "
++                "`fluidft.ops.bridge_pg(pg, publisher_global_rank=r): ...`."
++            )
++        bridge_pg, publisher_rank = provider_out
++        return _fluidft_grow_redistribute(
++            local_tensor,
++            current_spec,
++            target_spec,
++            bridge_pg=bridge_pg,
++            publisher_global_rank=publisher_rank,
++        )
++
++    # Step 1: reduce Partials, then allgather any Shards on src_mesh.
++    full = local_tensor
++    for dim_idx in range(src_mesh.ndim):
++        p = placements[dim_idx]
++        if isinstance(p, Partial):
++            full = funcol.all_reduce(
++                full, reduceOp=p.reduce_op, group=(src_mesh, dim_idx)
++            )
++        elif isinstance(p, Shard):
++            num_chunks = src_mesh.size(mesh_dim=dim_idx)
++            if num_chunks > 1:
++                full = funcol.all_gather_tensor(
++                    full, gather_dim=p.dim, group=(src_mesh, dim_idx)
++                )
++        # Replicate: no-op.
++    if hasattr(full, "wait"):
++        full = full.wait()
++
++    # Step 2: if this rank is in dst_mesh, materialize its target shard.
++    if not dst_mesh._is_current_rank_part_of_mesh():
++        # Dropped rank. Return an empty tensor matching the original local
++        # shape so downstream code that inspects shape/dtype doesn't crash.
++        return torch.empty(0, dtype=local_tensor.dtype, device=local_tensor.device)
++
++    out = full
++    cur_global_shape = list(target_spec.tensor_meta.shape) if target_spec.tensor_meta else list(full.shape)
++    for dim_idx in range(dst_mesh.ndim):
++        tp = target_placements[dim_idx]
++        if isinstance(tp, Shard):
++            n = dst_mesh.size(mesh_dim=dim_idx)
++            if n > 1:
++                # Coordinate of this rank along this mesh dim.
++                coord = dst_mesh.get_coordinate()
++                assert coord is not None
++                idx = coord[dim_idx]
++                shard_size = out.size(tp.dim) // n
++                start = idx * shard_size
++                end = start + shard_size
++                slicer = [slice(None)] * out.dim()
++                slicer[tp.dim] = slice(start, end)
++                out = out[tuple(slicer)].contiguous()
++        elif isinstance(tp, Partial):
++            # Replicate copy across this dim is the only sensible target
++            # under cross-mesh; producing a Partial output without a
++            # local accumulator is meaningless.
++            pass
++        # Replicate: no-op.
++    return out
++
++
++def _fluidft_grow_redistribute(
++    local_tensor: torch.Tensor,
++    current_spec: DTensorSpec,
++    target_spec: DTensorSpec,
++    *,
++    bridge_pg,
++    publisher_global_rank: int,
++) -> torch.Tensor:
++    """Bridge-PG cross-mesh redistribute for the Grow case.
++
++    Used when ``target_spec.mesh`` contains ranks not present in
++    ``current_spec.mesh`` (e.g. fluidft.Grow on a Sharded axis after a Join
++    event spawned a new rank).
++
++    Algorithm:
++        1. **Source ranks** materialize the full logical tensor by reducing
++           Partials and allgather'ing Shards on ``current_spec.mesh`` (same
++           as the shrink subcase).
++        2. **All bridge participants** (`src ∪ dst`) call a single
++           ``broadcast(full, src=publisher_global_rank, group=bridge_pg)``.
++           Source ranks already have ``full`` and contribute it; destination-
++           only ranks receive into a freshly-allocated buffer of the full
++           target shape.
++        3. **Target ranks** locally slice ``full`` down to their per-rank
++           shard implied by ``target_spec.placements`` and the rank's
++           coordinate in ``target_spec.mesh``.
++
++    The bridge PG must include every rank in ``current_spec.mesh`` plus
++    every rank in ``target_spec.mesh`` and must be initialized before this
++    call. ``publisher_global_rank`` must name a rank that is in both the
++    source mesh and the bridge PG.
++
++    Cost: one allgather over the source mesh + one broadcast over the
++    bridge PG. For a Grow that adds K new ranks to a Sharded axis of size
++    M with full tensor size T bytes, total comm is O(T) (same as the
++    shrink case), independent of how many ranks are added.
++    """
++    src_mesh = current_spec.mesh
++    dst_mesh = target_spec.mesh
++    placements = current_spec.placements
++    target_placements = target_spec.placements
++
++    src_ranks = set(int(r) for r in src_mesh.mesh.flatten().tolist())
++    in_src = src_mesh._is_current_rank_part_of_mesh()
++    in_dst = dst_mesh._is_current_rank_part_of_mesh()
++    cur_rank = torch.distributed.get_rank()
++
++    # Step 1: src ranks materialize the full tensor.
++    if in_src:
++        full = local_tensor
++        for dim_idx in range(src_mesh.ndim):
++            p = placements[dim_idx]
++            if isinstance(p, Partial):
++                full = funcol.all_reduce(
++                    full, reduceOp=p.reduce_op, group=(src_mesh, dim_idx)
++                )
++            elif isinstance(p, Shard):
++                num_chunks = src_mesh.size(mesh_dim=dim_idx)
++                if num_chunks > 1:
++                    full = funcol.all_gather_tensor(
++                        full, gather_dim=p.dim, group=(src_mesh, dim_idx)
++                    )
++        if hasattr(full, "wait"):
++            full = full.wait()
++        full = full.contiguous()
++    else:
++        # dst-only rank: allocate a buffer matching the target full shape.
++        if target_spec.tensor_meta is None:
++            raise RuntimeError(
++                "fluidft Grow redistribute: target_spec.tensor_meta is "
++                "required so the dst-only rank can allocate the receive buffer."
++            )
++        target_shape = tuple(target_spec.tensor_meta.shape)
++        target_dtype = target_spec.tensor_meta.dtype
++        full = torch.empty(
++            target_shape, dtype=target_dtype, device=local_tensor.device
++        )
++
++    # Step 2: broadcast over the bridge PG.
++    if cur_rank in src_ranks or in_dst:
++        torch.distributed.broadcast(full, src=publisher_global_rank, group=bridge_pg)
++
++    # Step 3: dst ranks slice; everyone else returns an empty placeholder.
++    if not in_dst:
++        return torch.empty(0, dtype=local_tensor.dtype, device=local_tensor.device)
++
++    out = full
++    for dim_idx in range(dst_mesh.ndim):
++        tp = target_placements[dim_idx]
++        if isinstance(tp, Shard):
++            n = dst_mesh.size(mesh_dim=dim_idx)
++            if n > 1:
++                coord = dst_mesh.get_coordinate()
++                assert coord is not None
++                idx = coord[dim_idx]
++                shard_size = out.size(tp.dim) // n
++                start = idx * shard_size
++                end = start + shard_size
++                slicer = [slice(None)] * out.dim()
++                slicer[tp.dim] = slice(start, end)
++                out = out[tuple(slicer)].contiguous()
++        elif isinstance(tp, Partial):
++            pass
++    return out
++
++
+ def redistribute_local_tensor(
+     local_tensor: torch.Tensor,
+     current_spec: DTensorSpec,
+@@ -1459,7 +1690,16 @@ def redistribute_local_tensor(
+     """
+ 
+     if current_spec.mesh != target_spec.mesh:
+-        raise NotImplementedError("Cross mesh redistribution is not supported yet!")
++        # fluidft cross-mesh extension. The fully general case requires a
++        # bridge process group spanning current_mesh ∪ target_mesh; we
++        # currently support the *shrink* subcase, where every rank in
++        # `target_spec.mesh` is also a rank in `current_spec.mesh`. This is
++        # exactly the scenario produced by `fluidft.Shrink` / `DropUnit` on
++        # a sharded axis after a fault. The Grow subcase (target ⊄ source)
++        # is dispatched to `_fluidft_grow_redistribute` via the bridge-PG
++        # provider above.
++        return _fluidft_cross_mesh_redistribute(
++            local_tensor, current_spec, target_spec, async_op=async_op
++        )
+ 
+     if current_spec.use_strided_shard_as_shard_order is None:
+         raise ValueError(

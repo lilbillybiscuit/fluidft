@@ -1,0 +1,134 @@
+From: fluidft <fluidft@localhost>
+Subject: [PATCH 0001] device_mesh: first-class per-axis type metadata
+
+Adds an optional `mesh_dim_types` parameter to `init_device_mesh` and to
+`DeviceMesh.__init__`, plus public `mesh_dim_types` and `axis_types`
+properties. Backwards-compatible: when `mesh_dim_types` is omitted,
+behavior is identical to upstream.
+
+Rationale: the fluidft planner needs per-axis semantic type
+("replicated" / "sharded" / "staged") to dispatch transitions. Without
+this patch we would carry a side dict keyed by mesh identity, which is
+fragile across `slice()` and `flatten()` operations. With the patch the
+type is a first-class property of the mesh.
+
+Applied directly to the installed torch (no rebuild) for
+torch==2.11.0+cu130. Diff vs the in-repo `pytorch/` clone is provided
+below; if you base on a different torch version you may need to rebase.
+
+---
+ torch/distributed/device_mesh.py | 70 +++++++++++++++++++++++++++++--
+ 1 file changed, 67 insertions(+), 3 deletions(-)
+
+diff --git a/torch/distributed/device_mesh.py b/torch/distributed/device_mesh.py
+--- a/torch/distributed/device_mesh.py
++++ b/torch/distributed/device_mesh.py
+@@ -210,6 +210,7 @@ class DeviceMesh:
+         def __init__(
+             self,
+             device_type: str,
+             mesh: Union[torch.Tensor, "ArrayLike"] | None = None,
+             *,
+             mesh_dim_names: tuple[str, ...] | None = None,
++            mesh_dim_types: tuple[str, ...] | None = None,
+             backend_override: tuple[BackendConfig, ...] | None = None,
+             _init_backend: bool = True,
+             _rank: int | None = None,
+@@ -260,6 +261,24 @@ class DeviceMesh:
+             self._mesh_dim_names = tuple(mesh_dim_names) if mesh_dim_names else None
+             self._root_mesh = _root_mesh
+
++            # fluidft: per-axis semantic type. Allowed values: "replicated",
++            # "sharded", "staged". When omitted, type-driven recovery is
++            # disabled and only single-axis transitions can be planned.
++            _VALID_AXIS_TYPES = ("replicated", "sharded", "staged")
++            if mesh_dim_types is not None:
++                if len(mesh_dim_types) != len(self._layout):
++                    raise ValueError(
++                        f"mesh_dim_types length {len(mesh_dim_types)} != "
++                        f"number of mesh dimensions {len(self._layout)}"
++                    )
++                for _t in mesh_dim_types:
++                    if _t not in _VALID_AXIS_TYPES:
++                        raise ValueError(
++                            f"mesh_dim_types entries must be in "
++                            f"{_VALID_AXIS_TYPES}, got {_t!r}"
++                        )
++            self._mesh_dim_types = tuple(mesh_dim_types) if mesh_dim_types else None
++
+             if backend_override is None:
+                 backend_override = ((None, None),) * len(self._layout)
+
+@@ -441,6 +460,24 @@ class DeviceMesh:
+         @property
+         def mesh_dim_names(self) -> tuple[str, ...] | None:
+             """Returns the names of mesh dimensions."""
+             return self._mesh_dim_names
+
++        @property
++        def mesh_dim_types(self) -> tuple[str, ...] | None:
++            """Returns the per-axis semantic types in dim order (fluidft).
++
++            Each entry is one of "replicated", "sharded", "staged", or None
++            if the user constructed the mesh without specifying types.
++            """
++            return self._mesh_dim_types
++
++        @property
++        def axis_types(self) -> dict[str, str]:
++            """Returns mesh_dim_name -> axis_type (fluidft).
++
++            Empty dict if either `mesh_dim_names` or `mesh_dim_types` is None.
++            """
++            if self._mesh_dim_names is None or self._mesh_dim_types is None:
++                return {}
++            return dict(zip(self._mesh_dim_names, self._mesh_dim_types))
++
+         def _setup_world_group_and_device(self):
+
+@@ -1460,6 +1497,7 @@ def init_device_mesh(
+     def init_device_mesh(
+         device_type: str,
+         mesh_shape: tuple[int, ...],
+         *,
+         mesh_dim_names: tuple[str, ...] | None = None,
++        mesh_dim_types: tuple[str, ...] | None = None,
+         backend_override: dict[
+             int | str, str | C10dBackend.Options | tuple[str, C10dBackend.Options]
+         ]
+@@ -1517,6 +1555,23 @@ def init_device_mesh(
+                 raise RuntimeError(
+                     "mesh_shape and mesh_dim_names should have same length!",
+                     f"Found len(mesh_dim_names): {len(mesh_dim_names)} and len(mesh_shape):{len(mesh_shape)}.",
+                 )
+
++        # fluidft: validate mesh_dim_types up front so the user gets a
++        # readable error before any backend setup happens.
++        if mesh_dim_types is not None:
++            if len(mesh_dim_types) != len(mesh_shape):
++                raise RuntimeError(
++                    "mesh_shape and mesh_dim_types should have same length! "
++                    f"Found len(mesh_dim_types): {len(mesh_dim_types)} and "
++                    f"len(mesh_shape): {len(mesh_shape)}."
++                )
++            _VALID_AXIS_TYPES = ("replicated", "sharded", "staged")
++            for _t in mesh_dim_types:
++                if _t not in _VALID_AXIS_TYPES:
++                    raise ValueError(
++                        f"mesh_dim_types entries must be one of "
++                        f"{_VALID_AXIS_TYPES}; got {_t!r}"
++                    )
++
+         if backend_override is not None:
+
+@@ -1545,6 +1600,7 @@ def init_device_mesh(
+         device_mesh = DeviceMesh(
+             device_type=device_type,
+             _layout=layout,
+             _rank_map=rank_map,
+             mesh_dim_names=mesh_dim_names,
++            mesh_dim_types=mesh_dim_types,
+             backend_override=backend_override_tuple,
+         )
+
+         return device_mesh
