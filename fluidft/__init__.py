@@ -78,6 +78,7 @@ from fluidft.observe.planning import (
     TransitionDecision,
     device_by_id,
     loss_event_for_device_id,
+    plan_losses,
     plan_event,
     plan_loss_for_device_id,
 )
@@ -303,6 +304,7 @@ __all__ = [
     "TransitionDecision",
     "device_by_id",
     "loss_event_for_device_id",
+    "plan_losses",
     "plan_event",
     "plan_loss_for_device_id",
     # Detector

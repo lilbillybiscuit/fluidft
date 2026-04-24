@@ -101,3 +101,21 @@ def test_plan_loss_roundtrip_record_includes_next_mesh_shape():
     assert rec["transition"] == "DropUnit"
     assert rec["new_mesh_shape"] in ([1, 2], [2, 1])
     assert decision.new_state is not state
+
+
+def test_plan_losses_applies_decisions_in_order_and_updates_state():
+    state = make_state(
+        mesh_shape=(3, 1),
+        mesh_dim_names=("dp", "tp"),
+        mesh_dim_types=(Replicated(), Sharded()),
+        tensors=[small_param("layer.weight", shape=(1536, 1024))],
+        placements={("layer.weight", "tp"): flft.Shard(dim=0)},
+        devices=[flft.Device(id=i, type="cuda", mem=16 * 1024**3, flops=8e12, node_id=0) for i in range(3)],
+    )
+
+    final_state, decisions = flft.plan_losses(state, [1, 2])
+
+    assert len(decisions) == 2
+    assert all(decision.transition.axis_name == "dp" for decision in decisions)
+    assert decisions[0].affected["dp"] in {0, 1}
+    assert [d.id for d in final_state.mesh.devices] == [0]

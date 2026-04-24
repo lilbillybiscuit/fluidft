@@ -8,7 +8,7 @@ FluidFT to decide what transition applies to the current logical state.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import TYPE_CHECKING, Any
+from typing import TYPE_CHECKING, Any, Iterable, Sequence
 
 from fluidft.compute.state import TrainingState, ValidityResult, validate
 from fluidft.observe.events import Event, Loss, affected_axes
@@ -130,3 +130,35 @@ def plan_loss_for_device_id(
         policy=policy,
         planner=planner,
     )
+
+
+def plan_losses(
+    state: TrainingState,
+    loss_device_ids: Sequence[int] | Iterable[int],
+    *,
+    policy: "Policy | None" = None,
+    planner: "Planner | None" = None,
+) -> tuple[TrainingState, list[TransitionDecision]]:
+    """Plan and apply a sequence of `Loss` events for each device id.
+
+    Args:
+        state: Starting training state.
+        loss_device_ids: Device ids in fault order.
+        policy/planner: Optional overrides.
+
+    Returns:
+        A tuple `(final_state, decisions)` where each decision corresponds
+        to one input device id and carries the transition+new state in sequence.
+    """
+    decisions: list[TransitionDecision] = []
+    current_state = state
+    for device_id in loss_device_ids:
+        decision = plan_loss_for_device_id(
+            current_state,
+            device_id,
+            policy=policy,
+            planner=planner,
+        )
+        decisions.append(decision)
+        current_state = decision.new_state
+    return current_state, decisions
