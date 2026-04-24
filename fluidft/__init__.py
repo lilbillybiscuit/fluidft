@@ -1,30 +1,32 @@
-"""fluidft — Fluid Resilience: a grammar-driven fault-tolerance framework.
+"""fluidft --- a reference implementation of the Transition Calculus.
 
-See README.md and ../grammar/main.tex for the formal specification.
+The Transition Calculus (see ``grammar/main.tex``) is a framework-neutral
+specification for fault-tolerant distributed training, organised as four
+layers: Placement Algebra (L1), Observation (L2), Transition Grammar (L3),
+and Execution Backend (L4). Each layer has its own Python sub-package:
+
+  fluidft.compute   -- L1 + L3: framework-neutral specification
+  fluidft.observe   -- L2: observation (events, detector, boundaries)
+  fluidft.backend   -- L4: execution backends (torch, jax, sim)
+
+The top-level ``fluidft`` module is a convenience aggregator that
+re-exports commonly-used symbols from each sub-package. Users who need a
+torch-free import surface (for example, to run the simulation backend on
+CPU, or to test the specification in isolation) should import the
+specific sub-packages directly:
+
+  import fluidft.compute as flft   # Layers 1+3, no torch required
+  import fluidft.observe           # Layer 2, no torch required
+  from fluidft.backend.sim import SimulationBackend  # CPU-only backend
+
+If PyTorch is importable, this module additionally re-exports the
+PyTorch backend's session, launcher, and pipeline runtime.
 """
 
-from fluidft.axes import AxisType, Replicated, Sharded, Staged
-from fluidft.boundary import Boundary, Session, Snapshot
-from fluidft.cost import CostBreakdown, cost
-from fluidft.detector import (
-    Detector,
-    DetectorConfig,
-    EventSource,
-    MockEventSource,
-    NvrxHeartbeatSource,
-    NvrxStragglerSource,
-)
-from fluidft.events import (
-    Degrade,
-    Event,
-    HealthOK,
-    Join,
-    Loss,
-    NodeLoss,
-    Preempt,
-    affected_axes,
-)
-from fluidft.objects import (
+# ----- L1 + L3: framework-neutral compute layer -------------------------
+from fluidft.compute.axes import AxisType, Replicated, Sharded, Staged
+from fluidft.compute.cost import CostBreakdown, cost
+from fluidft.compute.objects import (
     COHORT,
     Axis,
     Device,
@@ -43,27 +45,11 @@ from fluidft.objects import (
     TensorMeta,
     TypedDeviceMesh,
 )
-from fluidft.optimizer import AdamWState, adamw_deviation_bound
-from fluidft.optimizer import migrate_opt as migrate_opt_state
-from fluidft.launcher import (
-    DropRequest,
-    JoinRequest,
-    LauncherCtx,
-    RoleArbiter,
-    SparePoolLauncher,
-    StopRequest,
-)
-from fluidft.pg import ReconfigurableProcessGroup
-from fluidft.pg_cache import PgCache
-from fluidft.pipeline import (
-    PipelineRuntime,
-    diff_assignments,
-    plan_shrink_assignment,
-    stage_index_of,
-)
-from fluidft.planner import Planner
-from fluidft.policy import AxisPolicy, BatchMode, Policy, PropagationMode
-from fluidft.state import (
+from fluidft.compute.optimizer import AdamWState, adamw_deviation_bound
+from fluidft.compute.optimizer import migrate_opt as migrate_opt_state
+from fluidft.compute.planner import Planner
+from fluidft.compute.policy import AxisPolicy, BatchMode, Policy, PropagationMode
+from fluidft.compute.state import (
     OptimizerStateMeta,
     TrainingState,
     ValidityResult,
@@ -75,7 +61,7 @@ from fluidft.state import (
     check_post_transition,
     validate,
 )
-from fluidft.transitions import (
+from fluidft.compute.transitions import (
     Bypass,
     CheckpointFallback,
     DropUnit,
@@ -85,6 +71,67 @@ from fluidft.transitions import (
     Swap,
     TransitionResult,
 )
+
+# ----- L2: observation --------------------------------------------------
+from fluidft.observe.boundary import Boundary, Session, Snapshot
+from fluidft.observe.planning import (
+    TransitionDecision,
+    device_by_id,
+    loss_event_for_device_id,
+    plan_event,
+    plan_loss_for_device_id,
+)
+from fluidft.observe.detector import (
+    Detector,
+    DetectorConfig,
+    EventSource,
+    MockEventSource,
+    NvrxHeartbeatSource,
+    NvrxStragglerSource,
+)
+from fluidft.observe.events import (
+    Degrade,
+    Event,
+    HealthOK,
+    Join,
+    Loss,
+    NodeLoss,
+    Preempt,
+    affected_axes,
+)
+
+# ----- L4: Backend ABC (framework-neutral interface) --------------------
+from fluidft.backend.base import Backend, BackendOp
+
+# ----- L4: PyTorch reference backend (optional) -------------------------
+# Guarded import: the top-level fluidft package is importable in
+# torch-free environments. Users who need the PyTorch backend's symbols
+# should install torch; those symbols are also directly importable from
+# fluidft.backend.torch.* once torch is installed.
+try:
+    from fluidft.backend.torch.launcher import (
+        DropRequest,
+        JoinRequest,
+        LauncherCtx,
+        RoleArbiter,
+        SparePoolLauncher,
+        StopRequest,
+    )
+    from fluidft.backend.torch.pg import ReconfigurableProcessGroup
+    from fluidft.backend.torch.pg_cache import PgCache
+    from fluidft.backend.torch.pipeline import (
+        PipelineRuntime,
+        diff_assignments,
+        plan_shrink_assignment,
+        stage_index_of,
+    )
+    from fluidft.backend.torch.ops import (
+        gather_sharded_state,
+        apply_sharded_state,
+    )
+    _TORCH_BACKEND_AVAILABLE = True
+except ImportError:
+    _TORCH_BACKEND_AVAILABLE = False
 
 
 def init_typed_mesh(
@@ -253,6 +300,11 @@ __all__ = [
     "Session",
     "Boundary",
     "Snapshot",
+    "TransitionDecision",
+    "device_by_id",
+    "loss_event_for_device_id",
+    "plan_event",
+    "plan_loss_for_device_id",
     # Detector
     "Detector",
     "DetectorConfig",
@@ -279,6 +331,10 @@ __all__ = [
     "diff_assignments",
     "plan_shrink_assignment",
     "stage_index_of",
+    # Tagged-param shrink helpers (for models that hand-roll TP with
+    # `_fluidft_shard_axis` attributes on nn.Parameter, instead of DTensor)
+    "gather_sharded_state",
+    "apply_sharded_state",
     # Helpers
     "init_typed_mesh",
 ]

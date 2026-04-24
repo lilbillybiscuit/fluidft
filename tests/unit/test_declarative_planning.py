@@ -1,0 +1,71 @@
+"""Tests for the small declarative event -> transition planning API."""
+
+from __future__ import annotations
+
+import fluidft as flft
+from fluidft.compute.axes import Replicated, Sharded
+
+from _state_helpers import make_state, small_param
+
+
+def test_loss_planning_uses_current_logical_axis_position_after_drop():
+    devices = [
+        flft.Device(
+            id=i,
+            type="cuda",
+            mem=16 * 1024**3,
+            flops=8e12,
+            node_id=i // 3,
+        )
+        for i in range(6)
+    ]
+    state = make_state(
+        mesh_shape=(2, 3),
+        mesh_dim_names=("dp", "tp"),
+        mesh_dim_types=(Replicated(), Sharded()),
+        tensors=[small_param("layer.weight", shape=(1536, 1024))],
+        placements={("layer.weight", "tp"): flft.Shard(dim=0)},
+        devices=devices,
+    )
+
+    first = flft.plan_loss_for_device_id(state, 1)
+    assert isinstance(first.transition, flft.DropUnit)
+    assert first.transition.axis_name == "dp"
+    assert first.transition.axis_position == 0
+
+    state = first.new_state
+    assert [d.id for d in state.mesh.devices] == [3, 4, 5]
+
+    second = flft.plan_loss_for_device_id(state, 4)
+    assert second.affected["tp"] == 1
+    assert second.transition.axis_name == "tp"
+
+
+def test_loss_planning_reports_compressed_position_when_survivor_row_remains():
+    devices = [
+        flft.Device(
+            id=i,
+            type="cuda",
+            mem=16 * 1024**3,
+            flops=8e12,
+            node_id=i // 3,
+        )
+        for i in range(9)
+    ]
+    state = make_state(
+        mesh_shape=(3, 3),
+        mesh_dim_names=("dp", "tp"),
+        mesh_dim_types=(Replicated(), Sharded()),
+        tensors=[small_param("layer.weight", shape=(1536, 1024))],
+        placements={("layer.weight", "tp"): flft.Shard(dim=0)},
+        devices=devices,
+    )
+
+    first = flft.plan_loss_for_device_id(state, 1)
+    state = first.new_state
+
+    second = flft.plan_loss_for_device_id(state, 4)
+    assert isinstance(second.transition, flft.DropUnit)
+    assert second.affected["dp"] == 0
+    assert second.transition.axis_position == 0
+    assert second.as_record()["new_mesh_shape"] == [1, 3]
