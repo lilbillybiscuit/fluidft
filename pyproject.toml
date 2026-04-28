@@ -15,6 +15,11 @@ dependencies = [
     "numpy>=1.24",
 ]
 
+[project.scripts]
+fluidctl = "fluidft.cli.fluidctl:main"
+fluidrun = "fluidft.launcher.fluidrun:main"
+fluid-coordinator = "fluidft.runtime.coordinator:main"
+
 [project.optional-dependencies]
 detector = [
     # NVRx is imported lazily; install nvidia-resiliency-ext separately if you want
