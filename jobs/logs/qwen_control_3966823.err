@@ -1,0 +1,36 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 8793.92it/s]
+ 0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 3: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 9: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 8: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 6: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 7: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+11: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 5: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 14973.94it/s]
+ 3: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 17762.09it/s]
+ 2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 12030.07it/s]
+ 0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 10804.59it/s]
+ 9: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 17859.37it/s]
+10: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 16325.29it/s]
+ 8: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 14527.20it/s]
+11: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11768.76it/s]
+10: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 4: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 16053.37it/s]
+ 5: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 40592.30it/s]
+ 7: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 13618.48it/s]
+ 6: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 12041.62it/s]
+ 0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 2: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 3: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 4: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 6: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 5: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 7: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 8: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 9: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+11: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+10: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.

@@ -5,12 +5,12 @@ from __future__ import annotations
 import pytest
 
 import fluidft as flft
-from fluidft.axes import Replicated, Sharded, Staged
-from fluidft.cost import cost
-from fluidft.objects import COHORT, Local, Scoped, Subgroup, TypedDeviceMesh
-from fluidft.ops import rebuild_cross_mesh_aggregation
-from fluidft.state import TrainingState, check_C1
-from fluidft.transitions import Grow, Shrink
+from fluidft.compute.axes import Replicated, Sharded, Staged
+from fluidft.compute.cost import cost
+from fluidft.compute.objects import COHORT, Local, Scoped, Subgroup, TypedDeviceMesh
+from fluidft.backend.torch.ops import rebuild_cross_mesh_aggregation
+from fluidft.compute.state import TrainingState, check_C1
+from fluidft.compute.transitions import Grow, Shrink
 
 from tests.unit._state_helpers import make_state, small_param
 

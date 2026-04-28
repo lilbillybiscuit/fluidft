@@ -206,7 +206,7 @@ class CkptRestart(RecoveryStrategy):
         if step % self.ckpt_every != 0:
             return False
         try:
-            from fluidft.ops import save_checkpoint
+            from fluidft.backend.torch.ops import save_checkpoint
 
             # DCP save is COLLECTIVE -- every rank must participate at the
             # same step or we deadlock. Each rank writes its own shard; rank 0
@@ -294,7 +294,7 @@ class CkptRestart(RecoveryStrategy):
         # ops (real torch.distributed.checkpoint when initialized).
         t_ck = time.perf_counter()
         try:
-            from fluidft.ops import load_checkpoint as _load_ckpt
+            from fluidft.backend.torch.ops import load_checkpoint as _load_ckpt
 
             rebuild_optimizer_fn(model)
             _load_ckpt(self.ckpt_path, model, optimizer)
@@ -401,7 +401,7 @@ class TorchFTDrop(RecoveryStrategy):
     def handle_fault(
         self, ctx, failed_rank, *, model, optimizer, rebuild_optimizer_fn,
     ) -> HandleResult:
-        from fluidft.ops import GroupSpec, quiesce, rebuild_groups
+        from fluidft.backend.torch.ops import GroupSpec, quiesce, rebuild_groups
 
         t0 = time.perf_counter()
         # Notify the real torchft.Manager that a rank is dead so its quorum
@@ -479,7 +479,7 @@ class FluidftPlanned(RecoveryStrategy):
 
     Optimization knobs (set via :meth:`prepare_for_run`):
 
-    - ``pg_cache``: a :class:`fluidft.pg_cache.PgCache` whose
+    - ``pg_cache``: a :class:`fluidft.backend.torch.pg_cache.PgCache` whose
       ``precompute_dp_leave_one_out()`` was called at startup. When set,
       the recovery path looks up the pre-built leave-one-out PG instead of
       issuing a fresh ``split_group`` -- on T4 this drops the
@@ -497,7 +497,7 @@ class FluidftPlanned(RecoveryStrategy):
 
     state: Any = None  # fluidft.TrainingState
     session: Any = None
-    pg_cache: Any = None  # fluidft.pg_cache.PgCache
+    pg_cache: Any = None  # fluidft.backend.torch.pg_cache.PgCache
     planner: Any = None  # hoisted fluidft.Planner instance
     fast_path: bool = False
 
@@ -521,11 +521,11 @@ class FluidftPlanned(RecoveryStrategy):
 
     def _plan(self, failed_dev):
         import fluidft as flft
-        from fluidft.events import Loss
+        from fluidft.observe.events import Loss
 
         if self.fast_path and len(self.state.mesh.axes) == 1:
-            from fluidft.axes import Replicated
-            from fluidft.transitions import DropUnit
+            from fluidft.compute.axes import Replicated
+            from fluidft.compute.transitions import DropUnit
             axis = self.state.mesh.axes[0]
             if isinstance(axis.type, Replicated) and axis.size >= 2:
                 position = self.state.mesh.devices.index(failed_dev)
@@ -541,10 +541,10 @@ class FluidftPlanned(RecoveryStrategy):
         self, ctx, failed_rank, *, model, optimizer, rebuild_optimizer_fn,
     ) -> HandleResult:
         import fluidft as flft
-        from fluidft.ops import GroupSpec, quiesce, rebuild_groups
+        from fluidft.backend.torch.ops import GroupSpec, quiesce, rebuild_groups
 
         t0 = time.perf_counter()
-        failed_dev = self.state.mesh.devices[failed_rank]
+        failed_dev = flft.device_by_id(self.state, failed_rank)
         plan = self._plan(failed_dev)
         notes = f"plan={type(plan).__name__}"
 

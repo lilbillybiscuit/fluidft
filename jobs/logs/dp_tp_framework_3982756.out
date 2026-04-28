@@ -1,0 +1,5 @@
+nodes=r102u21n01,r102u28n01,r108u16n01 framework=fluidft_dptp dp=3 tp=4 jsonl=runs/dp_tp_framework/fluidft_dptp_3982756.jsonl
+fault injection disabled
+0: {"dp": 3, "elapsed_s": 2.9065701961517334, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 128, "loss": 0.8735322952270508, "rank": 0, "step": 0, "tp": 4, "tp_sizes": [4, 4, 4]}
+0: {"dp": 3, "elapsed_s": 3.1154377460479736, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 128, "loss": 0.9874768853187561, "rank": 0, "step": 1, "tp": 4, "tp_sizes": [4, 4, 4]}
+wrote runs/dp_tp_framework/fluidft_dptp_3982756.jsonl

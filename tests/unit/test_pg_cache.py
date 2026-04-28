@@ -1,9 +1,9 @@
-"""Sanity tests for fluidft.pg_cache (no-torch path)."""
+"""Sanity tests for fluidft.backend.torch.pg_cache (no-torch path)."""
 from __future__ import annotations
 
 import pytest
 
-from fluidft.pg_cache import PgCache
+from fluidft.backend.torch.pg_cache import PgCache
 
 
 def test_get_unbuilt_raises():

@@ -17,10 +17,8 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import fluidft as flft
-from fluidft.axes import Replicated, Sharded, Staged
-from fluidft.events import Loss
-
-from tests.unit._state_helpers import make_state, small_param  # type: ignore
+from fluidft.compute.axes import Replicated, Sharded, Staged
+from fluidft.observe.events import Loss
 
 
 @dataclass
@@ -30,6 +28,53 @@ class Scenario:
     state_factory: callable
     fault_kind: str = "loss"
     failed_idx: int = 0
+
+
+def small_param(fqn="weight", shape=(2048, 2048), dtype="float32"):
+    return flft.TensorMeta(fqn=fqn, shape=shape, dtype=dtype, role="parameter")
+
+
+def make_state(
+    *,
+    mesh_shape,
+    mesh_dim_names,
+    mesh_dim_types,
+    tensors,
+    placements=None,
+):
+    n = 1
+    for size in mesh_shape:
+        n *= size
+    devices = [
+        flft.Device(id=i, type="cuda", mem=16 * 1024**3, flops=8e12, node_id=0)
+        for i in range(n)
+    ]
+    mesh = flft.TypedDeviceMesh(
+        devices=devices,
+        axes=[
+            flft.Axis(name=name, size=size, type=axis_type)
+            for name, size, axis_type in zip(
+                mesh_dim_names, mesh_shape, mesh_dim_types
+            )
+        ],
+    )
+    layout = flft.Layout(mesh=mesh, pi=dict(placements or {}))
+    state = flft.TrainingState(
+        devices=list(devices),
+        mesh=mesh,
+        tensors=list(tensors),
+        layout=layout,
+        optimizer_state={},
+    )
+    state.optimizer_state = {}
+    for tensor in state.tensors:
+        meta = flft.OptimizerStateMeta(fqn=tensor.fqn)
+        for axis in state.mesh.axes:
+            placement = state.layout.placement(tensor.fqn, axis.name)
+            meta.m_placement[axis.name] = placement
+            meta.v_placement[axis.name] = placement
+        state.optimizer_state[tensor.fqn] = meta
+    return state
 
 
 def _dp4():

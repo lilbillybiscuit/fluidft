@@ -1,0 +1,223 @@
+{
+  "path": "jobs/logs/qwen_control_4037795.jsonl",
+  "runs": {
+    "qwen-midtrain-4037775rerun-fluidft": {
+      "committed_to_next_metric_s": null,
+      "completed": false,
+      "eval_count": 1,
+      "eval_loss_delta": 0.0,
+      "eval_token_accuracy_delta": 0.0,
+      "events": 557,
+      "exit_codes": {
+        "1": -9,
+        "2": -6
+      },
+      "failed_after_restarts": false,
+      "fault_ranks": [
+        1
+      ],
+      "fault_to_next_metric_s": null,
+      "fault_to_observed_s": 0.2169811725616455,
+      "final_eval_loss": 0.7224989533424377,
+      "final_eval_token_accuracy": 0.7361111044883728,
+      "final_loss": 1.3161125183105469,
+      "final_step": 10,
+      "framework": "fluidft",
+      "initial_eval_loss": 0.7224989533424377,
+      "initial_eval_token_accuracy": 0.7361111044883728,
+      "initial_loss": 3.491166830062866,
+      "loss_delta": -2.1750543117523193,
+      "median_step_gap_s": 0.9982104301452637,
+      "metric_count": 11,
+      "observed_restarts": 0,
+      "observed_to_requested_s": 0.0010864734649658203,
+      "planned_to_committed_s": null,
+      "planning_elapsed_ms": null,
+      "ready_ranks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ready_to_first_metric_s": 1.5468361377716064,
+      "registered_ranks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "requested_to_planned_s": null,
+      "sidecar_commands": [
+        {
+          "command": "kill",
+          "rank": 1,
+          "signal": "SIGKILL"
+        }
+      ],
+      "trainer_elapsed_s": null,
+      "unique_rank_pids": {
+        "0": [
+          561893
+        ],
+        "1": [
+          561894
+        ],
+        "2": [
+          561892
+        ],
+        "3": [
+          561895
+        ]
+      },
+      "wall_event_span_s": 86.9824390411377,
+      "worker_generations": 1
+    },
+    "qwen-midtrain-4037775rerun-nvrx": {
+      "committed_to_next_metric_s": null,
+      "completed": true,
+      "eval_count": 3,
+      "eval_loss_delta": -0.03986179828643799,
+      "eval_token_accuracy_delta": 0.027777791023254395,
+      "events": 2152,
+      "exit_codes": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "failed_after_restarts": false,
+      "fault_ranks": [
+        1
+      ],
+      "fault_to_next_metric_s": 38.63834810256958,
+      "fault_to_observed_s": 0.22708606719970703,
+      "final_eval_loss": 0.6826371550559998,
+      "final_eval_token_accuracy": 0.7638888955116272,
+      "final_loss": 1.3615262508392334,
+      "final_step": 23,
+      "framework": "nvrx",
+      "initial_eval_loss": 0.7224989533424377,
+      "initial_eval_token_accuracy": 0.7361111044883728,
+      "initial_loss": 3.491166830062866,
+      "loss_delta": -2.129640579223633,
+      "median_step_gap_s": 19.50491952896118,
+      "metric_count": 24,
+      "observed_restarts": 1,
+      "observed_to_requested_s": 0.001706838607788086,
+      "planned_to_committed_s": null,
+      "planning_elapsed_ms": null,
+      "ready_ranks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ready_to_first_metric_s": 39.40929913520813,
+      "registered_ranks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "requested_to_planned_s": null,
+      "sidecar_commands": [
+        {
+          "command": "kill",
+          "rank": 1,
+          "signal": "SIGKILL"
+        }
+      ],
+      "trainer_elapsed_s": 486.2176797389984,
+      "unique_rank_pids": {
+        "0": [
+          564651,
+          565246
+        ],
+        "1": [
+          564664,
+          565244
+        ],
+        "2": [
+          564661,
+          565245
+        ],
+        "3": [
+          564656,
+          565247
+        ]
+      },
+      "wall_event_span_s": 531.1645150184631,
+      "worker_generations": 2
+    },
+    "qwen-midtrain-4037775rerun-torchft": {
+      "committed_to_next_metric_s": null,
+      "completed": false,
+      "eval_count": 0,
+      "eval_loss_delta": null,
+      "eval_token_accuracy_delta": null,
+      "events": 125,
+      "exit_codes": {
+        "1": -9
+      },
+      "failed_after_restarts": false,
+      "fault_ranks": [
+        1
+      ],
+      "fault_to_next_metric_s": null,
+      "fault_to_observed_s": 0.015386104583740234,
+      "final_eval_loss": null,
+      "final_eval_token_accuracy": null,
+      "final_loss": null,
+      "final_step": null,
+      "framework": "torchft",
+      "initial_eval_loss": null,
+      "initial_eval_token_accuracy": null,
+      "initial_loss": null,
+      "loss_delta": null,
+      "median_step_gap_s": null,
+      "metric_count": 0,
+      "observed_restarts": 0,
+      "observed_to_requested_s": 0.0010483264923095703,
+      "planned_to_committed_s": null,
+      "planning_elapsed_ms": null,
+      "ready_ranks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ready_to_first_metric_s": null,
+      "registered_ranks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "requested_to_planned_s": null,
+      "sidecar_commands": [
+        {
+          "command": "kill",
+          "rank": 1,
+          "signal": "SIGKILL"
+        }
+      ],
+      "trainer_elapsed_s": null,
+      "unique_rank_pids": {
+        "0": [
+          563724
+        ],
+        "1": [
+          563728
+        ],
+        "2": [
+          563733
+        ],
+        "3": [
+          563727
+        ]
+      },
+      "wall_event_span_s": 25.485036611557007,
+      "worker_generations": 1
+    }
+  }
+}

@@ -1,4 +1,4 @@
-"""Integration test for fluidft.ddp_hook.weighted_allreduce_hook.
+"""Integration test for fluidft.backend.torch.ddp_hook.weighted_allreduce_hook.
 
 Validates the omega aggregation rule of grammar §2.4:
 
@@ -60,7 +60,7 @@ def _run_one_scenario(rank: int, world_size: int, port: int, omega_vec, q: Queue
         os.environ["WORLD_SIZE"] = str(world_size)
         dist.init_process_group(backend="gloo")
 
-        from fluidft.ddp_hook import weighted_allreduce_hook
+        from fluidft.backend.torch.ddp_hook import weighted_allreduce_hook
 
         # Each rank's "gradient" is a constant vector equal to its rank.
         # Truth: bar_g = sum(omega_i * i) / sum(omega_i)

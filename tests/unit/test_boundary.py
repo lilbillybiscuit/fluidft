@@ -15,9 +15,9 @@ from __future__ import annotations
 import pytest
 
 import fluidft as flft
-from fluidft.axes import Replicated
-from fluidft.boundary import _GLOBAL_STACK
-from fluidft.events import Loss
+from fluidft.compute.axes import Replicated
+from fluidft.observe.boundary import _GLOBAL_STACK
+from fluidft.observe.events import Loss
 
 from _state_helpers import make_state, small_param
 

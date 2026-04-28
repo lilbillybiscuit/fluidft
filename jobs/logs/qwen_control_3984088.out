@@ -1,0 +1,35 @@
+allocation nodes=r106u20n01,r106u28n01
+ntasks=8 model=Qwen/Qwen2.5-0.5B-Instruct modes=fluidft
+data=/vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+torch master=r106u20n01:48088
+coordinator=http://r106u20n01:47088
+prefetched Qwen/Qwen2.5-0.5B-Instruct
+start mode=fluidft run_id=qwen-control-3984088-fluidft
+0: runtime rank=0 local_rank=0 world=8 cuda_available=True cuda_count=1 cuda_visible=0
+1: runtime rank=1 local_rank=0 world=8 cuda_available=True cuda_count=1 cuda_visible=0
+3: runtime rank=3 local_rank=0 world=8 cuda_available=True cuda_count=1 cuda_visible=0
+2: runtime rank=2 local_rank=0 world=8 cuda_available=True cuda_count=1 cuda_visible=0
+7: runtime rank=7 local_rank=0 world=8 cuda_available=True cuda_count=1 cuda_visible=0
+6: runtime rank=6 local_rank=0 world=8 cuda_available=True cuda_count=1 cuda_visible=0
+5: runtime rank=5 local_rank=0 world=8 cuda_available=True cuda_count=1 cuda_visible=0
+4: runtime rank=4 local_rank=0 world=8 cuda_available=True cuda_count=1 cuda_visible=0
+0: loaded 7473 real examples from /vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+0: fluidft step=0 loss=3.4879
+0: fluidft step=1 loss=2.5954
+0: fluidft step=2 loss=0.9143
+0: fluidft step=3 loss=1.2696
+0: fluidft step=4 loss=0.8773
+0: fluidft step=5 loss=0.8293
+0: fluidft step=6 loss=0.9484
+0: fluidft step=7 loss=0.5035
+0: fluidft step=8 loss=0.4503
+0: fluidft step=9 loss=0.7614
+0: fluidft step=10 loss=0.6329
+0: fluidft step=11 loss=0.5348
+0: fluidft step=12 loss=0.4670
+0: fluidft step=13 loss=0.1857
+0: fluidft step=14 loss=0.7325
+0: fluidft step=15 loss=0.5767
+0: FluidFT done in 28.2s
+mode=fluidft status=0
+coordinator events: jobs/logs/qwen_control_3984088.jsonl

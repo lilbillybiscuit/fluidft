@@ -20,8 +20,8 @@ from typing import Any, Optional
 import pytest
 
 import fluidft as flft
-from fluidft.axes import Replicated, Sharded, Staged
-from fluidft.events import Degrade, HealthOK, Join, Loss, NodeLoss
+from fluidft.compute.axes import Replicated, Sharded, Staged
+from fluidft.observe.events import Degrade, HealthOK, Join, Loss, NodeLoss
 
 from _state_helpers import make_state, small_param
 
@@ -157,8 +157,8 @@ CASES = [
     # ----- Loss on a Staged PP axis (1D) -----
     pytest.param(
         _PP4, FaultScenario("loss-pp2", "loss", (2,)),
-        Expectation(flft.Shrink, axis_name="pp", new_size=3, post_shape={"pp": 3}),
-        id="pp4-loss-pp2-shrink",
+        Expectation(flft.RepartitionStage, axis_name="pp", post_shape={"pp": 3}),
+        id="pp4-loss-pp2-repartition-stage",
     ),
     # ----- 2D DP x TP: DropUnit(dp) wins on cost -----
     pytest.param(

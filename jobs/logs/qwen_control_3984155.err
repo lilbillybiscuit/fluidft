@@ -1,0 +1,619 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 9837.10it/s]
+ 1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 3: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+15: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+12: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+13: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 5: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 7: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 6: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+10: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+11: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 8: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 40275.10it/s]
+ 3: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 17604.00it/s]
+ 2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 12334.69it/s]
+12: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 13814.13it/s]
+14: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 13528.81it/s]
+ 0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 12572.85it/s]
+15: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 13846.05it/s]
+13: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 14295.01it/s]
+14: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 9: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 7: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 13454.43it/s]
+ 6: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11587.03it/s]
+ 4: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 13746.07it/s]
+ 5: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 16524.45it/s]
+ 4: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+11: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 20192.04it/s]
+ 8: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 13309.28it/s]
+ 9: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 12557.15it/s]
+10: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11353.10it/s]
+ 0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 2: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 3: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 5: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 4: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 6: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 7: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 8: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 9: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+10: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+11: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+12: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+13: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+14: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+15: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 2: [rank2]:[E424 12:21:53.517862539 ProcessGroupNCCL.cpp:612] [Rank 2] Collective WorkNCCL(SeqNum=117, OpType=ALLREDUCE, NumelIn=4359040, NumelOut=4359040, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 2: Last error:
+ 2: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<45678>
+ 2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145a4927205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145a4a4e0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145a4a4e76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #3: c10d::ProcessGroupNCCL::WorkNCCL::isStarted() + 0x58 (0x145a4a4e7a88 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xae4 (0x145a4a4ec4d4 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145a4a4ee597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #6: <unknown function> + 0xe8b93 (0x145b1e0aeb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 2: frame #7: <unknown function> + 0x81ca (0x145b6de491ca in /lib64/libpthread.so.0)
+ 2: frame #8: clone + 0x43 (0x145b6d3198d3 in /lib64/libc.so.6)
+ 2: 
+ 2: [rank2]:[E424 12:21:53.519051631 ProcessGroupNCCL.cpp:612] [Rank 2] Collective WorkNCCL(SeqNum=118, OpType=ALLREDUCE, NumelIn=14912384, NumelOut=14912384, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 2: Last error:
+ 2: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<45678>
+ 2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145a4927205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145a4a4e0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145a4a4e76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #3: c10d::ProcessGroupNCCL::WorkNCCL::isStarted() + 0x58 (0x145a4a4e7a88 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xae4 (0x145a4a4ec4d4 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145a4a4ee597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #6: <unknown function> + 0xe8b93 (0x145b1e0aeb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 2: frame #7: <unknown function> + 0x81ca (0x145b6de491ca in /lib64/libpthread.so.0)
+ 2: frame #8: clone + 0x43 (0x145b6d3198d3 in /lib64/libc.so.6)
+ 2: 
+ 2: [rank2]:[E424 12:21:53.520117037 ProcessGroupNCCL.cpp:612] [Rank 2] Collective WorkNCCL(SeqNum=119, OpType=ALLREDUCE, NumelIn=14912384, NumelOut=14912384, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 2: Last error:
+ 2: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<45678>
+ 2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145a4927205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145a4a4e0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145a4a4e76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #3: c10d::ProcessGroupNCCL::WorkNCCL::isStarted() + 0x58 (0x145a4a4e7a88 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xae4 (0x145a4a4ec4d4 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145a4a4ee597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #6: <unknown function> + 0xe8b93 (0x145b1e0aeb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 2: frame #7: <unknown function> + 0x81ca (0x145b6de491ca in /lib64/libpthread.so.0)
+ 2: frame #8: clone + 0x43 (0x145b6d3198d3 in /lib64/libc.so.6)
+ 2: 
+ 2: [rank2]:[E424 12:21:53.521170240 ProcessGroupNCCL.cpp:612] [Rank 2] Collective WorkNCCL(SeqNum=120, OpType=ALLREDUCE, NumelIn=14912384, NumelOut=14912384, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 2: Last error:
+ 2: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<45678>
+ 2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145a4927205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145a4a4e0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145a4a4e76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #3: c10d::ProcessGroupNCCL::WorkNCCL::isStarted() + 0x58 (0x145a4a4e7a88 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xae4 (0x145a4a4ec4d4 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145a4a4ee597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #6: <unknown function> + 0xe8b93 (0x145b1e0aeb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 2: frame #7: <unknown function> + 0x81ca (0x145b6de491ca in /lib64/libpthread.so.0)
+ 2: frame #8: clone + 0x43 (0x145b6d3198d3 in /lib64/libc.so.6)
+ 2: 
+ 2: [rank2]:[E424 12:21:53.522219044 ProcessGroupNCCL.cpp:612] [Rank 2] Collective WorkNCCL(SeqNum=121, OpType=ALLREDUCE, NumelIn=14912384, NumelOut=14912384, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 2: Last error:
+ 2: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<45678>
+ 2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145a4927205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145a4a4e0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145a4a4e76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #3: c10d::ProcessGroupNCCL::WorkNCCL::isStarted() + 0x58 (0x145a4a4e7a88 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xae4 (0x145a4a4ec4d4 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145a4a4ee597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #6: <unknown function> + 0xe8b93 (0x145b1e0aeb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 2: frame #7: <unknown function> + 0x81ca (0x145b6de491ca in /lib64/libpthread.so.0)
+ 2: frame #8: clone + 0x43 (0x145b6d3198d3 in /lib64/libc.so.6)
+ 2: 
+ 2: [rank2]:[E424 12:21:53.523268980 ProcessGroupNCCL.cpp:612] [Rank 2] Collective WorkNCCL(SeqNum=122, OpType=ALLREDUCE, NumelIn=14912384, NumelOut=14912384, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 2: Last error:
+ 2: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<45678>
+ 2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145a4927205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145a4a4e0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145a4a4e76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #3: c10d::ProcessGroupNCCL::WorkNCCL::isStarted() + 0x58 (0x145a4a4e7a88 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xae4 (0x145a4a4ec4d4 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145a4a4ee597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #6: <unknown function> + 0xe8b93 (0x145b1e0aeb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 2: frame #7: <unknown function> + 0x81ca (0x145b6de491ca in /lib64/libpthread.so.0)
+ 2: frame #8: clone + 0x43 (0x145b6d3198d3 in /lib64/libc.so.6)
+ 2: 
+ 2: [rank2]:[E424 12:21:53.524318427 ProcessGroupNCCL.cpp:612] [Rank 2] Collective WorkNCCL(SeqNum=123, OpType=ALLREDUCE, NumelIn=14912384, NumelOut=14912384, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 2: Last error:
+ 2: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<45678>
+ 2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145a4927205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145a4a4e0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145a4a4e76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #3: c10d::ProcessGroupNCCL::WorkNCCL::isStarted() + 0x58 (0x145a4a4e7a88 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xae4 (0x145a4a4ec4d4 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145a4a4ee597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #6: <unknown function> + 0xe8b93 (0x145b1e0aeb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 2: frame #7: <unknown function> + 0x81ca (0x145b6de491ca in /lib64/libpthread.so.0)
+ 2: frame #8: clone + 0x43 (0x145b6d3198d3 in /lib64/libc.so.6)
+ 2: 
+ 2: [rank2]:[E424 12:21:53.525366635 ProcessGroupNCCL.cpp:612] [Rank 2] Collective WorkNCCL(SeqNum=124, OpType=ALLREDUCE, NumelIn=14912384, NumelOut=14912384, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 2: Last error:
+ 2: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<45678>
+ 2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145a4927205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145a4a4e0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145a4a4e76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #3: c10d::ProcessGroupNCCL::WorkNCCL::isStarted() + 0x58 (0x145a4a4e7a88 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xae4 (0x145a4a4ec4d4 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145a4a4ee597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #6: <unknown function> + 0xe8b93 (0x145b1e0aeb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 2: frame #7: <unknown function> + 0x81ca (0x145b6de491ca in /lib64/libpthread.so.0)
+ 2: frame #8: clone + 0x43 (0x145b6d3198d3 in /lib64/libc.so.6)
+ 2: 
+ 2: [rank2]:[E424 12:21:53.526404017 ProcessGroupNCCL.cpp:612] [Rank 2] Collective WorkNCCL(SeqNum=125, OpType=ALLREDUCE, NumelIn=14912384, NumelOut=14912384, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 2: Last error:
+ 2: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<45678>
+ 2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145a4927205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145a4a4e0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145a4a4e76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #3: c10d::ProcessGroupNCCL::WorkNCCL::isStarted() + 0x58 (0x145a4a4e7a88 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xae4 (0x145a4a4ec4d4 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145a4a4ee597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #6: <unknown function> + 0xe8b93 (0x145b1e0aeb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 2: frame #7: <unknown function> + 0x81ca (0x145b6de491ca in /lib64/libpthread.so.0)
+ 2: frame #8: clone + 0x43 (0x145b6d3198d3 in /lib64/libc.so.6)
+ 2: 
+ 2: [rank2]:[E424 12:21:53.527449775 ProcessGroupNCCL.cpp:612] [Rank 2] Collective WorkNCCL(SeqNum=126, OpType=ALLREDUCE, NumelIn=14912384, NumelOut=14912384, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 2: Last error:
+ 2: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<45678>
+ 2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145a4927205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145a4a4e0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145a4a4e76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #3: c10d::ProcessGroupNCCL::WorkNCCL::isStarted() + 0x58 (0x145a4a4e7a88 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xae4 (0x145a4a4ec4d4 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145a4a4ee597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: frame #6: <unknown function> + 0xe8b93 (0x145b1e0aeb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 2: frame #7: <unknown function> + 0x81ca (0x145b6de491ca in /lib64/libpthread.so.0)
+ 2: frame #8: clone + 0x43 (0x145b6d3198d3 in /lib64/libc.so.6)
+ 2: 
+ 3: [rank3]:[E424 12:21:53.277484606 ProcessGroupNCCL.cpp:612] [Rank 3] Collective WorkNCCL(SeqNum=117, OpType=ALLREDUCE, NumelIn=4359040, NumelOut=4359040, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 3: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 3: Last error:
+ 3: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<34564>
+ 3: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 3: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14c1410b005d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 3: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x14c14231e340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x14c1423256e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x14c14232a474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x14c14232c597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #5: <unknown function> + 0xe8b93 (0x14c215eecb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 3: frame #6: <unknown function> + 0x81ca (0x14c265c871ca in /lib64/libpthread.so.0)
+ 3: frame #7: clone + 0x43 (0x14c2651578d3 in /lib64/libc.so.6)
+ 3: 
+ 3: [rank3]:[E424 12:21:53.278460601 ProcessGroupNCCL.cpp:2303] [PG ID 0 PG GUID 0(default_pg) Rank 3]  failure detected by watchdog at work sequence id: 117 PG status: last enqueued work: 141, last completed work: 116
+ 3: [rank3]:[E424 12:21:53.278567780 ProcessGroupNCCL.cpp:736] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+ 3: [rank3]:[E424 12:21:53.278601799 ProcessGroupNCCL.cpp:2636] [PG ID 0 PG GUID 0(default_pg) Rank 3] First PG on this rank to signal dumping.
+ 9: [rank9]:[E424 12:21:53.695379965 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 9] Observed flight recorder dump signal from another rank via TCPStore.
+ 9: [rank9]:[E424 12:21:53.695486152 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 9] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+ 9: [rank9]:[E424 12:21:53.706053838 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 9] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+11: [rank11]:[E424 12:21:53.707445375 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 11] Observed flight recorder dump signal from another rank via TCPStore.
+11: [rank11]:[E424 12:21:53.707546449 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 11] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+11: [rank11]:[E424 12:21:53.721053313 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 11] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+10: [rank10]:[E424 12:21:53.730284405 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 10] Observed flight recorder dump signal from another rank via TCPStore.
+10: [rank10]:[E424 12:21:53.730410704 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 10] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+10: [rank10]:[E424 12:21:53.750041734 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 10] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+ 3: [rank3]:[E424 12:21:54.574169276 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 3] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+ 3: [rank3]:[E424 12:21:54.574242163 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 3] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+ 6: [rank6]:[E424 12:21:54.755022171 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 6] Observed flight recorder dump signal from another rank via TCPStore.
+ 0: [rank0]:[E424 12:21:54.630017947 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 0] Observed flight recorder dump signal from another rank via TCPStore.
+ 6: [rank6]:[E424 12:21:54.767017806 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 6] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+ 6: [rank6]:[E424 12:21:54.767152097 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 6] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+ 0: [rank0]:[E424 12:21:54.640021427 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 0] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+ 0: [rank0]:[E424 12:21:54.640152895 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 0] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+ 7: [rank7]:[E424 12:21:54.801013107 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 7] Observed flight recorder dump signal from another rank via TCPStore.
+ 7: [rank7]:[E424 12:21:54.813031209 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 7] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+ 4: [rank4]:[E424 12:21:54.821015087 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 4] Observed flight recorder dump signal from another rank via TCPStore.
+ 7: [rank7]:[E424 12:21:54.825047602 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 7] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+ 5: [rank5]:[E424 12:21:54.831970497 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 5] Observed flight recorder dump signal from another rank via TCPStore.
+ 5: [rank5]:[E424 12:21:54.832058855 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 5] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+ 4: [rank4]:[E424 12:21:54.843011399 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 4] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+ 4: [rank4]:[E424 12:21:54.843160161 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 4] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+ 5: [rank5]:[E424 12:21:54.843044124 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 5] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+13: [rank13]:[E424 12:21:54.632016521 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 13] Observed flight recorder dump signal from another rank via TCPStore.
+13: [rank13]:[E424 12:21:54.644057793 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 13] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+12: [rank12]:[E424 12:21:54.645226422 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 12] Observed flight recorder dump signal from another rank via TCPStore.
+12: [rank12]:[E424 12:21:54.645387694 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 12] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+12: [rank12]:[E424 12:21:54.645523999 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 12] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+13: [rank13]:[E424 12:21:54.644252601 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 13] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+14: [rank14]:[E424 12:21:54.668263006 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 14] Observed flight recorder dump signal from another rank via TCPStore.
+14: [rank14]:[E424 12:21:54.668357198 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 14] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+14: [rank14]:[E424 12:21:54.679040287 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 14] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+15: [rank15]:[E424 12:21:54.682439905 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 15] Observed flight recorder dump signal from another rank via TCPStore.
+15: [rank15]:[E424 12:21:54.682565515 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 15] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+15: [rank15]:[E424 12:21:54.682679436 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 15] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+ 8: [rank8]:[E424 12:21:54.676278177 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 8] Observed flight recorder dump signal from another rank via TCPStore.
+ 8: [rank8]:[E424 12:21:54.676408072 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 8] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 141, last completed NCCL work: 116.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+ 8: [rank8]:[E424 12:21:54.676503748 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 8] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+ 3: [rank3]:[E424 12:22:54.688430450 ProcessGroupNCCL.cpp:750] [Rank 3] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+ 3: [rank3]:[E424 12:22:54.688449495 ProcessGroupNCCL.cpp:764] [Rank 3] To avoid data inconsistency, we are taking the entire process down.
+ 3: [rank3]:[E424 12:22:54.688492388 ProcessGroupNCCL.cpp:2119] [PG ID 0 PG GUID 0(default_pg) Rank 3] Process group watchdog thread terminated with exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 3: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 3: Last error:
+ 3: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<34564>
+ 3: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 3: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14c1410b005d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 3: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x14c14231e340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x14c1423256e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x14c14232a474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x14c14232c597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #5: <unknown function> + 0xe8b93 (0x14c215eecb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 3: frame #6: <unknown function> + 0x81ca (0x14c265c871ca in /lib64/libpthread.so.0)
+ 3: frame #7: clone + 0x43 (0x14c2651578d3 in /lib64/libc.so.6)
+ 3: 
+ 3: terminate called after throwing an instance of 'c10::DistBackendError'
+ 3:   what():  [PG ID 0 PG GUID 0(default_pg) Rank 3] Process group watchdog thread terminated with exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 3: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 3: Last error:
+ 3: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<34564>
+ 3: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 3: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14c1410b005d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 3: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x14c14231e340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x14c1423256e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x14c14232a474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x14c14232c597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #5: <unknown function> + 0xe8b93 (0x14c215eecb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 3: frame #6: <unknown function> + 0x81ca (0x14c265c871ca in /lib64/libpthread.so.0)
+ 3: frame #7: clone + 0x43 (0x14c2651578d3 in /lib64/libc.so.6)
+ 3: 
+ 3: Exception raised from run at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2125 (most recent call first):
+ 3: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14c1410b005d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 3: frame #1: <unknown function> + 0x9b5d75 (0x14c141b8cd75 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 3: frame #2: <unknown function> + 0xe8b93 (0x14c215eecb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 3: frame #3: <unknown function> + 0x81ca (0x14c265c871ca in /lib64/libpthread.so.0)
+ 3: frame #4: clone + 0x43 (0x14c2651578d3 in /lib64/libc.so.6)
+ 3: 
+ 4: [rank4]:[E424 12:22:54.827421164 ProcessGroupNCCL.cpp:612] [Rank 4] Collective WorkNCCL(SeqNum=117, OpType=ALLREDUCE, NumelIn=4359040, NumelOut=4359040, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 4: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 4: Last error:
+ 4: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<38398>
+ 4: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 4: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14b67f25505d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 4: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x14b6804c3340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x14b6804ca6e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x14b6804cf474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x14b6804d1597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #5: <unknown function> + 0xe8b93 (0x14b754091b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 4: frame #6: <unknown function> + 0x81ca (0x14b7a3e2c1ca in /lib64/libpthread.so.0)
+ 4: frame #7: clone + 0x43 (0x14b7a32fc8d3 in /lib64/libc.so.6)
+ 4: 
+ 4: [rank4]:[E424 12:22:54.828396945 ProcessGroupNCCL.cpp:2303] [PG ID 0 PG GUID 0(default_pg) Rank 4]  failure detected by watchdog at work sequence id: 117 PG status: last enqueued work: 141, last completed work: 116
+ 4: [rank4]:[E424 12:22:54.828571088 ProcessGroupNCCL.cpp:736] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+srun: error: r102u21n01: task 3: Exited with exit code 134
+ 2: [rank2]:[W424 12:23:53.391031642 socket.cpp:469] [c10d] waitForInput: poll for socket SocketImpl(fd=41, addr=[r102u21n01.mccleary.ycrc.yale.edu]:34496, remote=[r102u21n01.mccleary.ycrc.yale.edu]:48155) returned 0, likely a timeout
+ 2: [rank2]:[W424 12:23:53.391147864 socket.cpp:494] [c10d] waitForInput: socket SocketImpl(fd=41, addr=[r102u21n01.mccleary.ycrc.yale.edu]:34496, remote=[r102u21n01.mccleary.ycrc.yale.edu]:48155) timed out after 120000ms
+ 2: [rank2]: Traceback (most recent call last):
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/11_qwen_fluidft.py", line 266, in main
+ 2: [rank2]:     loss.backward()
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+ 2: [rank2]:     torch.autograd.backward(
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+ 2: [rank2]:     _engine_run_backward(
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+ 2: [rank2]:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+ 2: [rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ 2: [rank2]: torch.distributed.DistBackendError: NCCL error in: /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3780, remote process exited or there was a network error, NCCL version 2.28.9
+ 2: [rank2]: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 2: [rank2]: Last error:
+ 2: [rank2]: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<45678>
+ 2: 
+ 2: [rank2]: During handling of the above exception, another exception occurred:
+ 2: 
+ 2: [rank2]: Traceback (most recent call last):
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/observe/boundary.py", line 149, in boundary
+ 2: [rank2]:     yield b
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/11_qwen_fluidft.py", line 300, in main
+ 2: [rank2]:     session.report_loss(rank=failed_rank)
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/observe/boundary.py", line 210, in report_loss
+ 2: [rank2]:     self.deliver(Loss(device=device))
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/observe/boundary.py", line 184, in deliver
+ 2: [rank2]:     raise _PropagatedEvent(event=event, target=target)
+ 2: [rank2]: fluidft.observe.boundary._PropagatedEvent: event Loss(device=Device(id=1, type='cuda', mem=17179869184, flops=40000000000000.0, node_id=0, state=<DeviceState.ACTIVE: 'active'>, degradation=1.0)) propagated to step
+ 2: 
+ 2: [rank2]: During handling of the above exception, another exception occurred:
+ 2: 
+ 2: [rank2]: Traceback (most recent call last):
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/11_qwen_fluidft.py", line 407, in <module>
+ 2: [rank2]:     main()
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/11_qwen_fluidft.py", line 236, in main
+ 2: [rank2]:     with session.boundary("step"):
+ 2: [rank2]:   File "/usr/lib64/python3.11/contextlib.py", line 158, in __exit__
+ 2: [rank2]:     self.gen.throw(typ, value, traceback)
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/observe/boundary.py", line 154, in boundary
+ 2: [rank2]:     self._handle_event_at_boundary(pe.event, b)
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/observe/boundary.py", line 237, in _handle_event_at_boundary
+ 2: [rank2]:     self.state = self._apply(plan)
+ 2: [rank2]:                  ^^^^^^^^^^^^^^^^^
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/observe/boundary.py", line 254, in _apply
+ 2: [rank2]:     self.backend.execute_transition(plan, result, pre_state)
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/backend/torch/backend.py", line 240, in execute_transition
+ 2: [rank2]:     groups = self.rebuild_groups({
+ 2: [rank2]:              ^^^^^^^^^^^^^^^^^^^^^
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/backend/torch/backend.py", line 122, in rebuild_groups
+ 2: [rank2]:     _, groups = _ops.rebuild_groups(
+ 2: [rank2]:                 ^^^^^^^^^^^^^^^^^^^^
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/backend/torch/ops.py", line 134, in rebuild_groups
+ 2: [rank2]:     out[spec.name] = dist.new_group(
+ 2: [rank2]:                      ^^^^^^^^^^^^^^^
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/c10d_logger.py", line 97, in wrapper
+ 2: [rank2]:     func_return = func(*args, **kwargs)
+ 2: [rank2]:                   ^^^^^^^^^^^^^^^^^^^^^
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/distributed_c10d.py", line 5442, in new_group
+ 2: [rank2]:     return _new_group_with_tag(
+ 2: [rank2]:            ^^^^^^^^^^^^^^^^^^^^
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/distributed_c10d.py", line 5533, in _new_group_with_tag
+ 2: [rank2]:     pg, pg_store = _new_process_group_helper(
+ 2: [rank2]:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ 2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/distributed_c10d.py", line 2253, in _new_process_group_helper
+ 2: [rank2]:     eager_backend.eager_connect_single_device(device_id)
+ 2: [rank2]: torch.distributed.DistBackendError: [1] is setting up NCCL communicator and retrieving ncclUniqueId from [0] via c10d key-value store by key '0', but store->get('0') got error: wait timeout after 120000ms, keys: /0//f17ea15d4a5aecd24c370a9be97d4ee29dde10dc//cuda//0
+ 2: [rank2]: Exception raised from doWait at /pytorch/torch/csrc/distributed/c10d/TCPStore.cpp:603 (most recent call first):
+ 2: [rank2]: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145a4927205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 2: [rank2]: frame #1: <unknown function> + 0x16cf01d (0x145a8038b01d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+ 2: [rank2]: frame #2: c10d::TCPStore::doGet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x2a (0x145a8574775a in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+ 2: [rank2]: frame #3: c10d::TCPStore::get(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x112 (0x145a857478f2 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+ 2: [rank2]: frame #4: c10d::PrefixStore::get(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x36e (0x145a856def9e in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+ 2: [rank2]: frame #5: c10d::ProcessGroupNCCL::broadcastUniqueNCCLID(ncclUniqueId*, bool, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) + 0x744 (0x145a4a4f57f4 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: [rank2]: frame #6: c10d::ProcessGroupNCCL::initNCCLComm(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, c10::Device&, c10d::OpType, int, bool) + 0x845 (0x145a4a4f7035 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: [rank2]: frame #7: c10d::ProcessGroupNCCL::eagerConnectSingleDevice(c10::Device) + 0x253 (0x145a4a4f91f3 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 2: [rank2]: frame #8: <unknown function> + 0xf0b10e (0x145a9529f10e in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_python.so)
+ 2: [rank2]: frame #9: <unknown function> + 0x410215 (0x145a947a4215 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_python.so)
+ 2: [rank2]: <omitting python frames>
+ 2: [rank2]: frame #32: __libc_start_main + 0xe5 (0x145b6d31a7e5 in /lib64/libc.so.6)
+ 2: [rank2]: . This may indicate a possible application crash on rank 0 or a network set up issue.
+ 2: [W424 12:23:54.576195523 ProcessGroupNCCL.cpp:1575] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+ 4: [rank4]:[E424 12:23:55.686732336 ProcessGroupNCCL.cpp:750] [Rank 4] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+ 4: [rank4]:[E424 12:23:55.686755926 ProcessGroupNCCL.cpp:764] [Rank 4] To avoid data inconsistency, we are taking the entire process down.
+ 4: [rank4]:[E424 12:23:55.686814407 ProcessGroupNCCL.cpp:2119] [PG ID 0 PG GUID 0(default_pg) Rank 4] Process group watchdog thread terminated with exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 4: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 4: Last error:
+ 4: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<38398>
+ 4: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 4: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14b67f25505d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 4: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x14b6804c3340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x14b6804ca6e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x14b6804cf474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x14b6804d1597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #5: <unknown function> + 0xe8b93 (0x14b754091b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 4: frame #6: <unknown function> + 0x81ca (0x14b7a3e2c1ca in /lib64/libpthread.so.0)
+ 4: frame #7: clone + 0x43 (0x14b7a32fc8d3 in /lib64/libc.so.6)
+ 4: 
+ 4: terminate called after throwing an instance of 'c10::DistBackendError'
+ 4:   what():  [PG ID 0 PG GUID 0(default_pg) Rank 4] Process group watchdog thread terminated with exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 4: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 4: Last error:
+ 4: socketProgress: Connection closed by remote peer r102u21n01.mccleary.ycrc.yale.edu<38398>
+ 4: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 4: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14b67f25505d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 4: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x14b6804c3340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x14b6804ca6e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x14b6804cf474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x14b6804d1597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #5: <unknown function> + 0xe8b93 (0x14b754091b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 4: frame #6: <unknown function> + 0x81ca (0x14b7a3e2c1ca in /lib64/libpthread.so.0)
+ 4: frame #7: clone + 0x43 (0x14b7a32fc8d3 in /lib64/libc.so.6)
+ 4: 
+ 4: Exception raised from run at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2125 (most recent call first):
+ 4: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14b67f25505d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 4: frame #1: <unknown function> + 0x9b5d75 (0x14b67fd31d75 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 4: frame #2: <unknown function> + 0xe8b93 (0x14b754091b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 4: frame #3: <unknown function> + 0x81ca (0x14b7a3e2c1ca in /lib64/libpthread.so.0)
+ 4: frame #4: clone + 0x43 (0x14b7a32fc8d3 in /lib64/libc.so.6)
+ 4: 
+ 5: [rank5]:[E424 12:23:55.705387805 ProcessGroupNCCL.cpp:612] [Rank 5] Collective WorkNCCL(SeqNum=117, OpType=ALLREDUCE, NumelIn=4359040, NumelOut=4359040, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 5: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 5: Last error:
+ 5: socketProgress: Connection closed by remote peer r102u28n01.mccleary.ycrc.yale.edu<34916>
+ 5: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 5: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1498868c605d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 5: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x149887b34340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x149887b3b6e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x149887b40474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x149887b42597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #5: <unknown function> + 0xe8b93 (0x14995b702b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 5: frame #6: <unknown function> + 0x81ca (0x1499ab49d1ca in /lib64/libpthread.so.0)
+ 5: frame #7: clone + 0x43 (0x1499aa96d8d3 in /lib64/libc.so.6)
+ 5: 
+ 5: [rank5]:[E424 12:23:55.706340687 ProcessGroupNCCL.cpp:2303] [PG ID 0 PG GUID 0(default_pg) Rank 5]  failure detected by watchdog at work sequence id: 117 PG status: last enqueued work: 141, last completed work: 116
+ 5: [rank5]:[E424 12:23:55.706491750 ProcessGroupNCCL.cpp:736] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+srun: error: r102u21n01: task 2: Exited with exit code 1
+srun: error: r102u28n01: task 4: Exited with exit code 134
+ 5: [rank5]:[E424 12:24:55.116859243 ProcessGroupNCCL.cpp:750] [Rank 5] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+ 5: [rank5]:[E424 12:24:55.116877291 ProcessGroupNCCL.cpp:764] [Rank 5] To avoid data inconsistency, we are taking the entire process down.
+ 5: [rank5]:[E424 12:24:55.116928139 ProcessGroupNCCL.cpp:2119] [PG ID 0 PG GUID 0(default_pg) Rank 5] Process group watchdog thread terminated with exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 5: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 5: Last error:
+ 5: socketProgress: Connection closed by remote peer r102u28n01.mccleary.ycrc.yale.edu<34916>
+ 5: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 5: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1498868c605d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 5: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x149887b34340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x149887b3b6e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x149887b40474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x149887b42597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #5: <unknown function> + 0xe8b93 (0x14995b702b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 5: frame #6: <unknown function> + 0x81ca (0x1499ab49d1ca in /lib64/libpthread.so.0)
+ 5: frame #7: clone + 0x43 (0x1499aa96d8d3 in /lib64/libc.so.6)
+ 5: 
+ 5: terminate called after throwing an instance of 'c10::DistBackendError'
+ 5:   what():  [PG ID 0 PG GUID 0(default_pg) Rank 5] Process group watchdog thread terminated with exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 5: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 5: Last error:
+ 5: socketProgress: Connection closed by remote peer r102u28n01.mccleary.ycrc.yale.edu<34916>
+ 5: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 5: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1498868c605d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 5: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x149887b34340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x149887b3b6e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x149887b40474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x149887b42597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #5: <unknown function> + 0xe8b93 (0x14995b702b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 5: frame #6: <unknown function> + 0x81ca (0x1499ab49d1ca in /lib64/libpthread.so.0)
+ 5: frame #7: clone + 0x43 (0x1499aa96d8d3 in /lib64/libc.so.6)
+ 5: 
+ 5: Exception raised from run at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2125 (most recent call first):
+ 5: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1498868c605d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 5: frame #1: <unknown function> + 0x9b5d75 (0x1498873a2d75 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 5: frame #2: <unknown function> + 0xe8b93 (0x14995b702b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 5: frame #3: <unknown function> + 0x81ca (0x1499ab49d1ca in /lib64/libpthread.so.0)
+ 5: frame #4: clone + 0x43 (0x1499aa96d8d3 in /lib64/libc.so.6)
+ 5: 
+ 6: [rank6]:[E424 12:24:55.174197595 ProcessGroupNCCL.cpp:612] [Rank 6] Collective WorkNCCL(SeqNum=117, OpType=ALLREDUCE, NumelIn=4359040, NumelOut=4359040, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 6: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 6: Last error:
+ 6: socketProgress: Connection closed by remote peer r102u28n01.mccleary.ycrc.yale.edu<51498>
+ 6: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 6: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145fb5c6205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 6: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145fb6ed0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145fb6ed76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x145fb6edc474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145fb6ede597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #5: <unknown function> + 0xe8b93 (0x14608aa9eb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 6: frame #6: <unknown function> + 0x81ca (0x1460da8391ca in /lib64/libpthread.so.0)
+ 6: frame #7: clone + 0x43 (0x1460d9d098d3 in /lib64/libc.so.6)
+ 6: 
+ 6: [rank6]:[E424 12:24:55.175161870 ProcessGroupNCCL.cpp:2303] [PG ID 0 PG GUID 0(default_pg) Rank 6]  failure detected by watchdog at work sequence id: 117 PG status: last enqueued work: 141, last completed work: 116
+ 6: [rank6]:[E424 12:24:55.175254086 ProcessGroupNCCL.cpp:736] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+srun: error: r102u28n01: task 5: Exited with exit code 134
+ 6: [rank6]:[E424 12:25:55.590731535 ProcessGroupNCCL.cpp:750] [Rank 6] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+ 6: [rank6]:[E424 12:25:55.590749300 ProcessGroupNCCL.cpp:764] [Rank 6] To avoid data inconsistency, we are taking the entire process down.
+ 6: [rank6]:[E424 12:25:55.590797007 ProcessGroupNCCL.cpp:2119] [PG ID 0 PG GUID 0(default_pg) Rank 6] Process group watchdog thread terminated with exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 6: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 6: Last error:
+ 6: socketProgress: Connection closed by remote peer r102u28n01.mccleary.ycrc.yale.edu<51498>
+ 6: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 6: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145fb5c6205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 6: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145fb6ed0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145fb6ed76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x145fb6edc474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145fb6ede597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #5: <unknown function> + 0xe8b93 (0x14608aa9eb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 6: frame #6: <unknown function> + 0x81ca (0x1460da8391ca in /lib64/libpthread.so.0)
+ 6: frame #7: clone + 0x43 (0x1460d9d098d3 in /lib64/libc.so.6)
+ 6: 
+ 6: terminate called after throwing an instance of 'c10::DistBackendError'
+ 6:   what():  [PG ID 0 PG GUID 0(default_pg) Rank 6] Process group watchdog thread terminated with exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 6: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 6: Last error:
+ 6: socketProgress: Connection closed by remote peer r102u28n01.mccleary.ycrc.yale.edu<51498>
+ 6: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 6: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145fb5c6205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 6: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x145fb6ed0340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x145fb6ed76e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x145fb6edc474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x145fb6ede597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #5: <unknown function> + 0xe8b93 (0x14608aa9eb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 6: frame #6: <unknown function> + 0x81ca (0x1460da8391ca in /lib64/libpthread.so.0)
+ 6: frame #7: clone + 0x43 (0x1460d9d098d3 in /lib64/libc.so.6)
+ 6: 
+ 6: Exception raised from run at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2125 (most recent call first):
+ 6: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x145fb5c6205d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 6: frame #1: <unknown function> + 0x9b5d75 (0x145fb673ed75 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 6: frame #2: <unknown function> + 0xe8b93 (0x14608aa9eb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 6: frame #3: <unknown function> + 0x81ca (0x1460da8391ca in /lib64/libpthread.so.0)
+ 6: frame #4: clone + 0x43 (0x1460d9d098d3 in /lib64/libc.so.6)
+ 6: 
+ 7: [rank7]:[E424 12:25:56.603374805 ProcessGroupNCCL.cpp:612] [Rank 7] Collective WorkNCCL(SeqNum=117, OpType=ALLREDUCE, NumelIn=4359040, NumelOut=4359040, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 7: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 7: Last error:
+ 7: socketProgress: Connection closed by remote peer r102u28n01.mccleary.ycrc.yale.edu<39754>
+ 7: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 7: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14aa0c90805d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 7: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x14aa0db76340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x14aa0db7d6e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x14aa0db82474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x14aa0db84597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #5: <unknown function> + 0xe8b93 (0x14aae1744b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 7: frame #6: <unknown function> + 0x81ca (0x14ab314df1ca in /lib64/libpthread.so.0)
+ 7: frame #7: clone + 0x43 (0x14ab309af8d3 in /lib64/libc.so.6)
+ 7: 
+ 7: [rank7]:[E424 12:25:56.604320783 ProcessGroupNCCL.cpp:2303] [PG ID 0 PG GUID 0(default_pg) Rank 7]  failure detected by watchdog at work sequence id: 117 PG status: last enqueued work: 141, last completed work: 116
+ 7: [rank7]:[E424 12:25:56.604417935 ProcessGroupNCCL.cpp:736] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+srun: error: r102u28n01: task 6: Exited with exit code 134
+ 8: [rank8]:[E424 12:26:56.305377703 ProcessGroupNCCL.cpp:612] [Rank 8] Collective WorkNCCL(SeqNum=117, OpType=ALLREDUCE, NumelIn=4359040, NumelOut=4359040, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 8: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 8: Last error:
+ 8: socketProgress: Connection closed by remote peer r102u28n01.mccleary.ycrc.yale.edu<60476>
+ 8: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 8: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1541ba44c05d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 8: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x1541bb6ba340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 8: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x1541bb6c16e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 8: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x1541bb6c6474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 8: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x1541bb6c8597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 8: frame #5: <unknown function> + 0xe8b93 (0x15428f288b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 8: frame #6: <unknown function> + 0x81ca (0x1542df0231ca in /lib64/libpthread.so.0)
+ 8: frame #7: clone + 0x43 (0x1542de4f38d3 in /lib64/libc.so.6)
+ 8: 
+ 8: [rank8]:[E424 12:26:56.306347528 ProcessGroupNCCL.cpp:2303] [PG ID 0 PG GUID 0(default_pg) Rank 8]  failure detected by watchdog at work sequence id: 117 PG status: last enqueued work: 141, last completed work: 116
+ 8: [rank8]:[E424 12:26:56.306425696 ProcessGroupNCCL.cpp:736] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+ 7: [rank7]:[E424 12:26:56.102428601 ProcessGroupNCCL.cpp:750] [Rank 7] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+ 7: [rank7]:[E424 12:26:56.102446491 ProcessGroupNCCL.cpp:764] [Rank 7] To avoid data inconsistency, we are taking the entire process down.
+ 7: [rank7]:[E424 12:26:56.102494206 ProcessGroupNCCL.cpp:2119] [PG ID 0 PG GUID 0(default_pg) Rank 7] Process group watchdog thread terminated with exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 7: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 7: Last error:
+ 7: socketProgress: Connection closed by remote peer r102u28n01.mccleary.ycrc.yale.edu<39754>
+ 7: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 7: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14aa0c90805d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 7: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x14aa0db76340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x14aa0db7d6e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x14aa0db82474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x14aa0db84597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #5: <unknown function> + 0xe8b93 (0x14aae1744b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 7: frame #6: <unknown function> + 0x81ca (0x14ab314df1ca in /lib64/libpthread.so.0)
+ 7: frame #7: clone + 0x43 (0x14ab309af8d3 in /lib64/libc.so.6)
+ 7: 
+ 7: terminate called after throwing an instance of 'c10::DistBackendError'
+ 7:   what():  [PG ID 0 PG GUID 0(default_pg) Rank 7] Process group watchdog thread terminated with exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+ 7: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+ 7: Last error:
+ 7: socketProgress: Connection closed by remote peer r102u28n01.mccleary.ycrc.yale.edu<39754>
+ 7: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+ 7: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14aa0c90805d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 7: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x14aa0db76340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x14aa0db7d6e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x14aa0db82474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x14aa0db84597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #5: <unknown function> + 0xe8b93 (0x14aae1744b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 7: frame #6: <unknown function> + 0x81ca (0x14ab314df1ca in /lib64/libpthread.so.0)
+ 7: frame #7: clone + 0x43 (0x14ab309af8d3 in /lib64/libc.so.6)
+ 7: 
+ 7: Exception raised from run at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2125 (most recent call first):
+ 7: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14aa0c90805d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+ 7: frame #1: <unknown function> + 0x9b5d75 (0x14aa0d3e4d75 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+ 7: frame #2: <unknown function> + 0xe8b93 (0x14aae1744b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+ 7: frame #3: <unknown function> + 0x81ca (0x14ab314df1ca in /lib64/libpthread.so.0)
+ 7: frame #4: clone + 0x43 (0x14ab309af8d3 in /lib64/libc.so.6)
+ 7: 
+srun: error: r102u28n01: task 7: Exited with exit code 134
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+ 0: slurmstepd: error: *** STEP 3984155.0 ON r102u21n01 CANCELLED AT 2026-04-24T12:27:15 ***
+slurmstepd: error: *** JOB 3984155 ON r102u21n01 CANCELLED AT 2026-04-24T12:27:15 ***

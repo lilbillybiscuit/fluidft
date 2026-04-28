@@ -1,0 +1,24 @@
+allocation nodes=r106u20n01,r106u28n01
+ntasks=8 model=Qwen/Qwen2.5-0.5B-Instruct modes=torchft
+data=/vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+torch master=r106u20n01:48089
+coordinator=http://r106u20n01:47089
+prefetched Qwen/Qwen2.5-0.5B-Instruct
+start mode=torchft run_id=qwen-control-3984089-torchft
+torchft torchrun nodes=2 nproc_per_node=4
+1: runtime rank=7 local_rank=3 world=8 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+1: runtime rank=4 local_rank=0 world=8 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+1: runtime rank=5 local_rank=1 world=8 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+1: runtime rank=6 local_rank=2 world=8 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=1 local_rank=1 world=8 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=0 local_rank=0 world=8 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=2 local_rank=2 world=8 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=3 local_rank=3 world=8 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: loaded 7473 real examples from /vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+0: torchft step=1 loss=3.4879
+0: torchft step=2 loss=1.3965
+0: torchft step=3 loss=1.4578
+0: torchft step=4 loss=0.8504
+mode=torchft status=1
+coordinator events: jobs/logs/qwen_control_3984089.jsonl
+failed modes: torchft

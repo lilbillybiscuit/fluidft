@@ -1,6 +1,6 @@
 """Microbenchmark: where does ncclCommSplit cost come from on T4?
 
-Background. The PgCache optimization (fluidft.pg_cache.PgCache) hides the
+Background. The PgCache optimization (fluidft.backend.torch.pg_cache.PgCache) hides the
 50--70 ms ncclCommSplit floor by pre-building leave-one-out subgroups at
 training-loop start. To know whether it makes sense to push the optimization
 *deeper* -- into NCCL itself, by sharing communicator state across multiple

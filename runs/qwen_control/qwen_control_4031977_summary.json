@@ -1,0 +1,75 @@
+{
+  "path": "jobs/logs/qwen_control_4031977.jsonl",
+  "runs": {
+    "qwen-control-4031977-nvrx": {
+      "completed": false,
+      "events": 954,
+      "exit_codes": {
+        "0": -9,
+        "1": -9,
+        "2": -9,
+        "3": -9
+      },
+      "failed_after_restarts": true,
+      "fault_ranks": [
+        1
+      ],
+      "fault_to_next_metric_s": 42.48552417755127,
+      "final_loss": 2.316192626953125,
+      "final_step": 4,
+      "framework": "nvrx",
+      "median_step_gap_s": 62.63800358772278,
+      "metric_count": 20,
+      "observed_restarts": 3,
+      "ready_ranks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ready_to_first_metric_s": 5.344849109649658,
+      "registered_ranks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sidecar_commands": [
+        {
+          "command": "kill",
+          "rank": 1,
+          "signal": "SIGKILL"
+        }
+      ],
+      "trainer_elapsed_s": null,
+      "unique_rank_pids": {
+        "0": [
+          4023503,
+          4023798,
+          4024124,
+          4024489
+        ],
+        "1": [
+          4023502,
+          4023797,
+          4024123,
+          4024486
+        ],
+        "2": [
+          4023504,
+          4023796,
+          4024125,
+          4024488
+        ],
+        "3": [
+          4023511,
+          4023795,
+          4024126,
+          4024487
+        ]
+      },
+      "wall_event_span_s": 247.30156683921814,
+      "worker_generations": 4
+    }
+  }
+}

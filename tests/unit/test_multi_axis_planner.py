@@ -23,8 +23,8 @@ from __future__ import annotations
 import pytest
 
 import fluidft as flft
-from fluidft.axes import Replicated, Sharded, Staged
-from fluidft.events import Loss, NodeLoss
+from fluidft.compute.axes import Replicated, Sharded, Staged
+from fluidft.observe.events import Loss, NodeLoss
 
 from _state_helpers import make_state, small_param
 
@@ -184,8 +184,8 @@ class TestNoDpAvailable:
     ):
         """Without a Replicated axis to drop, the planner must Shrink. With
         TP shape 16 (divisible by 1) and PP num_layers 8 (divisible by 1),
-        both Shrink(pp,1) and Shrink(tp,1) are feasible. The cheaper one
-        wins."""
+        PP recovery uses RepartitionStage so the exact failed stage is removed;
+        TP recovery still uses Shrink when it is cheaper/valid."""
         # Pick device 0 = dp=0, pp=0, tp=0
         failed = dp1_pp2_tp2_state.mesh.devices[0]
         plan = planner.plan(dp1_pp2_tp2_state, Loss(device=failed))
@@ -202,12 +202,14 @@ class TestNoDpAvailable:
     def test_loss_picks_one_of_pp_or_tp_shrink(self, dp1_pp2_tp2_state, planner):
         failed = dp1_pp2_tp2_state.mesh.devices[0]
         plan = planner.plan(dp1_pp2_tp2_state, Loss(device=failed))
-        assert isinstance(plan, (flft.Shrink, flft.CheckpointFallback)), (
-            f"expected Shrink or CkptFallback on DP=1 mesh; got {type(plan).__name__}"
+        assert isinstance(plan, (flft.RepartitionStage, flft.Shrink, flft.CheckpointFallback)), (
+            f"expected PP RepartitionStage, Shrink, or CkptFallback on DP=1 mesh; got {type(plan).__name__}"
         )
         if isinstance(plan, flft.Shrink):
             assert plan.axis_name in ("pp", "tp")
             assert plan.new_size == 1
+        if isinstance(plan, flft.RepartitionStage):
+            assert plan.axis_name == "pp"
 
 
 # ---------------------------------------------------------------------------
@@ -270,9 +272,9 @@ class TestPpOnlyAxisFailure:
     def test_pp_loss_picks_shrink(self, pp_only_state, planner):
         failed = pp_only_state.mesh.devices[2]
         plan = planner.plan(pp_only_state, Loss(device=failed))
-        assert isinstance(plan, flft.Shrink)
+        assert isinstance(plan, flft.RepartitionStage)
         assert plan.axis_name == "pp"
-        assert plan.new_size == 3
+        assert plan.failed_position == 2
         # Validity: 8 layers can be repartitioned across 3 stages.
         new_state = plan.apply(pp_only_state).new_state
         assert flft.validate(new_state).ok
@@ -286,7 +288,7 @@ class TestPpOnlyAxisFailure:
 
 class TestCrossAxisCostOrdering:
     def test_dp_drop_cheapest_on_3d_mesh(self, dp2_pp2_tp2_state):
-        from fluidft.cost import cost
+        from fluidft.compute.cost import cost
         drop_dp = flft.DropUnit(axis_name="dp", axis_position=0)
         shrink_tp = flft.Shrink(axis_name="tp", new_size=1)
         shrink_pp = flft.Shrink(axis_name="pp", new_size=1)

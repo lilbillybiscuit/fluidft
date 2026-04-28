@@ -1,0 +1,21 @@
+allocation nodes=r109u12n01
+ntasks=4 model=Qwen/Qwen2.5-0.5B-Instruct modes=fluidft,torchft,nvrx
+data=/vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+torch master=r109u12n01:51748
+coordinator=http://r109u12n01:50748
+prefetched Qwen/Qwen2.5-0.5B-Instruct
+start mode=fluidft run_id=qwen-postinit-4037681rerun-fluidft
+0: runtime rank=0 local_rank=0 world=4 cuda_available=False cuda_count=1 cuda_visible=0
+2: runtime rank=2 local_rank=0 world=4 cuda_available=False cuda_count=1 cuda_visible=0
+1: runtime rank=1 local_rank=0 world=4 cuda_available=False cuda_count=0 cuda_visible=0
+3: runtime rank=3 local_rank=0 world=4 cuda_available=False cuda_count=1 cuda_visible=0
+0: loaded 7457 train examples and 16 eval examples from /vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+0: fluidft step=0 loss=3.4769
+0: fluidft step=1 loss=3.5567
+mode=fluidft status=143
+start mode=torchft run_id=qwen-postinit-4037681rerun-torchft
+torchft torchrun nodes=1 nproc_per_node=4
+0: runtime rank=1 local_rank=1 world=4 cuda_available=False cuda_count=0 cuda_visible=0,1,2,3
+0: runtime rank=3 local_rank=3 world=4 cuda_available=False cuda_count=0 cuda_visible=0,1,2,3
+0: runtime rank=2 local_rank=2 world=4 cuda_available=False cuda_count=0 cuda_visible=0,1,2,3
+0: runtime rank=0 local_rank=0 world=4 cuda_available=False cuda_count=0 cuda_visible=0,1,2,3

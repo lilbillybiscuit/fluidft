@@ -1,0 +1,741 @@
+torchft::lighthouse: 2026-04-24T11:49:21.377-04:00 - INFO Lighthouse listening on: http://r106u20n01.mccleary.ycrc.yale.edu:29510
+torchft::lighthouse: 2026-04-24T11:49:43.996-04:00 - INFO got quorum request for replica qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901
+torchft::lighthouse: 2026-04-24T11:49:43.996-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:44.013-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:44.113-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:44.215-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:44.315-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:44.417-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:44.518-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:44.619-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:44.720-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:44.821-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:44.922-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:45.024-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:45.125-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:45.226-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:45.328-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:45.429-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:45.529-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:45.631-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:45.731-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:45.833-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:45.934-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:46.036-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:46.137-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:46.237-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:46.339-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:46.440-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:46.540-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:46.642-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:46.743-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:46.844-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:46.946-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:47.046-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:47.148-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:47.248-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:47.350-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:47.450-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:47.552-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:47.652-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:47.754-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:47.855-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:47.956-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:48.057-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:48.158-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:48.259-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:48.361-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:48.462-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:48.562-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:48.664-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:48.765-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:48.866-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:48.967-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:49.069-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:49.170-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:49.271-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:49.371-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:49.473-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:49.574-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:49.674-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:49.776-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:49.877-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:49.979-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:50.080-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:50.180-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:50.282-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:50.383-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:50.484-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:50.585-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:50.685-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:50.787-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:50.888-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:50.989-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:51.091-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:51.191-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:51.293-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:51.394-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:51.494-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:51.596-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:51.697-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:51.797-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:51.899-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:52.000-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:52.101-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:52.202-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:52.302-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:52.404-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:52.504-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:52.606-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:52.706-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:52.808-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:52.909-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:53.010-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:53.110-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:53.212-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:53.312-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:53.414-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:53.515-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:53.617-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:53.718-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:53.819-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:53.919-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:54.021-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:54.122-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:54.224-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:54.325-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:54.426-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:54.527-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:54.628-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:54.729-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:54.830-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:54.931-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:55.033-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:55.133-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:55.235-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:55.335-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:55.437-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:55.538-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:55.638-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:55.740-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:55.841-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:55.943-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:56.044-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:56.144-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:56.246-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:56.346-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:56.448-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:56.548-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:56.650-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:56.750-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:56.852-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:56.952-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:57.054-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:57.155-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:57.256-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:57.356-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:57.458-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:57.559-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:57.661-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:57.761-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:57.863-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:57.964-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:58.065-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:58.166-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:58.268-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:58.369-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:58.469-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:58.571-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:58.671-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:58.773-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:58.874-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:58.975-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:59.075-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:59.177-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:59.278-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:59.380-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:59.481-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:59.581-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:59.683-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:59.783-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:59.885-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:49:59.986-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:00.087-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:00.188-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:00.289-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:00.390-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:00.491-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:00.592-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:00.693-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:00.793-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:00.895-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:00.995-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:01.097-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:01.198-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:01.299-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:01.400-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:01.500-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:01.602-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:01.702-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:01.804-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:01.905-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:02.006-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:02.107-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:02.207-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:02.309-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:02.409-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:02.511-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:02.612-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:02.713-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:02.814-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:02.915-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:03.016-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:03.118-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:03.219-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:03.319-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:03.421-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:03.521-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:03.623-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:03.723-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:03.825-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:03.926-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:04.028-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:04.129-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:04.230-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:04.331-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:04.432-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:04.534-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:04.635-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:04.737-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:04.837-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:04.938-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:05.040-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:05.141-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:05.242-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:05.343-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:05.444-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:05.545-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:05.645-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:05.747-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:05.847-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:05.949-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:06.050-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:06.151-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:06.252-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:06.353-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:06.453-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:06.555-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:06.656-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:06.756-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:06.858-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:06.958-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:07.060-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:07.161-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:07.261-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:07.363-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:07.463-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:07.565-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:07.666-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:07.766-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:07.868-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:07.969-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:08.070-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:08.172-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:08.273-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:08.375-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:08.475-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:08.577-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:08.677-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:08.779-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:08.879-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:08.981-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:09.082-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:09.183-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:09.284-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:09.386-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:09.487-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:09.587-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:09.689-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:09.789-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:09.891-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:09.991-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:10.093-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:10.194-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:10.294-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:10.396-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:10.497-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:10.599-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:10.700-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:10.801-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:10.902-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:11.003-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:11.104-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:11.206-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:11.307-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:11.408-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:11.509-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:11.610-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:11.710-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:11.812-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:11.913-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:12.015-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:12.116-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:12.217-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:12.317-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:12.419-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:12.520-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:12.622-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:12.723-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:12.824-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:12.926-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:13.027-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:13.127-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:13.229-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:13.329-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:13.431-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:13.532-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:13.632-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:13.734-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:13.835-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:13.935-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:14.037-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:14.137-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:14.239-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:14.340-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:14.441-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:14.541-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:14.643-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:14.743-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:14.845-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:14.945-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:15.046-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:15.148-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:15.249-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:15.350-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:15.451-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:15.551-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:15.653-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:15.753-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:15.855-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:15.956-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:16.058-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:16.159-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:16.260-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:16.361-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:16.463-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:16.564-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:16.665-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:16.766-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:16.867-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:16.968-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:17.070-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:17.171-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:17.271-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:17.373-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:17.473-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:17.575-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:17.676-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:17.776-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:17.878-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:17.978-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:18.080-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:18.180-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:18.282-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:18.382-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:18.484-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:18.585-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:18.687-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:18.788-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:18.888-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:18.990-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:19.090-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:19.192-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:19.293-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:19.394-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:19.495-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:19.595-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:19.697-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:19.798-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:19.899-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:20.000-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:20.100-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:20.202-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:20.303-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:20.404-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:20.505-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:20.607-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:20.708-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:20.808-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:20.910-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:21.011-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:21.111-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:21.213-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:21.313-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:21.415-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:21.516-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:21.616-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:21.718-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:21.819-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:21.920-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:22.020-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:22.122-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:22.223-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:22.324-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:22.424-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:22.526-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:22.626-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:22.728-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:22.829-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:22.929-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:23.031-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:23.132-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:23.234-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:23.335-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:23.436-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:23.537-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:23.638-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:23.739-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:23.841-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:23.942-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:24.043-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:24.144-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:24.245-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:24.346-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:24.447-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:24.548-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:24.648-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:24.750-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:24.851-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:24.951-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:25.053-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:25.154-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:25.254-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:25.356-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:25.456-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:25.558-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:25.659-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:25.760-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:25.861-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:25.961-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:26.063-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:26.164-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:26.265-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:26.367-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:26.468-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:26.569-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:26.671-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:26.772-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:26.873-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:26.973-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:27.075-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:27.176-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:27.277-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:27.378-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:27.478-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:27.580-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:27.681-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:27.782-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:27.883-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:27.984-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:28.085-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:28.186-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:28.288-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:28.389-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:28.489-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:28.591-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:28.691-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:28.793-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:28.894-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:28.995-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:29.096-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:29.197-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:29.298-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:29.398-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:29.500-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:29.600-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:29.702-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:29.802-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:29.904-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:30.004-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:30.106-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:30.207-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:30.308-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:30.408-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:30.510-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:30.610-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:30.712-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:30.813-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:30.915-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:31.016-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:31.117-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:31.218-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:31.318-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:31.420-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:31.521-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:31.622-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:31.723-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:31.825-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:31.925-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:32.027-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:32.127-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:32.229-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:32.329-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:32.431-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:32.531-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:32.633-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:32.734-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:32.835-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:32.936-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:33.037-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:33.138-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:33.239-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:33.340-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:33.442-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:33.542-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:33.644-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:33.745-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:33.846-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:33.947-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:34.048-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:34.148-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:34.250-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:34.351-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:34.452-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:34.553-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:34.654-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:34.755-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:34.856-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:34.957-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:35.057-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:35.159-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:35.260-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:35.362-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:35.463-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:35.564-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:35.665-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:35.765-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:35.866-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:35.968-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:36.069-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:36.170-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:36.271-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:36.372-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:36.473-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:36.574-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:36.674-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:36.776-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:36.877-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:36.978-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:37.079-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:37.180-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:37.282-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:37.382-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:37.484-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:37.584-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:37.686-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:37.786-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:37.888-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:37.989-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:38.091-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:38.192-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:38.293-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:38.393-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:38.495-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:38.596-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:38.696-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:38.798-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:38.899-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:39.001-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:39.101-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:39.203-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:39.304-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:39.405-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:39.506-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:39.606-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:39.708-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:39.809-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:39.910-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:40.011-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:40.112-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:40.212-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:40.314-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:40.414-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:40.516-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:40.616-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:40.718-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:40.819-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:40.921-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:41.022-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:41.124-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:41.225-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:41.326-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:41.427-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:41.528-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:41.629-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:41.730-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:41.831-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:41.931-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:42.033-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:42.134-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:42.236-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:42.336-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:42.438-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:42.538-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:42.640-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:42.741-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:42.842-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:42.943-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:43.043-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:43.145-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:43.246-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:43.347-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:43.448-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:43.549-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:43.650-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:43.751-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:43.851-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:43.953-04:00 - INFO default: Valid quorum with 1 participants, waiting for stragglers due to join timeout
+torchft::lighthouse: 2026-04-24T11:50:44.054-04:00 - INFO default: Valid quorum found
+torchft::lighthouse: 2026-04-24T11:50:44.054-04:00 - INFO default: Detected quorum change, bumping quorum_id to 1
+torchft::lighthouse: 2026-04-24T11:50:44.054-04:00 - INFO default: Quorum! Quorum { quorum_id: 1, participants: [QuorumMember { replica_id: "qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901", address: "http://r106u20n01.mccleary.ycrc.yale.edu:29600", store_address: "r106u20n01.mccleary.ycrc.yale.edu:44955", step: 0, world_size: 8 }], created: Some(Timestamp { seconds: 1777045844, nanos: 54125533 }) }
+torchft::lighthouse: 2026-04-24T11:50:44.155-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:44.256-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:44.358-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:44.458-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:44.559-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:44.661-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:44.762-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:44.863-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:44.964-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:45.065-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:45.166-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:45.267-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:45.369-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:45.470-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:45.571-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:45.672-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:45.772-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:45.873-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:45.975-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:46.076-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:46.177-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:46.278-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:46.378-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:46.479-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:46.580-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:46.682-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:46.783-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:46.884-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:46.985-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:47.086-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:47.186-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:47.288-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:47.389-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:47.489-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:47.591-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:47.692-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:47.792-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:47.894-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:47.995-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:48.095-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:48.197-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:48.298-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:48.400-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:48.501-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:48.602-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:48.703-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:48.803-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:48.904-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:49.005-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:49.106-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:49.208-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:49.308-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:49.410-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:49.511-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:49.613-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:49.714-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:49.814-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:49.916-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:49.975-04:00 - INFO got quorum request for replica qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901
+torchft::lighthouse: 2026-04-24T11:50:49.975-04:00 - INFO default: Fast quorum found!
+torchft::lighthouse: 2026-04-24T11:50:49.975-04:00 - INFO default: Quorum! Quorum { quorum_id: 1, participants: [QuorumMember { replica_id: "qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901", address: "http://r106u20n01.mccleary.ycrc.yale.edu:29600", store_address: "r106u20n01.mccleary.ycrc.yale.edu:44955", step: 1, world_size: 8 }], created: Some(Timestamp { seconds: 1777045849, nanos: 975909100 }) }
+torchft::lighthouse: 2026-04-24T11:50:50.016-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:50.118-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:50.219-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:50.320-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:50.388-04:00 - INFO got quorum request for replica qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901
+torchft::lighthouse: 2026-04-24T11:50:50.388-04:00 - INFO default: Fast quorum found!
+torchft::lighthouse: 2026-04-24T11:50:50.388-04:00 - INFO default: Quorum! Quorum { quorum_id: 1, participants: [QuorumMember { replica_id: "qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901", address: "http://r106u20n01.mccleary.ycrc.yale.edu:29600", store_address: "r106u20n01.mccleary.ycrc.yale.edu:44955", step: 2, world_size: 8 }], created: Some(Timestamp { seconds: 1777045850, nanos: 388802622 }) }
+torchft::lighthouse: 2026-04-24T11:50:50.420-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:50.522-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:50.623-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:50.687-04:00 - INFO got quorum request for replica qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901
+torchft::lighthouse: 2026-04-24T11:50:50.687-04:00 - INFO default: Fast quorum found!
+torchft::lighthouse: 2026-04-24T11:50:50.687-04:00 - INFO default: Quorum! Quorum { quorum_id: 1, participants: [QuorumMember { replica_id: "qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901", address: "http://r106u20n01.mccleary.ycrc.yale.edu:29600", store_address: "r106u20n01.mccleary.ycrc.yale.edu:44955", step: 3, world_size: 8 }], created: Some(Timestamp { seconds: 1777045850, nanos: 687635043 }) }
+torchft::lighthouse: 2026-04-24T11:50:50.724-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:50.825-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:50.926-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:51.026-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:51.128-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:51.230-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:51.330-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:51.330-04:00 - INFO got quorum request for replica qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901
+torchft::lighthouse: 2026-04-24T11:50:51.331-04:00 - INFO default: Fast quorum found!
+torchft::lighthouse: 2026-04-24T11:50:51.331-04:00 - INFO default: Quorum! Quorum { quorum_id: 1, participants: [QuorumMember { replica_id: "qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901", address: "http://r106u20n01.mccleary.ycrc.yale.edu:29600", store_address: "r106u20n01.mccleary.ycrc.yale.edu:44955", step: 4, world_size: 8 }], created: Some(Timestamp { seconds: 1777045851, nanos: 331006552 }) }
+torchft::lighthouse: 2026-04-24T11:50:51.432-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:51.532-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:51.634-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:51.672-04:00 - INFO got quorum request for replica qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901
+torchft::lighthouse: 2026-04-24T11:50:51.672-04:00 - INFO default: Fast quorum found!
+torchft::lighthouse: 2026-04-24T11:50:51.672-04:00 - INFO default: Quorum! Quorum { quorum_id: 1, participants: [QuorumMember { replica_id: "qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901", address: "http://r106u20n01.mccleary.ycrc.yale.edu:29600", store_address: "r106u20n01.mccleary.ycrc.yale.edu:44955", step: 5, world_size: 8 }], created: Some(Timestamp { seconds: 1777045851, nanos: 672403811 }) }
+torchft::lighthouse: 2026-04-24T11:50:51.734-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:51.836-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:51.937-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:52.015-04:00 - INFO got quorum request for replica qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901
+torchft::lighthouse: 2026-04-24T11:50:52.015-04:00 - INFO default: Fast quorum found!
+torchft::lighthouse: 2026-04-24T11:50:52.015-04:00 - INFO default: Quorum! Quorum { quorum_id: 1, participants: [QuorumMember { replica_id: "qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901", address: "http://r106u20n01.mccleary.ycrc.yale.edu:29600", store_address: "r106u20n01.mccleary.ycrc.yale.edu:44955", step: 6, world_size: 8 }], created: Some(Timestamp { seconds: 1777045852, nanos: 15259885 }) }
+torchft::lighthouse: 2026-04-24T11:50:52.039-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:52.140-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:52.241-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:52.342-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:52.365-04:00 - INFO got quorum request for replica qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901
+torchft::lighthouse: 2026-04-24T11:50:52.365-04:00 - INFO default: Fast quorum found!
+torchft::lighthouse: 2026-04-24T11:50:52.365-04:00 - INFO default: Quorum! Quorum { quorum_id: 1, participants: [QuorumMember { replica_id: "qwen_torchft_031d910de-60c6-424d-abe0-13440db2a901", address: "http://r106u20n01.mccleary.ycrc.yale.edu:29600", store_address: "r106u20n01.mccleary.ycrc.yale.edu:44955", step: 7, world_size: 8 }], created: Some(Timestamp { seconds: 1777045852, nanos: 365042079 }) }
+torchft::lighthouse: 2026-04-24T11:50:52.442-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:52.544-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:52.645-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:52.746-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:52.847-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:52.948-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:53.049-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:53.150-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:53.250-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:53.352-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:53.453-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:53.554-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:53.654-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:53.755-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:53.857-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:53.957-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:54.059-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:54.159-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:54.261-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:54.362-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:54.462-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:54.563-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:54.665-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:54.766-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:54.867-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:54.968-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:55.069-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:55.170-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:55.272-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:55.373-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:55.474-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:55.575-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:55.676-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:55.777-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:55.878-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:55.980-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:56.081-04:00 - INFO default: No quorum, only have 0 participants, need 1
+torchft::lighthouse: 2026-04-24T11:50:56.182-04:00 - INFO default: No quorum, only have 0 participants, need 1

@@ -1,0 +1,961 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 7769.16it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: W0424 06:58:53.579000 2120497 torch/distributed/run.py:851] 
+0: W0424 06:58:53.579000 2120497 torch/distributed/run.py:851] *****************************************
+0: W0424 06:58:53.579000 2120497 torch/distributed/run.py:851] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+0: W0424 06:58:53.579000 2120497 torch/distributed/run.py:851] *****************************************
+2: W0424 06:58:54.092000 190354 torch/distributed/run.py:851] 
+2: W0424 06:58:54.092000 190354 torch/distributed/run.py:851] *****************************************
+2: W0424 06:58:54.092000 190354 torch/distributed/run.py:851] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+2: W0424 06:58:54.092000 190354 torch/distributed/run.py:851] *****************************************
+1: W0424 06:58:54.425000 412618 torch/distributed/run.py:851] 
+1: W0424 06:58:54.425000 412618 torch/distributed/run.py:851] *****************************************
+1: W0424 06:58:54.425000 412618 torch/distributed/run.py:851] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+1: W0424 06:58:54.425000 412618 torch/distributed/run.py:851] *****************************************
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 40156.76it/s]
+0: Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39716.19it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 36850.10it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 36020.73it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39128.49it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 37506.88it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39100.82it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 17347.41it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39773.34it/s]
+2: Loading weights: 100%|██████████| 290/290 [00:00<00:00, 17856.49it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 13215.43it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 33486.07it/s]
+0: torchft::manager: 2026-04-24T06:59:17.099-04:00 - INFO Manager qwen_torchft_00b8fa1d2-10cc-4346-9048-922412513e0c listening on http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T06:59:17.099-04:00 - INFO Manager: connecting to lighthouse at http://r102u36n01:29510
+0: torchft::manager: 2026-04-24T06:59:17.099-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T06:59:17.198-04:00 - INFO default: got quorum request for rank 0
+0: torchft::manager: 2026-04-24T06:59:17.217-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T06:59:17.279-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T06:59:17.305-04:00 - INFO default: got quorum request for rank 1
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T06:59:17.406-04:00 - INFO default: got quorum request for rank 2
+0: torchft::manager: 2026-04-24T06:59:17.438-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T06:59:17.513-04:00 - INFO default: got quorum request for rank 3
+0: [W424 06:59:17.372994952 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: [W424 06:59:17.416974440 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: [W424 06:59:17.498458782 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+1: torchft::manager: 2026-04-24T06:59:17.804-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: [W424 06:59:17.580083953 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+1: torchft::manager: 2026-04-24T06:59:17.914-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T06:59:17.917-04:00 - INFO default: got quorum request for rank 7
+1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T06:59:18.034-04:00 - INFO default: got quorum request for rank 5
+1: torchft::manager: 2026-04-24T06:59:18.067-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: torchft::manager: 2026-04-24T06:59:18.067-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T06:59:18.175-04:00 - INFO default: got quorum request for rank 4
+0: torchft::manager: 2026-04-24T06:59:18.176-04:00 - INFO default: got quorum request for rank 6
+1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+1: [W424 06:59:18.824554912 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+1: [W424 06:59:18.924908870 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+2: torchft::manager: 2026-04-24T06:59:18.332-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T06:59:18.418-04:00 - INFO default: got quorum request for rank 11
+1: [W424 06:59:18.090433189 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+1: [W424 06:59:18.111697055 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+2: torchft::manager: 2026-04-24T06:59:18.534-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: torchft::manager: 2026-04-24T06:59:18.558-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T06:59:18.564-04:00 - INFO default: got quorum request for rank 10
+0: torchft::manager: 2026-04-24T06:59:18.640-04:00 - INFO default: got quorum request for rank 8
+2: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+2: torchft::manager: 2026-04-24T06:59:18.906-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T06:59:18.988-04:00 - INFO default: got quorum request for rank 9
+0: torchft::manager: 2026-04-24T06:59:18.988-04:00 - INFO default: all workers joined -- starting quorum
+0: torchft::manager: 2026-04-24T06:59:18.988-04:00 - INFO Manager: connecting to lighthouse at http://r102u36n01:29510
+2: [W424 06:59:19.723568918 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+2: [W424 06:59:19.938567559 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+2: [W424 06:59:19.995155594 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+2: [W424 06:59:19.094749164 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: W0424 06:59:38.374000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2120798 closing signal SIGTERM
+0: W0424 06:59:38.375000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2120800 closing signal SIGTERM
+0: W0424 06:59:38.375000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2120804 closing signal SIGTERM
+0: E0424 06:59:38.422000 2120497 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 137) local_rank: 1 (pid: 2120799) of binary: bash
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 115, in main
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 115, in main
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 115, in main
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2:     loss.backward()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 115, in main
+2:     main()
+2:     loss.backward()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 115, in main
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+2:     loss.backward()
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 115, in main
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 115, in main
+1:     loss.backward()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 115, in main
+1:     loss.backward()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+2:     torch.autograd.backward(
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+2:     torch.autograd.backward(
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+2:     loss.backward()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+1:     loss.backward()
+1:     loss.backward()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+2:     torch.autograd.backward(
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+2:     _engine_run_backward(
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+2:     _engine_run_backward(
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+2:     _engine_run_backward(
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+1:     torch.autograd.backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+1:     torch.autograd.backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+1:     torch.autograd.backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+1:     torch.autograd.backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+1:     _engine_run_backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+2:     torch.autograd.backward(
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+2:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+2:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/ddp.py", line 71, in _comm_hook
+2:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+2:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/ddp.py", line 71, in _comm_hook
+2:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+2:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/ddp.py", line 71, in _comm_hook
+1:     _engine_run_backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+1:     _engine_run_backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+2:     _engine_run_backward(
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+2:     return state.allreduce(bucket.buffer())
+2:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 220, in allreduce
+1:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/ddp.py", line 71, in _comm_hook
+2:     return state.allreduce(bucket.buffer())
+2:     return state.allreduce(bucket.buffer())
+2:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 220, in allreduce
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 220, in allreduce
+1:     _engine_run_backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+1:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/ddp.py", line 71, in _comm_hook
+1:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/ddp.py", line 71, in _comm_hook
+1:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:     return state.allreduce(bucket.buffer())
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/ddp.py", line 71, in _comm_hook
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 220, in allreduce
+2:     self.wait_quorum()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 370, in wait_quorum
+2:     self.wait_quorum()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 370, in wait_quorum
+2:     self.wait_quorum()
+1:     return state.allreduce(bucket.buffer())
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 370, in wait_quorum
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 220, in allreduce
+1:     return state.allreduce(bucket.buffer())
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:     self.wait_quorum()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 220, in allreduce
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 370, in wait_quorum
+1:     return state.allreduce(bucket.buffer())
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 220, in allreduce
+1:     self.wait_quorum()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 370, in wait_quorum
+2:     self._quorum_future.result()
+2:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 456, in result
+2:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+2:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/ddp.py", line 71, in _comm_hook
+2:     return self.__get_result()
+2:            ^^^^^^^^^^^^^^^^^^^
+2:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+2:     raise self._exception
+2:     self._quorum_future.result()
+2:   File "/usr/lib64/python3.11/concurrent/futures/thread.py", line 58, in run
+2:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 456, in result
+2:     result = self.fn(*self.args, **self.kwargs)
+2:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 383, in _async_quorum
+2:     return self.__get_result()
+2:            ^^^^^^^^^^^^^^^^^^^
+2:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+2:     raise self._exception
+2:   File "/usr/lib64/python3.11/concurrent/futures/thread.py", line 58, in run
+2:     result = self.fn(*self.args, **self.kwargs)
+2:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 383, in _async_quorum
+2:     return state.allreduce(bucket.buffer())
+2:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 220, in allreduce
+2:     ) = self._client.quorum(
+2:         ^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: status: Unknown, message: "transport error", details: [], metadata: MetadataMap { headers: {} }
+2:     self._quorum_future.result()
+2:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 456, in result
+1:     self._quorum_future.result()
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 456, in result
+1:     self.wait_quorum()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 370, in wait_quorum
+1:     return self.__get_result()
+1:            ^^^^^^^^^^^^^^^^^^^
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+1:     raise self._exception
+1:   File "/usr/lib64/python3.11/concurrent/futures/thread.py", line 58, in run
+1:     result = self.fn(*self.args, **self.kwargs)
+1:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 383, in _async_quorum
+1:     self.wait_quorum()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 370, in wait_quorum
+2:     return self.__get_result()
+2:            ^^^^^^^^^^^^^^^^^^^
+2:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+2:     raise self._exception
+2:   File "/usr/lib64/python3.11/concurrent/futures/thread.py", line 58, in run
+1:     self._quorum_future.result()
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 456, in result
+1:     self._quorum_future.result()
+1:     return self.__get_result()
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 456, in result
+1:            ^^^^^^^^^^^^^^^^^^^
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+1:     raise self._exception
+1:   File "/usr/lib64/python3.11/concurrent/futures/thread.py", line 58, in run
+1:     return self.__get_result()
+1:            ^^^^^^^^^^^^^^^^^^^
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+1:     result = self.fn(*self.args, **self.kwargs)
+1:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 383, in _async_quorum
+1:     raise self._exception
+1:   File "/usr/lib64/python3.11/concurrent/futures/thread.py", line 58, in run
+1:     result = self.fn(*self.args, **self.kwargs)
+1:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 383, in _async_quorum
+1:     ) = self._client.quorum(
+1:         ^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: status: Unknown, message: "transport error", details: [], metadata: MetadataMap { headers: {} }
+1:     self._quorum_future.result()
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 456, in result
+1:     return self.__get_result()
+1:            ^^^^^^^^^^^^^^^^^^^
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+1:     raise self._exception
+1:   File "/usr/lib64/python3.11/concurrent/futures/thread.py", line 58, in run
+1:     result = self.fn(*self.args, **self.kwargs)
+1:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 383, in _async_quorum
+1:     ) = self._client.quorum(
+1:         ^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: status: Unknown, message: "transport error", details: [], metadata: MetadataMap { headers: {} }
+2:     result = self.fn(*self.args, **self.kwargs)
+2:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 383, in _async_quorum
+2:     self.wait_quorum()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 370, in wait_quorum
+2:     ) = self._client.quorum(
+2:         ^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: status: Unknown, message: "transport error", details: [], metadata: MetadataMap { headers: {} }
+2:     self._quorum_future.result()
+2:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 456, in result
+2:     return self.__get_result()
+2:            ^^^^^^^^^^^^^^^^^^^
+2:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+2:     raise self._exception
+2:   File "/usr/lib64/python3.11/concurrent/futures/thread.py", line 58, in run
+2:     result = self.fn(*self.args, **self.kwargs)
+2:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 383, in _async_quorum
+2:     ) = self._client.quorum(
+2:         ^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: status: Unknown, message: "transport error", details: [], metadata: MetadataMap { headers: {} }
+2:     ) = self._client.quorum(
+2:         ^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: status: Unknown, message: "transport error", details: [], metadata: MetadataMap { headers: {} }
+1:     ) = self._client.quorum(
+1:     ) = self._client.quorum(
+1:         ^^^^^^^^^^^^^^^^^^^^
+1:         ^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: status: Unknown, message: "transport error", details: [], metadata: MetadataMap { headers: {} }
+1: RuntimeError: status: Unknown, message: "transport error", details: [], metadata: MetadataMap { headers: {} }
+2: W0424 06:59:39.124000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 190636 closing signal SIGTERM
+2: W0424 06:59:39.126000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 190637 closing signal SIGTERM
+2: W0424 06:59:39.126000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 190638 closing signal SIGTERM
+2: W0424 06:59:39.126000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 190640 closing signal SIGTERM
+1: W0424 06:59:39.288000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 412898 closing signal SIGTERM
+1: W0424 06:59:39.299000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 412899 closing signal SIGTERM
+1: W0424 06:59:39.299000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 412900 closing signal SIGTERM
+1: W0424 06:59:39.299000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 412904 closing signal SIGTERM
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 30836.56it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 16696.84it/s]
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39268.71it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 36774.34it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 36779.90it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 38517.63it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 38821.27it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39888.11it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 12059.65it/s]
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 38436.08it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 37179.00it/s]
+1: torchft::manager: 2026-04-24T06:59:59.018-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+1:     manager = Manager(
+1:               ^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+1: torchft::manager: 2026-04-24T06:59:59.063-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1:     self._client = ManagerClient(addr, timeout=timeout)
+1:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: transport error
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+1:     manager = Manager(
+1:               ^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+1:     self._client = ManagerClient(addr, timeout=timeout)
+1:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: transport error
+2: torchft::manager: 2026-04-24T06:59:59.208-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+2:     manager = Manager(
+2:               ^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+2:     self._client = ManagerClient(addr, timeout=timeout)
+2:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: transport error
+0: torchft::manager: 2026-04-24T06:59:59.669-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+0:     manager = Manager(
+0:               ^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+0:     self._client = ManagerClient(addr, timeout=timeout)
+0:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0: RuntimeError: transport error
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 36236.43it/s]
+2: torchft::manager: 2026-04-24T07:00:00.901-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+2:     manager = Manager(
+2:               ^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+2:     self._client = ManagerClient(addr, timeout=timeout)
+2:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: transport error
+0: torchft::manager: 2026-04-24T07:00:01.506-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T07:00:01.535-04:00 - INFO Manager qwen_torchft_0cfb32cbb-2345-4134-98a6-86a3f66e4c22 listening on http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T07:00:01.536-04:00 - INFO Manager: connecting to lighthouse at http://r102u36n01:29510
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T07:00:01.584-04:00 - INFO default: got quorum request for rank 0
+2: torchft::manager: 2026-04-24T07:00:01.815-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T07:00:01.941-04:00 - INFO default: got quorum request for rank 11
+0: [W424 07:00:02.713810580 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+1: W0424 07:00:02.328000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 413056 closing signal SIGTERM
+1: W0424 07:00:02.328000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 413058 closing signal SIGTERM
+1: E0424 07:00:02.374000 412618 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 1 (pid: 413057) of binary: bash
+2: [W424 07:00:02.270899770 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+2: W0424 07:00:02.727000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 190794 closing signal SIGTERM
+2: W0424 07:00:02.727000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 190795 closing signal SIGTERM
+2: W0424 07:00:02.727000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 190796 closing signal SIGTERM
+2: W0424 07:00:02.727000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 190798 closing signal SIGTERM
+0: W0424 07:00:02.806000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2120959 closing signal SIGTERM
+0: W0424 07:00:02.806000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2120960 closing signal SIGTERM
+0: W0424 07:00:02.806000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2120961 closing signal SIGTERM
+0: W0424 07:00:02.806000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2120962 closing signal SIGTERM
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39186.47it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39129.75it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 37614.75it/s]
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 37061.19it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 29580.45it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39449.56it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39120.94it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 37017.20it/s]
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 38613.00it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 30637.72it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 35645.99it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 35133.25it/s]
+0: torchft::manager: 2026-04-24T07:00:22.881-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+0:     manager = Manager(
+0:               ^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+0:     self._client = ManagerClient(addr, timeout=timeout)
+0:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0: RuntimeError: transport error
+0: torchft::manager: 2026-04-24T07:00:24.586-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+0:     manager = Manager(
+0:               ^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+0:     self._client = ManagerClient(addr, timeout=timeout)
+0:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0: RuntimeError: transport error
+0: torchft::manager: 2026-04-24T07:00:26.136-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+0:     manager = Manager(
+0:               ^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+0:     self._client = ManagerClient(addr, timeout=timeout)
+0:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0: RuntimeError: transport error
+1: torchft::manager: 2026-04-24T07:00:26.238-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+1:     manager = Manager(
+1:               ^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+1:     self._client = ManagerClient(addr, timeout=timeout)
+1:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: transport error
+1: torchft::manager: 2026-04-24T07:00:26.286-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+1:     manager = Manager(
+1:               ^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+1:     self._client = ManagerClient(addr, timeout=timeout)
+1:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: transport error
+1: torchft::manager: 2026-04-24T07:00:26.299-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: torchft::manager: 2026-04-24T07:00:26.307-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1:     manager = Manager(
+1:               ^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+1:     self._client = ManagerClient(addr, timeout=timeout)
+1:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: transport error
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+1:     manager = Manager(
+1:               ^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+1:     self._client = ManagerClient(addr, timeout=timeout)
+1:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: transport error
+0: W0424 07:00:27.129000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2121183 closing signal SIGTERM
+0: W0424 07:00:27.129000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2121185 closing signal SIGTERM
+0: W0424 07:00:27.129000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2121189 closing signal SIGTERM
+0: E0424 07:00:27.184000 2120497 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 1 (pid: 2121184) of binary: bash
+2: torchft::manager: 2026-04-24T07:00:27.185-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+2:     manager = Manager(
+2:               ^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+2:     self._client = ManagerClient(addr, timeout=timeout)
+2:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: transport error
+2: torchft::manager: 2026-04-24T07:00:27.227-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: torchft::manager: 2026-04-24T07:00:27.233-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2:     manager = Manager(
+2:               ^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+2:     self._client = ManagerClient(addr, timeout=timeout)
+2:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: transport error
+2:     manager = Manager(
+2:               ^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+2:     self._client = ManagerClient(addr, timeout=timeout)
+2:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: transport error
+2: torchft::manager: 2026-04-24T07:00:27.288-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+2:     manager = Manager(
+2:               ^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+2:     self._client = ManagerClient(addr, timeout=timeout)
+2:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: transport error
+1: W0424 07:00:27.688000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 413252 closing signal SIGTERM
+1: W0424 07:00:27.688000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 413253 closing signal SIGTERM
+1: W0424 07:00:27.688000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 413254 closing signal SIGTERM
+1: W0424 07:00:27.688000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 413255 closing signal SIGTERM
+2: W0424 07:00:28.209000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 191006 closing signal SIGTERM
+2: W0424 07:00:28.210000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 191007 closing signal SIGTERM
+2: W0424 07:00:28.210000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 191008 closing signal SIGTERM
+2: W0424 07:00:28.210000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 191009 closing signal SIGTERM
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 38168.32it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 40694.15it/s]
+0: Loading weights: 100%|██████████| 290/290 [00:00<00:00, 38988.02it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 40454.59it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39926.08it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 36081.64it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 17984.54it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 36176.07it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39493.11it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 37952.76it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 17298.56it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Loading weights: 100%|██████████| 290/290 [00:00<00:00, 28724.04it/s]
+1: torchft::manager: 2026-04-24T07:00:50.184-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+1:     manager = Manager(
+1:               ^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+1:     self._client = ManagerClient(addr, timeout=timeout)
+1:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: transport error
+0: torchft::manager: 2026-04-24T07:00:50.520-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T07:00:50.532-04:00 - INFO Manager qwen_torchft_064d41e8d-b6c3-4608-b88f-232ee4c33343 listening on http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T07:00:50.532-04:00 - INFO Manager: connecting to lighthouse at http://r102u36n01:29510
+0: torchft::manager: 2026-04-24T07:00:50.546-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T07:00:50.591-04:00 - INFO default: got quorum request for rank 0
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T07:00:50.615-04:00 - INFO default: got quorum request for rank 2
+0: torchft::manager: 2026-04-24T07:00:50.744-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: torchft::manager: 2026-04-24T07:00:50.801-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+1: torchft::manager: 2026-04-24T07:00:50.833-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T07:00:50.849-04:00 - INFO default: got quorum request for rank 3
+1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T07:00:50.871-04:00 - INFO default: got quorum request for rank 5
+0: torchft::manager: 2026-04-24T07:00:50.948-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: [W424 07:00:50.673830939 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T07:00:50.989-04:00 - INFO default: got quorum request for rank 6
+0: [W424 07:00:51.716310095 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T07:00:51.023-04:00 - INFO default: got quorum request for rank 1
+2: torchft::manager: 2026-04-24T07:00:51.081-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: torchft::manager: 2026-04-24T07:00:51.121-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: [W424 07:00:51.785194588 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: [W424 07:00:51.896996110 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: torchft::manager: 2026-04-24T07:00:51.229-04:00 - INFO default: got quorum request for rank 9
+0: [W424 07:00:51.938616496 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+2: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T07:00:51.238-04:00 - INFO default: got quorum request for rank 7
+2: torchft::manager: 2026-04-24T07:00:51.287-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: [W424 07:00:51.924574678 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: torchft::manager: 2026-04-24T07:00:51.398-04:00 - INFO default: got quorum request for rank 11
+2: torchft::manager: 2026-04-24T07:00:51.398-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+1: [W424 07:00:51.072032517 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: torchft::manager: 2026-04-24T07:00:51.525-04:00 - INFO default: got quorum request for rank 10
+2: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+2: torchft::manager: 2026-04-24T07:00:51.564-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T07:00:51.689-04:00 - INFO default: got quorum request for rank 8
+2: [W424 07:00:52.602239525 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+2: [W424 07:00:52.793801236 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+2: [W424 07:00:52.860581371 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+2: [W424 07:00:52.869164311 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+1: W0424 07:00:52.340000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 413379 closing signal SIGTERM
+1: W0424 07:00:52.341000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 413380 closing signal SIGTERM
+1: W0424 07:00:52.341000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 413385 closing signal SIGTERM
+1: E0424 07:00:52.432000 412618 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 0 (pid: 413378) of binary: bash
+2: W0424 07:00:52.527000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 191115 closing signal SIGTERM
+2: W0424 07:00:52.527000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 191116 closing signal SIGTERM
+2: W0424 07:00:52.527000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 191117 closing signal SIGTERM
+2: W0424 07:00:52.527000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 191121 closing signal SIGTERM
+0: W0424 07:00:53.317000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2121287 closing signal SIGTERM
+0: W0424 07:00:53.317000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2121288 closing signal SIGTERM
+0: W0424 07:00:53.317000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2121289 closing signal SIGTERM
+0: W0424 07:00:53.318000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2121296 closing signal SIGTERM
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39226.91it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 40730.94it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 36044.22it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39021.79it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 36746.57it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 38749.54it/s]
+0: Loading weights: 100%|██████████| 290/290 [00:00<00:00, 38703.92it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 9939.84it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 36384.93it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 38631.40it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 38007.32it/s]
+1: torchft::manager: 2026-04-24T07:01:12.325-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+1:     manager = Manager(
+1:               ^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+1:     self._client = ManagerClient(addr, timeout=timeout)
+1:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: transport error
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39095.79it/s]
+1: torchft::manager: 2026-04-24T07:01:13.969-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+1:     manager = Manager(
+1:               ^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+1:     self._client = ManagerClient(addr, timeout=timeout)
+1:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: transport error
+1: torchft::manager: 2026-04-24T07:01:14.775-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+1:     manager = Manager(
+1:               ^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+1:     self._client = ManagerClient(addr, timeout=timeout)
+1:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: transport error
+0: torchft::manager: 2026-04-24T07:01:15.619-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+0:     manager = Manager(
+0:               ^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+0:     self._client = ManagerClient(addr, timeout=timeout)
+0:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0: RuntimeError: transport error
+0: torchft::manager: 2026-04-24T07:01:15.877-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+0:     manager = Manager(
+0:               ^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+0:     self._client = ManagerClient(addr, timeout=timeout)
+0:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0: RuntimeError: transport error
+1: W0424 07:01:16.195000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 413511 closing signal SIGTERM
+1: W0424 07:01:16.195000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 413512 closing signal SIGTERM
+1: W0424 07:01:16.195000 412618 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 413514 closing signal SIGTERM
+1: E0424 07:01:16.241000 412618 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 2 (pid: 413513) of binary: bash
+0: torchft::manager: 2026-04-24T07:01:16.254-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/bin/torchrun", line 6, in <module>
+1:     sys.exit(main())
+1:              ^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+1:     return f(*args, **kwargs)
+1:            ^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 990, in main
+1:     run(args)
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 981, in run
+1:     elastic_launch(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+1:     return launch_agent(self._config, self._entrypoint, list(args))
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+1:     raise ChildFailedError(
+1: torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+1: ============================================================
+1: bash FAILED
+1: ------------------------------------------------------------
+1: Failures:
+1: [1]:
+1:   time      : 2026-04-24_07:01:16
+1:   host      : r103u32n01.mccleary.ycrc.yale.edu
+1:   rank      : 4 (local_rank: 0)
+1:   exitcode  : -15 (pid: 413511)
+1:   error_file: <N/A>
+1:   traceback : Signal 15 (SIGTERM) received by PID 413511
+1: [2]:
+1:   time      : 2026-04-24_07:01:16
+1:   host      : r103u32n01.mccleary.ycrc.yale.edu
+1:   rank      : 5 (local_rank: 1)
+1:   exitcode  : -15 (pid: 413512)
+1:   error_file: <N/A>
+1:   traceback : Signal 15 (SIGTERM) received by PID 413512
+1: [3]:
+1:   time      : 2026-04-24_07:01:16
+1:   host      : r103u32n01.mccleary.ycrc.yale.edu
+1:   rank      : 7 (local_rank: 3)
+1:   exitcode  : -15 (pid: 413514)
+1:   error_file: <N/A>
+1:   traceback : Signal 15 (SIGTERM) received by PID 413514
+1: ------------------------------------------------------------
+1: Root Cause (first observed failure):
+1: [0]:
+1:   time      : 2026-04-24_07:01:16
+1:   host      : r103u32n01.mccleary.ycrc.yale.edu
+1:   rank      : 6 (local_rank: 2)
+1:   exitcode  : 1 (pid: 413513)
+1:   error_file: <N/A>
+1:   traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+1: ============================================================
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2: torchft::manager: 2026-04-24T07:01:16.299-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+0:     manager = Manager(
+0:               ^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+0:     self._client = ManagerClient(addr, timeout=timeout)
+0:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0: RuntimeError: transport error
+2: torchft::manager: 2026-04-24T07:01:16.317-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+2:     manager = Manager(
+2:               ^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+2:     self._client = ManagerClient(addr, timeout=timeout)
+2:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: transport error
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+2:     manager = Manager(
+2:               ^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+2:     self._client = ManagerClient(addr, timeout=timeout)
+2:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: transport error
+2: torchft::manager: 2026-04-24T07:01:16.374-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+2:     manager = Manager(
+2:               ^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+2:     self._client = ManagerClient(addr, timeout=timeout)
+2:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: transport error
+2: torchft::manager: 2026-04-24T07:01:16.456-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+2:     main()
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 83, in main
+2:     manager = Manager(
+2:               ^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 170, in __init__
+2:     self._client = ManagerClient(addr, timeout=timeout)
+2:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2: RuntimeError: transport error
+0: torchft::manager: 2026-04-24T07:01:16.551-04:00 - INFO ManagerClient: establishing connection to http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T07:01:16.573-04:00 - INFO Manager qwen_torchft_0c5859f76-e4b5-49db-8e3d-d120a1d73471 listening on http://r102u36n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T07:01:16.573-04:00 - INFO Manager: connecting to lighthouse at http://r102u36n01:29510
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T07:01:16.654-04:00 - INFO default: got quorum request for rank 0
+srun: error: r103u32n01: task 1: Exited with exit code 1
+srun: Terminating StepId=3966837.0
+0: slurmstepd: error: *** STEP 3966837.0 ON r102u36n01 CANCELLED AT 2026-04-24T07:01:16 ***
+0: W0424 07:01:16.700000 2120497 torch/distributed/elastic/agent/server/api.py:739] Received 15 death signal, shutting down workers
+0: W0424 07:01:16.730000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2121427 closing signal SIGTERM
+0: W0424 07:01:16.730000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2121428 closing signal SIGTERM
+0: W0424 07:01:16.730000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2121429 closing signal SIGTERM
+0: W0424 07:01:16.730000 2120497 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2121430 closing signal SIGTERM
+2: W0424 07:01:16.735000 190354 torch/distributed/elastic/agent/server/api.py:739] Received 15 death signal, shutting down workers
+2: W0424 07:01:16.758000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 191261 closing signal SIGTERM
+2: W0424 07:01:16.758000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 191262 closing signal SIGTERM
+2: W0424 07:01:16.758000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 191263 closing signal SIGTERM
+2: W0424 07:01:16.758000 190354 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 191264 closing signal SIGTERM
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/bin/torchrun", line 6, in <module>
+0:     sys.exit(main())
+0:              ^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+0:     return f(*args, **kwargs)
+0:            ^^^^^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 990, in main
+0:     run(args)
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 981, in run
+0:     elastic_launch(
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+0:     return launch_agent(self._config, self._entrypoint, list(args))
+0:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 308, in launch_agent
+0:     result = agent.run()
+0:              ^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/metrics/api.py", line 134, in wrapper
+0:     result = f(*args, **kwargs)
+0:              ^^^^^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/agent/server/api.py", line 731, in run
+0:     result = self._invoke_run(role)
+0:              ^^^^^^^^^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/agent/server/api.py", line 908, in _invoke_run
+0:     time.sleep(monitor_interval)
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+2: Traceback (most recent call last):
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/bin/torchrun", line 6, in <module>
+0:     raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+0: torch.distributed.elastic.multiprocessing.api.SignalException: Process 2120497 got signal: 15
+2:     sys.exit(main())
+2:              ^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+2:     return f(*args, **kwargs)
+2:            ^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 990, in main
+2:     run(args)
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 981, in run
+2:     elastic_launch(
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+2:     return launch_agent(self._config, self._entrypoint, list(args))
+2:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 308, in launch_agent
+2:     result = agent.run()
+2:              ^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/metrics/api.py", line 134, in wrapper
+2:     result = f(*args, **kwargs)
+2:              ^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/agent/server/api.py", line 731, in run
+2:     result = self._invoke_run(role)
+2:              ^^^^^^^^^^^^^^^^^^^^^^
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/agent/server/api.py", line 908, in _invoke_run
+2:     time.sleep(monitor_interval)
+2:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+2:     raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+2: torch.distributed.elastic.multiprocessing.api.SignalException: Process 190354 got signal: 15
+srun: error: r102u36n01: task 0: Exited with exit code 1
+srun: error: r109u38n01: task 2: Exited with exit code 1

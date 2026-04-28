@@ -1,0 +1,322 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11132.70it/s]
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+3: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+3: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 12036.73it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11567.08it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11297.74it/s]
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 10939.27it/s]
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+3: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+2: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+2: [rank2]:[E427 14:05:00.809503436 ProcessGroupNCCL.cpp:612] [Rank 2] Collective WorkNCCL(SeqNum=279, OpType=ALLREDUCE, NumelIn=14912384, NumelOut=14912384, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+2: Last error:
+2: socketProgress: Connection closed by remote peer r109u32n01.mccleary.ycrc.yale.edu<55332>
+2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1524c2f3f05d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x1524c41ad340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x1524c41b46e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x1524c41b9474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x1524c41bb597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #5: <unknown function> + 0xe8b93 (0x152597d7bb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+2: frame #6: <unknown function> + 0x81ca (0x1525e7b161ca in /lib64/libpthread.so.0)
+2: frame #7: clone + 0x43 (0x1525e6fe68d3 in /lib64/libc.so.6)
+2: 
+2: [rank2]:[E427 14:05:00.810606234 ProcessGroupNCCL.cpp:2303] [PG ID 0 PG GUID 0(default_pg) Rank 2]  failure detected by watchdog at work sequence id: 279 PG status: last enqueued work: 298, last completed work: 278
+2: [rank2]:[E427 14:05:00.810719430 ProcessGroupNCCL.cpp:736] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+2: [rank2]:[E427 14:05:00.810767774 ProcessGroupNCCL.cpp:2636] [PG ID 0 PG GUID 0(default_pg) Rank 2] First PG on this rank to signal dumping.
+3: [rank3]:[E427 14:05:00.082021222 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 3] Observed flight recorder dump signal from another rank via TCPStore.
+3: [rank3]:[E427 14:05:00.094017388 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 3] Received a dump signal due to a collective timeout from  rank 2 and we will try our best to dump the debug info. Last enqueued NCCL work: 298, last completed NCCL work: 278.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+3: [rank3]:[E427 14:05:00.094199312 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 3] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+2: [rank2]:[E427 14:05:00.118091090 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 2] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 298, last completed NCCL work: 278.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+2: [rank2]:[E427 14:05:00.118159186 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 2] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+0: [rank0]:[E427 14:05:00.133733390 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 0] Observed flight recorder dump signal from another rank via TCPStore.
+0: [rank0]:[E427 14:05:00.133826553 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 0] Received a dump signal due to a collective timeout from  rank 2 and we will try our best to dump the debug info. Last enqueued NCCL work: 298, last completed NCCL work: 278.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+0: [rank0]:[E427 14:05:00.144039950 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 0] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+2: [rank2]:[E427 14:06:01.713694599 ProcessGroupNCCL.cpp:750] [Rank 2] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+2: [rank2]:[E427 14:06:01.713720905 ProcessGroupNCCL.cpp:764] [Rank 2] To avoid data inconsistency, we are taking the entire process down.
+2: [rank2]:[E427 14:06:01.713779876 ProcessGroupNCCL.cpp:2119] [PG ID 0 PG GUID 0(default_pg) Rank 2] Process group watchdog thread terminated with exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+2: Last error:
+2: socketProgress: Connection closed by remote peer r109u32n01.mccleary.ycrc.yale.edu<55332>
+2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1524c2f3f05d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x1524c41ad340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x1524c41b46e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x1524c41b9474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x1524c41bb597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #5: <unknown function> + 0xe8b93 (0x152597d7bb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+2: frame #6: <unknown function> + 0x81ca (0x1525e7b161ca in /lib64/libpthread.so.0)
+2: frame #7: clone + 0x43 (0x1525e6fe68d3 in /lib64/libc.so.6)
+2: 
+2: terminate called after throwing an instance of 'c10::DistBackendError'
+2:   what():  [PG ID 0 PG GUID 0(default_pg) Rank 2] Process group watchdog thread terminated with exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+2: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+2: Last error:
+2: socketProgress: Connection closed by remote peer r109u32n01.mccleary.ycrc.yale.edu<55332>
+2: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1524c2f3f05d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+2: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x1524c41ad340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x1524c41b46e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x1524c41b9474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x1524c41bb597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #5: <unknown function> + 0xe8b93 (0x152597d7bb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+2: frame #6: <unknown function> + 0x81ca (0x1525e7b161ca in /lib64/libpthread.so.0)
+2: frame #7: clone + 0x43 (0x1525e6fe68d3 in /lib64/libc.so.6)
+2: 
+2: Exception raised from run at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2125 (most recent call first):
+2: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1524c2f3f05d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+2: frame #1: <unknown function> + 0x9b5d75 (0x1524c3a1bd75 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+2: frame #2: <unknown function> + 0xe8b93 (0x152597d7bb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+2: frame #3: <unknown function> + 0x81ca (0x1525e7b161ca in /lib64/libpthread.so.0)
+2: frame #4: clone + 0x43 (0x1525e6fe68d3 in /lib64/libc.so.6)
+2: 
+3: [rank3]:[E427 14:06:01.729437403 ProcessGroupNCCL.cpp:612] [Rank 3] Collective WorkNCCL(SeqNum=279, OpType=ALLREDUCE, NumelIn=14912384, NumelOut=14912384, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+3: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+3: Last error:
+3: socketProgress: Connection closed by remote peer r109u32n01.mccleary.ycrc.yale.edu<52628>
+3: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+3: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14a77804905d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+3: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x14a7792b7340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+3: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x14a7792be6e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+3: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x14a7792c3474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+3: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x14a7792c5597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+3: frame #5: <unknown function> + 0xe8b93 (0x14a84ce85b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+3: frame #6: <unknown function> + 0x81ca (0x14a89cc201ca in /lib64/libpthread.so.0)
+3: frame #7: clone + 0x43 (0x14a89c0f08d3 in /lib64/libc.so.6)
+3: 
+3: [rank3]:[E427 14:06:01.730536945 ProcessGroupNCCL.cpp:2303] [PG ID 0 PG GUID 0(default_pg) Rank 3]  failure detected by watchdog at work sequence id: 279 PG status: last enqueued work: 298, last completed work: 278
+3: [rank3]:[E427 14:06:01.730626303 ProcessGroupNCCL.cpp:736] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+srun: error: r109u32n01: task 2: Exited with exit code 134
+srun: Terminating StepId=4037795.0
+0: slurmstepd: error: *** STEP 4037795.0 ON r109u32n01 CANCELLED AT 2026-04-27T14:06:02 ***
+srun: error: r109u32n01: tasks 0,3: Terminated
+srun: Force Terminated StepId=4037795.0
+0: W0427 14:06:05.513000 563631 torch/distributed/run.py:851] 
+0: W0427 14:06:05.513000 563631 torch/distributed/run.py:851] *****************************************
+0: W0427 14:06:05.513000 563631 torch/distributed/run.py:851] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+0: W0427 14:06:05.513000 563631 torch/distributed/run.py:851] *****************************************
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34502.42it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34440.87it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34230.54it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 33984.75it/s]
+0: torchft::manager: 2026-04-27T14:06:29.804-04:00 - INFO ManagerClient: establishing connection to http://r109u32n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-27T14:06:29.815-04:00 - INFO Manager qwen_torchft_0d907d966-2a55-4bd6-a558-12833aa768af listening on http://r109u32n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-27T14:06:29.815-04:00 - INFO Manager: connecting to lighthouse at http://r109u32n01:29510
+0: torchft::manager: 2026-04-27T14:06:29.870-04:00 - INFO default: got quorum request for rank 0
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-27T14:06:30.014-04:00 - INFO ManagerClient: establishing connection to http://r109u32n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-27T14:06:30.017-04:00 - INFO ManagerClient: establishing connection to http://r109u32n01.mccleary.ycrc.yale.edu:29600
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-27T14:06:30.119-04:00 - INFO default: got quorum request for rank 1
+0: torchft::manager: 2026-04-27T14:06:30.129-04:00 - INFO default: got quorum request for rank 3
+0: torchft::manager: 2026-04-27T14:06:30.354-04:00 - INFO ManagerClient: establishing connection to http://r109u32n01.mccleary.ycrc.yale.edu:29600
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-27T14:06:30.463-04:00 - INFO default: got quorum request for rank 2
+0: torchft::manager: 2026-04-27T14:06:30.463-04:00 - INFO default: all workers joined -- starting quorum
+0: torchft::manager: 2026-04-27T14:06:30.463-04:00 - INFO Manager: connecting to lighthouse at http://r109u32n01:29510
+0: [W427 14:06:30.278526752 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: [W427 14:06:30.457870665 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: [W427 14:06:30.469033809 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: [W427 14:06:30.542990041 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: W0427 14:06:35.925000 563631 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 563694 closing signal SIGTERM
+0: W0427 14:06:35.925000 563631 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 563696 closing signal SIGTERM
+0: W0427 14:06:35.926000 563631 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 563697 closing signal SIGTERM
+0: E0427 14:06:36.032000 563631 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 137) local_rank: 1 (pid: 563695) of binary: bash
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/bin/torchrun", line 6, in <module>
+0:     sys.exit(main())
+0:              ^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+0:     return f(*args, **kwargs)
+0:            ^^^^^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 990, in main
+0:     run(args)
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 981, in run
+0:     elastic_launch(
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+0:     return launch_agent(self._config, self._entrypoint, list(args))
+0:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+0:     raise ChildFailedError(
+0: torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+0: ============================================================
+0: bash FAILED
+0: ------------------------------------------------------------
+0: Failures:
+0: [1]:
+0:   time      : 2026-04-27_14:06:36
+0:   host      : r109u32n01.mccleary.ycrc.yale.edu
+0:   rank      : 0 (local_rank: 0)
+0:   exitcode  : -15 (pid: 563694)
+0:   error_file: <N/A>
+0:   traceback : Signal 15 (SIGTERM) received by PID 563694
+0: [2]:
+0:   time      : 2026-04-27_14:06:36
+0:   host      : r109u32n01.mccleary.ycrc.yale.edu
+0:   rank      : 2 (local_rank: 2)
+0:   exitcode  : -15 (pid: 563696)
+0:   error_file: <N/A>
+0:   traceback : Signal 15 (SIGTERM) received by PID 563696
+0: [3]:
+0:   time      : 2026-04-27_14:06:36
+0:   host      : r109u32n01.mccleary.ycrc.yale.edu
+0:   rank      : 3 (local_rank: 3)
+0:   exitcode  : -15 (pid: 563697)
+0:   error_file: <N/A>
+0:   traceback : Signal 15 (SIGTERM) received by PID 563697
+0: ------------------------------------------------------------
+0: Root Cause (first observed failure):
+0: [0]:
+0:   time      : 2026-04-27_14:06:35
+0:   host      : r109u32n01.mccleary.ycrc.yale.edu
+0:   rank      : 1 (local_rank: 1)
+0:   exitcode  : 137 (pid: 563695)
+0:   error_file: <N/A>
+0:   traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+0: ============================================================
+srun: error: r109u32n01: task 0: Exited with exit code 1
+srun: Terminating StepId=4037795.1
+0: 2026-04-27 14:06:38,480 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:3600 
+0: **************************************
+0: Rendezvous info:
+0: --rdzv-backend=c10d --rdzv-endpoint=localhost:0 --rdzv-id=ec82b38e-d3f0-4877-979e-b0ce4df2c6b3
+0: **************************************
+0: 
+0: 2026-04-27 14:06:38,520 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:2842 Using nproc_per_node=4.
+0: 2026-04-27 14:06:38,520 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:3028 
+0: *****************************************
+0: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+0: *****************************************
+0: 2026-04-27 14:06:38,608 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1509 Starting elastic_operator with launch configs:
+0:   entrypoint       : bash
+0:   min_nodes        : 1
+0:   max_nodes        : 1
+0:   nproc_per_node   : 4
+0:   run_id           : ec82b38e-d3f0-4877-979e-b0ce4df2c6b3
+0:   rdzv_backend     : c10d
+0:   rdzv_endpoint    : localhost:0
+0:   rdzv_configs     : {'segment': None, 'enable_nic_healthcheck': True, 'link_state_path_template': None, 'timeout': 900, 'join_timeout': 300, 'close_timeout': 30, 'read_timeout': 60, 'store_connect_wait_seconds': 120, 'upscaling_enabled': True}
+0:   max_restarts     : 3
+0:   restart_policy   : any-failed
+0:   monitor_interval : 1.0
+0:   log_dir          : /tmp/tmp.IUDdfVsnzF/torchelastic_7llzdlo3
+0:   metrics_cfg      : {}
+0: 
+0: 2026-04-27 14:06:38,613 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:612 [default] starting workers for entrypoint: bash
+0: 2026-04-27 14:06:38,646 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1951 The node 'r109u32n01.mccleary.ycrc.yale.edu_564460_0' attempts to join the next round of the rendezvous 'ec82b38e-d3f0-4877-979e-b0ce4df2c6b3'.
+0: 2026-04-27 14:06:38,697 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 0 Event: rendezvous_started Node: r109u32n01.mccleary.ycrc.yale.edu_564460_0 Rank: None Time: 2026-04-27 18:06:38.697 UTC
+0: 2026-04-27 14:06:38,698 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1053 [slot=1] [Step 2] Constraint ok: 1 participants, min=1 (fetch 0.1ms, check 0.0ms)
+0: 2026-04-27 14:06:38,698 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:705 Rank assignment (seg_size=1): 1 active segs
+0: 2026-04-27 14:06:38,698 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1936 Assigned active rank 0 (round=0)
+0: 2026-04-27 14:06:38,700 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2002 The node 'r109u32n01.mccleary.ycrc.yale.edu_564460_0' has joined the rendezvous 'ec82b38e-d3f0-4877-979e-b0ce4df2c6b3' as rank 0 in a world of size 1.
+0: 2026-04-27 14:06:38,700 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 0 Event: rendezvous_completed Node: r109u32n01.mccleary.ycrc.yale.edu_564460_0 Rank: None Time: 2026-04-27 18:06:38.700 UTC
+0: 2026-04-27 14:06:38,703 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 0 Event: worker_start_started Node: r109u32n01.mccleary.ycrc.yale.edu_564460_0 Rank: 0 Time: 2026-04-27 18:06:38.703 UTC
+0: 2026-04-27 14:06:38,716 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 0 Event: worker_start_completed Node: r109u32n01.mccleary.ycrc.yale.edu_564460_0 Rank: 0 Time: 2026-04-27 18:06:38.716 UTC
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 35088.65it/s]
+0: Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34232.47it/s]
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34398.01it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 35377.47it/s]
+0: [rank0]:[E427 14:07:08.977173924 ProcessGroupNCCL.cpp:612] [Rank 0] Collective WorkNCCL(SeqNum=6, OpType=BROADCAST, NumelIn=89476992, NumelOut=89476992, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+0: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+0: Last error:
+0: socketProgressOpt: Call to send to 10.178.109.63<38111> failed : Connection reset by peer
+0: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+0: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x152f9e91b05d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+0: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x152f9fb89340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+0: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x152f9fb906e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+0: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x152f9fb95474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+0: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x152f9fb97597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+0: frame #5: <unknown function> + 0xe8b93 (0x153073757b93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+0: frame #6: <unknown function> + 0x81ca (0x1530c30e61ca in /lib64/libpthread.so.0)
+0: frame #7: clone + 0x43 (0x1530c25b68d3 in /lib64/libc.so.6)
+0: 
+0: [rank0]:[E427 14:07:08.978265437 ProcessGroupNCCL.cpp:2303] [PG ID 0 PG GUID 0(default_pg) Rank 0]  failure detected by watchdog at work sequence id: 6 PG status: last enqueued work: 7, last completed work: 5
+0: [rank0]:[E427 14:07:08.994427709 ProcessGroupNCCL.cpp:733] Stack trace of the failed collective: 
+0: #0 _sync_params_and_buffers from /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/utils.py:326
+0: #1 _sync_module_states from /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/utils.py:315
+0: #2 __init__ from /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/nn/parallel/distributed.py:883
+0: #3 main from /vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py:65
+0: #4 <module> from /vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py:146
+0: 
+0: [rank0]:[E427 14:07:08.994455786 ProcessGroupNCCL.cpp:2636] [PG ID 0 PG GUID 0(default_pg) Rank 0] First PG on this rank to signal dumping.
+0: [rank2]:[E427 14:07:08.000791887 ProcessGroupNCCL.cpp:612] [Rank 2] Collective WorkNCCL(SeqNum=6, OpType=BROADCAST, NumelIn=89476992, NumelOut=89476992, Timeout(ms)=600000) raised the following async exception: NCCL error: remote process exited or there was a network error, NCCL version 2.28.9
+0: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+0: Last error:
+0: socketProgress: Connection closed by remote peer r109u32n01.mccleary.ycrc.yale.edu<47818>
+0: Exception raised from checkForNCCLErrorsInternal at /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2770 (most recent call first):
+0: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14c360bc305d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+0: frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x380 (0x14c361e31340 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+0: frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0x80 (0x14c361e386e0 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+0: frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xa84 (0x14c361e3d474 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+0: frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x14c361e3f597 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cuda.so)
+0: frame #5: <unknown function> + 0xe8b93 (0x14c4359ffb93 in /vast/palmer/apps/avx2/software/GCCcore/13.3.0/lib64/libstdc++.so.6)
+0: frame #6: <unknown function> + 0x81ca (0x14c48538e1ca in /lib64/libpthread.so.0)
+0: frame #7: clone + 0x43 (0x14c48485e8d3 in /lib64/libc.so.6)
+0: 
+0: [rank2]:[E427 14:07:08.001870785 ProcessGroupNCCL.cpp:2303] [PG ID 0 PG GUID 0(default_pg) Rank 2]  failure detected by watchdog at work sequence id: 6 PG status: last enqueued work: 7, last completed work: 5
+0: [rank2]:[E427 14:07:08.010336463 ProcessGroupNCCL.cpp:733] Stack trace of the failed collective: 
+0: #0 _sync_params_and_buffers from /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/utils.py:326
+0: #1 _sync_module_states from /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/utils.py:315
+0: #2 __init__ from /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/nn/parallel/distributed.py:883
+0: #3 main from /vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py:65
+0: #4 <module> from /vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py:146
+0: 
+0: [rank2]:[E427 14:07:08.010378955 ProcessGroupNCCL.cpp:2636] [PG ID 0 PG GUID 0(default_pg) Rank 2] First PG on this rank to signal dumping.
+0: [rank2]:[E427 14:07:08.376522084 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 2] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 7, last completed NCCL work: 5.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+0: [rank2]:[E427 14:07:08.381898742 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 2] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+0: [rank0]:[E427 14:07:09.673577727 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 0] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 7, last completed NCCL work: 5.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+0: [rank0]:[E427 14:07:09.673680863 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 0] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+0: [rank3]:[E427 14:07:09.674118797 ProcessGroupNCCL.cpp:1849] [PG ID 0 PG GUID 0(default_pg) Rank 3] Observed flight recorder dump signal from another rank via TCPStore.
+0: [rank3]:[E427 14:07:09.674190846 ProcessGroupNCCL.cpp:1914] [PG ID 0 PG GUID 0(default_pg) Rank 3] Received a dump signal due to a collective timeout from  rank 2 and we will try our best to dump the debug info. Last enqueued NCCL work: 7, last completed NCCL work: 5.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+0: [rank3]:[E427 14:07:09.693047680 ProcessGroupNCCL.cpp:1628] [PG ID 0 PG GUID 0(default_pg) Rank 3] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+0: E0427 14:07:10.789000 564460 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 137) local_rank: 1 (pid: 564512) of binary: bash
+0: 2026-04-27 14:07:10,791 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: failure_detected Node: r109u32n01.mccleary.ycrc.yale.edu_564460_0 Rank: 0 Time: 2026-04-27 18:07:10.791 UTC
+0: 2026-04-27 14:07:10,791 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] progress_tracker.py:157 Progress tracking is enabled but no iterations are being reported. Provide --ft-checkpoint-iteration-file with path to a file containing the latest checkpoint iteration (e.g. phase1/latest_checkpointed_iteration.txt). Progress tracking will be inactive until iterations are reported.
+0: 2026-04-27 14:07:10,791 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:593 [default] Worker group UNHEALTHY. 3/3 attempts left; will restart worker group
+0: 2026-04-27 14:07:10,791 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:912 Stopping workers... Timeout = 15 sec.
+0: W0427 14:07:10.791000 564460 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 564511 closing signal SIGTERM
+0: W0427 14:07:10.791000 564460 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 564513 closing signal SIGTERM
+0: W0427 14:07:10.791000 564460 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 564515 closing signal SIGTERM
+0: 2026-04-27 14:07:11,897 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 0 memory reclaimed in 0s (1 samples): 0MB@0s
+0: 2026-04-27 14:07:11,897 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 1 memory reclaimed in 0s (1 samples): 0MB@0s
+0: 2026-04-27 14:07:11,897 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 2 memory reclaimed in 0s (1 samples): 0MB@0s
+0: 2026-04-27 14:07:11,897 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 3 memory reclaimed in 0s (1 samples): 0MB@0s
+0: 2026-04-27 14:07:11,897 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: worker_terminated Node: r109u32n01.mccleary.ycrc.yale.edu_564460_0 Rank: 0 Time: 2026-04-27 18:07:11.897 UTC
+0: 2026-04-27 14:07:11,900 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1951 The node 'r109u32n01.mccleary.ycrc.yale.edu_564460_0' attempts to join the next round of the rendezvous 'ec82b38e-d3f0-4877-979e-b0ce4df2c6b3'.
+0: 2026-04-27 14:07:11,939 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:909 [r109u32n01.mccleary.ycrc.yale.edu_564460_0] [Step 0] Round 0 closed (training in progress), waiting for next round...
+0: 2026-04-27 14:07:12,940 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: rendezvous_started Node: r109u32n01.mccleary.ycrc.yale.edu_564460_0 Rank: None Time: 2026-04-27 18:07:12.940 UTC
+0: 2026-04-27 14:07:12,941 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1053 [slot=1] [Step 2] Constraint ok: 1 participants, min=1 (fetch 0.1ms, check 0.0ms)
+0: 2026-04-27 14:07:12,941 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:705 Rank assignment (seg_size=1): 1 active segs
+0: 2026-04-27 14:07:12,941 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1936 Assigned active rank 0 (round=1)
+0: 2026-04-27 14:07:12,943 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2002 The node 'r109u32n01.mccleary.ycrc.yale.edu_564460_0' has joined the rendezvous 'ec82b38e-d3f0-4877-979e-b0ce4df2c6b3' as rank 0 in a world of size 1.
+0: 2026-04-27 14:07:12,943 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: rendezvous_completed Node: r109u32n01.mccleary.ycrc.yale.edu_564460_0 Rank: None Time: 2026-04-27 18:07:12.943 UTC
+0: 2026-04-27 14:07:12,945 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: worker_start_started Node: r109u32n01.mccleary.ycrc.yale.edu_564460_0 Rank: 0 Time: 2026-04-27 18:07:12.945 UTC
+0: 2026-04-27 14:07:12,966 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: worker_start_completed Node: r109u32n01.mccleary.ycrc.yale.edu_564460_0 Rank: 0 Time: 2026-04-27 18:07:12.966 UTC
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 35251.36it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 35238.08it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34297.14it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34070.42it/s]
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: 2026-04-27 14:15:35,252 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:630 [default] worker group successfully finished. Waiting 300 seconds for other agents to finish.
+0: 2026-04-27 14:15:36,254 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1617 Agent .run() is OK. No failures in the result. result=RunResult(state=<WorkerState.SUCCEEDED: 'SUCCEEDED'>, return_values={0: None, 1: None, 2: None, 3: None}, failures={})
+0: 2026-04-27 14:15:36,259 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2151 The node 'r109u32n01.mccleary.ycrc.yale.edu_564460_0' has permanently closed the rendezvous 'ec82b38e-d3f0-4877-979e-b0ce4df2c6b3'.
+0: 2026-04-27 14:15:36,281 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1676 Store host waiting 3.0 seconds before exit to allow other nodes to read final TCPStore state...
+0: 2026-04-27 14:15:39,281 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:3646 Agent exits with exit code = 0.

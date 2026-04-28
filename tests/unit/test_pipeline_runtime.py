@@ -1,4 +1,4 @@
-"""Unit tests for fluidft.pipeline planning helpers (no torch.distributed).
+"""Unit tests for fluidft.backend.torch.pipeline planning helpers (no torch.distributed).
 
 The communication path (`PipelineRuntime.migrate_to`) is exercised by the
 integration test on a 2-rank gloo PG; here we cover the deterministic
@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import pytest
 
-from fluidft.pipeline import (
+from fluidft.backend.torch.pipeline import (
     diff_assignments,
     plan_shrink_assignment,
     stage_index_of,

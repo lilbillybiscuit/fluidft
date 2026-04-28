@@ -16,7 +16,7 @@ from __future__ import annotations
 import pytest
 
 import fluidft as flft
-from fluidft.launcher import StopRequest
+from fluidft.backend.torch.launcher import StopRequest
 
 
 def _arbiter_worker(ctx) -> None:

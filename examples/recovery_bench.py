@@ -40,7 +40,7 @@ import torch.multiprocessing as mp
 import torch.nn as nn
 
 import fluidft as flft
-from fluidft.axes import Replicated
+from fluidft.compute.axes import Replicated
 from fluidft.baselines import (
     BaselineResult,
     CkptRestart,

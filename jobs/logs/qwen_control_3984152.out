@@ -1,0 +1,45 @@
+allocation nodes=r102u21n01,r102u28n01,r104u25n01,r106u20n01
+ntasks=16 model=Qwen/Qwen2.5-0.5B-Instruct modes=torchft
+data=/vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+torch master=r102u21n01:48152
+coordinator=http://r102u21n01:47152
+prefetched Qwen/Qwen2.5-0.5B-Instruct
+start mode=torchft run_id=qwen-control-3984152-torchft
+torchft torchrun nodes=4 nproc_per_node=4
+3: runtime rank=15 local_rank=3 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+3: runtime rank=12 local_rank=0 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+3: runtime rank=13 local_rank=1 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+3: runtime rank=14 local_rank=2 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=3 local_rank=3 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+2: runtime rank=10 local_rank=2 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+1: runtime rank=4 local_rank=0 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+1: runtime rank=6 local_rank=2 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=1 local_rank=1 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+2: runtime rank=11 local_rank=3 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+2: runtime rank=9 local_rank=1 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=0 local_rank=0 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+2: runtime rank=8 local_rank=0 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=2 local_rank=2 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+1: runtime rank=7 local_rank=3 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+1: runtime rank=5 local_rank=1 world=16 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: loaded 7473 real examples from /vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+0: torchft step=1 loss=3.4451
+0: torchft step=2 loss=1.7881
+0: torchft step=3 loss=1.4665
+0: torchft step=4 loss=0.5840
+0: torchft step=5 loss=3.1343
+0: torchft step=6 loss=1.0507
+0: torchft step=7 loss=1.9849
+0: torchft step=8 loss=1.1148
+0: torchft step=9 loss=0.6530
+0: torchft step=10 loss=0.5453
+0: torchft step=11 loss=1.1287
+0: torchft step=12 loss=1.4811
+0: torchft step=13 loss=1.1455
+0: torchft step=14 loss=1.6058
+0: torchft step=15 loss=2.2258
+0: torchft step=16 loss=0.6958
+0: TorchFT done in 87.5s
+mode=torchft status=1
+coordinator events: jobs/logs/qwen_control_3984152.jsonl
+failed modes: torchft

@@ -1,0 +1,13 @@
+allocation nodes=r103u17n01,r106u28n01,r109u32n01,r205u38n01
+ntasks=8 model=Qwen/Qwen2.5-0.5B-Instruct modes=torchft
+data=/vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+torch master=r103u17n01:45481
+coordinator=http://r103u17n01:44481
+prefetched Qwen/Qwen2.5-0.5B-Instruct
+start mode=torchft run_id=qwen-control-4031481-torchft
+torchft torchrun nodes=4 nproc_per_node=1
+1: runtime rank=1 local_rank=0 world=4 cuda_available=True cuda_count=1 cuda_visible=0
+0: runtime rank=0 local_rank=0 world=4 cuda_available=True cuda_count=1 cuda_visible=0
+mode=torchft status=143
+coordinator events: jobs/logs/qwen_control_4031481.jsonl
+failed modes: torchft

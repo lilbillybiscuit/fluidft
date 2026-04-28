@@ -1,0 +1,12 @@
+allocation nodes=r109u32n01
+ntasks=4 model=Qwen/Qwen2.5-0.5B-Instruct modes=fluidft,torchft,nvrx
+data=/vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+torch master=r109u32n01:47776
+coordinator=http://r109u32n01:46776
+prefetched Qwen/Qwen2.5-0.5B-Instruct
+start mode=fluidft run_id=qwen-control-4033776-fluidft
+1: runtime rank=1 local_rank=0 world=4 cuda_available=True cuda_count=1 cuda_visible=0
+2: runtime rank=2 local_rank=0 world=4 cuda_available=True cuda_count=1 cuda_visible=0
+3: runtime rank=3 local_rank=0 world=4 cuda_available=True cuda_count=1 cuda_visible=0
+0: runtime rank=0 local_rank=0 world=4 cuda_available=True cuda_count=1 cuda_visible=0
+0: loaded 7473 real examples from /vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet

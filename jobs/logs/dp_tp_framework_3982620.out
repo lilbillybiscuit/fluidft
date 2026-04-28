@@ -1,0 +1,2 @@
+nodes=r102u21n01,r102u28n01,r108u16n01 framework=fluidft_dptp dp=3 tp=4 jsonl=runs/dp_tp_framework/fluidft_dptp_3982620.jsonl
+fault injection enabled plan=11@1+10@5 signal=SIGKILL

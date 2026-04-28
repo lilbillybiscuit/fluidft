@@ -1,0 +1,51 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11766.48it/s]
+2: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 9476.29it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 10167.92it/s]
+3: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 10737.73it/s]
+0: [rank0]: Traceback (most recent call last):
+0: [rank0]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/11_qwen_fluidft.py", line 503, in <module>
+0: [rank0]:     main()
+0: [rank0]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/11_qwen_fluidft.py", line 155, in main
+0: [rank0]:     fluid_model = FluidDDP(
+0: [rank0]:                   ^^^^^^^^^
+0: [rank0]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/backend/torch/fluid_ddp.py", line 29, in __init__
+0: [rank0]:     self.refresh()
+0: [rank0]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/backend/torch/fluid_ddp.py", line 62, in refresh
+0: [rank0]:     self._ddp = DDP(
+0: [rank0]:                 ^^^^
+0: [rank0]:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/nn/parallel/distributed.py", line 881, in __init__
+0: [rank0]:     _verify_param_shape_across_processes(self.process_group, parameters)
+0: [rank0]:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/utils.py", line 286, in _verify_param_shape_across_processes
+0: [rank0]:     return dist._verify_params_across_processes(process_group, tensors, logger)
+0: [rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0: [rank0]: torch.distributed.DistBackendError: NCCL error in: /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3780, remote process exited or there was a network error, NCCL version 2.28.9
+0: [rank0]: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+0: [rank0]: Last error:
+0: [rank0]: socketPollConnect: connect to 10.178.109.63<39751> returned Connection refused, exceeded error retry count after 35 attempts
+2: [rank2]: Traceback (most recent call last):
+2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/11_qwen_fluidft.py", line 503, in <module>
+2: [rank2]:     main()
+2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/11_qwen_fluidft.py", line 155, in main
+2: [rank2]:     fluid_model = FluidDDP(
+2: [rank2]:                   ^^^^^^^^^
+2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/backend/torch/fluid_ddp.py", line 29, in __init__
+2: [rank2]:     self.refresh()
+2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/fluidft/backend/torch/fluid_ddp.py", line 62, in refresh
+2: [rank2]:     self._ddp = DDP(
+2: [rank2]:                 ^^^^
+2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/nn/parallel/distributed.py", line 881, in __init__
+2: [rank2]:     _verify_param_shape_across_processes(self.process_group, parameters)
+2: [rank2]:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/utils.py", line 286, in _verify_param_shape_across_processes
+2: [rank2]:     return dist._verify_params_across_processes(process_group, tensors, logger)
+2: [rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2: [rank2]: torch.distributed.DistBackendError: NCCL error in: /pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3780, remote process exited or there was a network error, NCCL version 2.28.9
+2: [rank2]: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+2: [rank2]: Last error:
+2: [rank2]: socketPollConnect: connect to 10.178.109.63<39751> returned Connection refused, exceeded error retry count after 35 attempts
+srun: error: r109u32n01: tasks 0,2: Exited with exit code 1
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+0: slurmstepd: error: *** STEP 4037681.0 ON r109u32n01 CANCELLED AT 2026-04-27T13:58:17 ***
+slurmstepd: error: *** JOB 4037681 ON r109u32n01 CANCELLED AT 2026-04-27T13:58:17 ***

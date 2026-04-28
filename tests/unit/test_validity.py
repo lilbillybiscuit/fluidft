@@ -15,7 +15,7 @@ from __future__ import annotations
 import pytest
 
 import fluidft as flft
-from fluidft.axes import Sharded
+from fluidft.compute.axes import Sharded
 
 
 # ----------------------------------------------------------------------------

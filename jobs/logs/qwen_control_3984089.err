@@ -1,0 +1,438 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11547.97it/s]
+1: W0424 11:53:55.269000 3384163 torch/distributed/run.py:851] 
+1: W0424 11:53:55.269000 3384163 torch/distributed/run.py:851] *****************************************
+1: W0424 11:53:55.269000 3384163 torch/distributed/run.py:851] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+1: W0424 11:53:55.269000 3384163 torch/distributed/run.py:851] *****************************************
+0: W0424 11:53:55.279000 2694989 torch/distributed/run.py:851] 
+0: W0424 11:53:55.279000 2694989 torch/distributed/run.py:851] *****************************************
+0: W0424 11:53:55.279000 2694989 torch/distributed/run.py:851] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+0: W0424 11:53:55.279000 2694989 torch/distributed/run.py:851] *****************************************
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34106.73it/s]
+1: Loading weights: 100%|██████████| 290/290 [00:00<00:00, 43042.86it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 43674.98it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 43177.32it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 42369.66it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 41077.58it/s]
+1: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 40209.86it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 39765.53it/s]
+0: torchft::manager: 2026-04-24T11:54:16.563-04:00 - INFO ManagerClient: establishing connection to http://r106u20n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T11:54:16.563-04:00 - INFO ManagerClient: establishing connection to http://r106u20n01.mccleary.ycrc.yale.edu:29600
+1: torchft::manager: 2026-04-24T11:54:16.563-04:00 - INFO ManagerClient: establishing connection to http://r106u20n01.mccleary.ycrc.yale.edu:29600
+1: torchft::manager: 2026-04-24T11:54:16.563-04:00 - INFO ManagerClient: establishing connection to http://r106u20n01.mccleary.ycrc.yale.edu:29600
+1: torchft::manager: 2026-04-24T11:54:16.563-04:00 - INFO ManagerClient: establishing connection to http://r106u20n01.mccleary.ycrc.yale.edu:29600
+1: torchft::manager: 2026-04-24T11:54:16.563-04:00 - INFO ManagerClient: establishing connection to http://r106u20n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T11:54:16.564-04:00 - INFO ManagerClient: establishing connection to http://r106u20n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T11:54:16.564-04:00 - INFO Manager qwen_torchft_0667e47f7-ada6-410a-ae6c-4a9d2f9e6d54 listening on http://r106u20n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T11:54:16.564-04:00 - INFO Manager: connecting to lighthouse at http://r106u20n01:29510
+1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T11:54:16.597-04:00 - INFO default: got quorum request for rank 5
+0: torchft::manager: 2026-04-24T11:54:16.607-04:00 - INFO default: got quorum request for rank 4
+1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T11:54:16.615-04:00 - INFO default: got quorum request for rank 1
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T11:54:16.619-04:00 - INFO default: got quorum request for rank 0
+1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T11:54:16.631-04:00 - INFO ManagerClient: establishing connection to http://r106u20n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-24T11:54:16.641-04:00 - INFO default: got quorum request for rank 6
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T11:54:16.654-04:00 - INFO default: got quorum request for rank 2
+1: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-24T11:54:16.681-04:00 - INFO default: got quorum request for rank 7
+0: torchft::manager: 2026-04-24T11:54:16.720-04:00 - INFO default: got quorum request for rank 3
+0: torchft::manager: 2026-04-24T11:54:16.720-04:00 - INFO default: all workers joined -- starting quorum
+0: torchft::manager: 2026-04-24T11:54:16.720-04:00 - INFO Manager: connecting to lighthouse at http://r106u20n01:29510
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: [W424 11:54:16.932963470 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+1: [W424 11:54:17.198429154 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+1: [W424 11:54:17.244779031 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+1: [W424 11:54:17.251188095 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+1: [W424 11:54:17.264662507 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: [W424 11:54:17.208432204 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: [W424 11:54:17.242363215 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: [W424 11:54:17.256834656 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: torchft::manager: 2026-04-24T11:55:16.790-04:00 - INFO default: got lighthouse quorum LighthouseQuorumResponse { quorum: Some(Quorum { quorum_id: 1, participants: [QuorumMember { replica_id: "qwen_torchft_0667e47f7-ada6-410a-ae6c-4a9d2f9e6d54", address: "http://r106u20n01.mccleary.ycrc.yale.edu:29600", store_address: "r106u20n01.mccleary.ycrc.yale.edu:46655", step: 0, world_size: 8 }], created: Some(Timestamp { seconds: 1777046116, nanos: 789946955 }) }) }
+0: torchft::manager: 2026-04-24T11:55:16.790-04:00 - INFO default: returning quorum for rank 3
+0: torchft::manager: 2026-04-24T11:55:16.790-04:00 - INFO default: returning quorum for rank 0
+0: torchft::manager: 2026-04-24T11:55:16.790-04:00 - INFO default: returning quorum for rank 5
+0: torchft::manager: 2026-04-24T11:55:16.790-04:00 - INFO default: returning quorum for rank 4
+0: torchft::manager: 2026-04-24T11:55:16.790-04:00 - INFO default: returning quorum for rank 1
+0: torchft::manager: 2026-04-24T11:55:16.790-04:00 - INFO default: returning quorum for rank 7
+0: torchft::manager: 2026-04-24T11:55:16.791-04:00 - INFO default: returning quorum for rank 2
+0: torchft::manager: 2026-04-24T11:55:16.791-04:00 - INFO default: returning quorum for rank 6
+0: torchft::manager: 2026-04-24T11:55:22.250-04:00 - INFO should_commit request from 5 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:22.250-04:00 - INFO should_commit request from 3 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:22.273-04:00 - INFO should_commit request from 1 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:22.294-04:00 - INFO should_commit request from 0 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:22.306-04:00 - INFO should_commit request from 7 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:22.324-04:00 - INFO should_commit request from 4 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:22.332-04:00 - INFO should_commit request from 2 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:22.359-04:00 - INFO should_commit request from 6 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:22.359-04:00 - INFO should_commit completed should_commit=true
+0: torchft::manager: 2026-04-24T11:55:22.479-04:00 - INFO default: got quorum request for rank 5
+0: torchft::manager: 2026-04-24T11:55:22.532-04:00 - INFO default: got quorum request for rank 1
+0: torchft::manager: 2026-04-24T11:55:22.546-04:00 - INFO default: got quorum request for rank 7
+0: torchft::manager: 2026-04-24T11:55:22.601-04:00 - INFO default: got quorum request for rank 0
+0: torchft::manager: 2026-04-24T11:55:22.623-04:00 - INFO default: got quorum request for rank 2
+0: torchft::manager: 2026-04-24T11:55:22.662-04:00 - INFO default: got quorum request for rank 4
+0: torchft::manager: 2026-04-24T11:55:22.748-04:00 - INFO default: got quorum request for rank 6
+0: torchft::manager: 2026-04-24T11:55:22.799-04:00 - INFO default: got quorum request for rank 3
+0: torchft::manager: 2026-04-24T11:55:22.799-04:00 - INFO default: all workers joined -- starting quorum
+0: torchft::manager: 2026-04-24T11:55:22.799-04:00 - INFO Manager: connecting to lighthouse at http://r106u20n01:29510
+0: torchft::manager: 2026-04-24T11:55:22.803-04:00 - INFO default: got lighthouse quorum LighthouseQuorumResponse { quorum: Some(Quorum { quorum_id: 1, participants: [QuorumMember { replica_id: "qwen_torchft_0667e47f7-ada6-410a-ae6c-4a9d2f9e6d54", address: "http://r106u20n01.mccleary.ycrc.yale.edu:29600", store_address: "r106u20n01.mccleary.ycrc.yale.edu:46655", step: 1, world_size: 8 }], created: Some(Timestamp { seconds: 1777046122, nanos: 803050515 }) }) }
+0: torchft::manager: 2026-04-24T11:55:22.803-04:00 - INFO default: returning quorum for rank 3
+0: torchft::manager: 2026-04-24T11:55:22.803-04:00 - INFO default: returning quorum for rank 5
+0: torchft::manager: 2026-04-24T11:55:22.803-04:00 - INFO default: returning quorum for rank 1
+0: torchft::manager: 2026-04-24T11:55:22.803-04:00 - INFO default: returning quorum for rank 7
+0: torchft::manager: 2026-04-24T11:55:22.803-04:00 - INFO default: returning quorum for rank 0
+0: torchft::manager: 2026-04-24T11:55:22.803-04:00 - INFO default: returning quorum for rank 2
+0: torchft::manager: 2026-04-24T11:55:22.803-04:00 - INFO default: returning quorum for rank 4
+0: torchft::manager: 2026-04-24T11:55:22.803-04:00 - INFO default: returning quorum for rank 6
+0: torchft::manager: 2026-04-24T11:55:22.930-04:00 - INFO should_commit request from 3 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:22.990-04:00 - INFO should_commit request from 0 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.002-04:00 - INFO should_commit request from 5 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.009-04:00 - INFO should_commit request from 6 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.014-04:00 - INFO should_commit request from 4 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.018-04:00 - INFO should_commit request from 1 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.027-04:00 - INFO should_commit request from 2 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.034-04:00 - INFO should_commit request from 7 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.034-04:00 - INFO should_commit completed should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.067-04:00 - INFO default: got quorum request for rank 2
+0: torchft::manager: 2026-04-24T11:55:23.074-04:00 - INFO default: got quorum request for rank 7
+0: torchft::manager: 2026-04-24T11:55:23.074-04:00 - INFO default: got quorum request for rank 4
+0: torchft::manager: 2026-04-24T11:55:23.096-04:00 - INFO default: got quorum request for rank 5
+0: torchft::manager: 2026-04-24T11:55:23.096-04:00 - INFO default: got quorum request for rank 1
+0: torchft::manager: 2026-04-24T11:55:23.097-04:00 - INFO default: got quorum request for rank 3
+0: torchft::manager: 2026-04-24T11:55:23.107-04:00 - INFO default: got quorum request for rank 6
+0: torchft::manager: 2026-04-24T11:55:23.152-04:00 - INFO default: got quorum request for rank 0
+0: torchft::manager: 2026-04-24T11:55:23.152-04:00 - INFO default: all workers joined -- starting quorum
+0: torchft::manager: 2026-04-24T11:55:23.152-04:00 - INFO Manager: connecting to lighthouse at http://r106u20n01:29510
+0: torchft::manager: 2026-04-24T11:55:23.153-04:00 - INFO default: got lighthouse quorum LighthouseQuorumResponse { quorum: Some(Quorum { quorum_id: 1, participants: [QuorumMember { replica_id: "qwen_torchft_0667e47f7-ada6-410a-ae6c-4a9d2f9e6d54", address: "http://r106u20n01.mccleary.ycrc.yale.edu:29600", store_address: "r106u20n01.mccleary.ycrc.yale.edu:46655", step: 2, world_size: 8 }], created: Some(Timestamp { seconds: 1777046123, nanos: 153363670 }) }) }
+0: torchft::manager: 2026-04-24T11:55:23.153-04:00 - INFO default: returning quorum for rank 0
+0: torchft::manager: 2026-04-24T11:55:23.153-04:00 - INFO default: returning quorum for rank 2
+0: torchft::manager: 2026-04-24T11:55:23.153-04:00 - INFO default: returning quorum for rank 7
+0: torchft::manager: 2026-04-24T11:55:23.153-04:00 - INFO default: returning quorum for rank 4
+0: torchft::manager: 2026-04-24T11:55:23.153-04:00 - INFO default: returning quorum for rank 5
+0: torchft::manager: 2026-04-24T11:55:23.153-04:00 - INFO default: returning quorum for rank 1
+0: torchft::manager: 2026-04-24T11:55:23.153-04:00 - INFO default: returning quorum for rank 3
+0: torchft::manager: 2026-04-24T11:55:23.153-04:00 - INFO default: returning quorum for rank 6
+0: torchft::manager: 2026-04-24T11:55:23.279-04:00 - INFO should_commit request from 5 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.308-04:00 - INFO should_commit request from 3 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.348-04:00 - INFO should_commit request from 2 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.360-04:00 - INFO should_commit request from 4 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.360-04:00 - INFO should_commit request from 0 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.365-04:00 - INFO should_commit request from 1 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.369-04:00 - INFO should_commit request from 6 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.369-04:00 - INFO should_commit request from 7 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.369-04:00 - INFO should_commit completed should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.421-04:00 - INFO default: got quorum request for rank 3
+0: torchft::manager: 2026-04-24T11:55:23.421-04:00 - INFO default: got quorum request for rank 5
+0: torchft::manager: 2026-04-24T11:55:23.421-04:00 - INFO default: got quorum request for rank 4
+0: torchft::manager: 2026-04-24T11:55:23.426-04:00 - INFO default: got quorum request for rank 7
+0: torchft::manager: 2026-04-24T11:55:23.426-04:00 - INFO default: got quorum request for rank 1
+0: torchft::manager: 2026-04-24T11:55:23.443-04:00 - INFO default: got quorum request for rank 2
+0: torchft::manager: 2026-04-24T11:55:23.450-04:00 - INFO default: got quorum request for rank 6
+0: torchft::manager: 2026-04-24T11:55:23.457-04:00 - INFO default: got quorum request for rank 0
+0: torchft::manager: 2026-04-24T11:55:23.457-04:00 - INFO default: all workers joined -- starting quorum
+0: torchft::manager: 2026-04-24T11:55:23.457-04:00 - INFO Manager: connecting to lighthouse at http://r106u20n01:29510
+0: torchft::manager: 2026-04-24T11:55:23.465-04:00 - INFO default: got lighthouse quorum LighthouseQuorumResponse { quorum: Some(Quorum { quorum_id: 1, participants: [QuorumMember { replica_id: "qwen_torchft_0667e47f7-ada6-410a-ae6c-4a9d2f9e6d54", address: "http://r106u20n01.mccleary.ycrc.yale.edu:29600", store_address: "r106u20n01.mccleary.ycrc.yale.edu:46655", step: 3, world_size: 8 }], created: Some(Timestamp { seconds: 1777046123, nanos: 457950998 }) }) }
+0: torchft::manager: 2026-04-24T11:55:23.465-04:00 - INFO default: returning quorum for rank 0
+0: torchft::manager: 2026-04-24T11:55:23.465-04:00 - INFO default: returning quorum for rank 3
+0: torchft::manager: 2026-04-24T11:55:23.465-04:00 - INFO default: returning quorum for rank 5
+0: torchft::manager: 2026-04-24T11:55:23.465-04:00 - INFO default: returning quorum for rank 4
+0: torchft::manager: 2026-04-24T11:55:23.465-04:00 - INFO default: returning quorum for rank 7
+0: torchft::manager: 2026-04-24T11:55:23.465-04:00 - INFO default: returning quorum for rank 1
+0: torchft::manager: 2026-04-24T11:55:23.465-04:00 - INFO default: returning quorum for rank 2
+0: torchft::manager: 2026-04-24T11:55:23.465-04:00 - INFO default: returning quorum for rank 6
+0: torchft::manager: 2026-04-24T11:55:23.667-04:00 - INFO should_commit request from 2 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.677-04:00 - INFO should_commit request from 1 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.693-04:00 - INFO should_commit request from 3 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.698-04:00 - INFO should_commit request from 6 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.699-04:00 - INFO should_commit request from 4 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.712-04:00 - INFO should_commit request from 7 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.820-04:00 - INFO should_commit request from 5 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.843-04:00 - INFO should_commit request from 0 should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.843-04:00 - INFO should_commit completed should_commit=true
+0: torchft::manager: 2026-04-24T11:55:23.881-04:00 - INFO default: got quorum request for rank 4
+0: torchft::manager: 2026-04-24T11:55:23.887-04:00 - INFO default: got quorum request for rank 6
+0: torchft::manager: 2026-04-24T11:55:23.890-04:00 - INFO default: got quorum request for rank 3
+0: torchft::manager: 2026-04-24T11:55:23.896-04:00 - INFO default: got quorum request for rank 5
+0: torchft::manager: 2026-04-24T11:55:23.906-04:00 - INFO default: got quorum request for rank 7
+0: torchft::manager: 2026-04-24T11:55:23.921-04:00 - INFO default: got quorum request for rank 2
+0: torchft::manager: 2026-04-24T11:55:23.936-04:00 - INFO default: got quorum request for rank 0
+0: W0424 11:55:25.257000 2694989 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2695308 closing signal SIGTERM
+0: W0424 11:55:25.259000 2694989 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2695310 closing signal SIGTERM
+0: W0424 11:55:25.260000 2694989 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 2695316 closing signal SIGTERM
+0: E0424 11:55:25.369000 2694989 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 137) local_rank: 1 (pid: 2695309) of binary: bash
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 143, in <module>
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 115, in main
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 115, in main
+1:     main()
+1:     main()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 115, in main
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/10_qwen_torchft.py", line 115, in main
+1:     loss.backward()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+1:     loss.backward()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+1:     loss.backward()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+1:     loss.backward()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+1:     torch.autograd.backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+1:     torch.autograd.backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+1:     torch.autograd.backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+1:     torch.autograd.backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+1:     _engine_run_backward(
+1:     _engine_run_backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+1:     _engine_run_backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+1:     _engine_run_backward(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+1:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/ddp.py", line 71, in _comm_hook
+1:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/ddp.py", line 71, in _comm_hook
+1:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+1:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/ddp.py", line 71, in _comm_hook
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/ddp.py", line 71, in _comm_hook
+1:     return state.allreduce(bucket.buffer())
+1:     return state.allreduce(bucket.buffer())
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 220, in allreduce
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 220, in allreduce
+1:     return state.allreduce(bucket.buffer())
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 220, in allreduce
+1:     return state.allreduce(bucket.buffer())
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 220, in allreduce
+1:     self.wait_quorum()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 370, in wait_quorum
+1:     self.wait_quorum()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 370, in wait_quorum
+1:     self.wait_quorum()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 370, in wait_quorum
+1:     self.wait_quorum()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 370, in wait_quorum
+1:     self._quorum_future.result()
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 456, in result
+1:     return self.__get_result()
+1:            ^^^^^^^^^^^^^^^^^^^
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+1:     raise self._exception
+1:   File "/usr/lib64/python3.11/concurrent/futures/thread.py", line 58, in run
+1:     result = self.fn(*self.args, **self.kwargs)
+1:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 383, in _async_quorum
+1:     self._quorum_future.result()
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 456, in result
+1:     return self.__get_result()
+1:            ^^^^^^^^^^^^^^^^^^^
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+1:     raise self._exception
+1:   File "/usr/lib64/python3.11/concurrent/futures/thread.py", line 58, in run
+1:     result = self.fn(*self.args, **self.kwargs)
+1:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 383, in _async_quorum
+1:     ) = self._client.quorum(
+1:         ^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: status: Unknown, message: "transport error", details: [], metadata: MetadataMap { headers: {} }
+1:     self._quorum_future.result()
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 456, in result
+1:     return self.__get_result()
+1:            ^^^^^^^^^^^^^^^^^^^
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+1:     raise self._exception
+1:   File "/usr/lib64/python3.11/concurrent/futures/thread.py", line 58, in run
+1:     result = self.fn(*self.args, **self.kwargs)
+0: /usr/lib64/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 9 leaked semaphore objects to clean up at shutdown
+0:   warnings.warn('resource_tracker: There appear to be %d '
+0: /usr/lib64/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 9 leaked semaphore objects to clean up at shutdown
+0:   warnings.warn('resource_tracker: There appear to be %d '
+1:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 383, in _async_quorum
+1:     self._quorum_future.result()
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 456, in result
+1:     return self.__get_result()
+1:            ^^^^^^^^^^^^^^^^^^^
+1:   File "/usr/lib64/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+1:     raise self._exception
+1:   File "/usr/lib64/python3.11/concurrent/futures/thread.py", line 58, in run
+1:     result = self.fn(*self.args, **self.kwargs)
+1:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torchft/manager.py", line 383, in _async_quorum
+1:     ) = self._client.quorum(
+1:         ^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: status: Unknown, message: "transport error", details: [], metadata: MetadataMap { headers: {} }
+1:     ) = self._client.quorum(
+1:         ^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: status: Unknown, message: "transport error", details: [], metadata: MetadataMap { headers: {} }
+1:     ) = self._client.quorum(
+1:         ^^^^^^^^^^^^^^^^^^^^
+1: RuntimeError: status: Unknown, message: "transport error", details: [], metadata: MetadataMap { headers: {} }
+0: /usr/lib64/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 9 leaked semaphore objects to clean up at shutdown
+0:   warnings.warn('resource_tracker: There appear to be %d '
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/bin/torchrun", line 6, in <module>
+0:     sys.exit(main())
+0:              ^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+0:     return f(*args, **kwargs)
+0:            ^^^^^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 990, in main
+0:     run(args)
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 981, in run
+0:     elastic_launch(
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+0:     return launch_agent(self._config, self._entrypoint, list(args))
+0:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+0:     raise ChildFailedError(
+0: torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+0: ============================================================
+0: bash FAILED
+0: ------------------------------------------------------------
+0: Failures:
+0: [1]:
+0:   time      : 2026-04-24_11:55:25
+0:   host      : r106u20n01.mccleary.ycrc.yale.edu
+0:   rank      : 0 (local_rank: 0)
+0:   exitcode  : -15 (pid: 2695308)
+0:   error_file: <N/A>
+0:   traceback : Signal 15 (SIGTERM) received by PID 2695308
+0: [2]:
+0:   time      : 2026-04-24_11:55:25
+0:   host      : r106u20n01.mccleary.ycrc.yale.edu
+0:   rank      : 2 (local_rank: 2)
+0:   exitcode  : -15 (pid: 2695310)
+0:   error_file: <N/A>
+0:   traceback : Signal 15 (SIGTERM) received by PID 2695310
+0: [3]:
+0:   time      : 2026-04-24_11:55:25
+0:   host      : r106u20n01.mccleary.ycrc.yale.edu
+0:   rank      : 3 (local_rank: 3)
+0:   exitcode  : -15 (pid: 2695316)
+0:   error_file: <N/A>
+0:   traceback : Signal 15 (SIGTERM) received by PID 2695316
+0: ------------------------------------------------------------
+0: Root Cause (first observed failure):
+0: [0]:
+0:   time      : 2026-04-24_11:55:25
+0:   host      : r106u20n01.mccleary.ycrc.yale.edu
+0:   rank      : 1 (local_rank: 1)
+0:   exitcode  : 137 (pid: 2695309)
+0:   error_file: <N/A>
+0:   traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+0: ============================================================
+1: [W424 11:55:26.079387485 TCPStore.cpp:138] [c10d] recvValueWithTimeout failed on SocketImpl(fd=44, addr=[r106u28n01.mccleary.ycrc.yale.edu]:52214, remote=[r106u20n01.mccleary.ycrc.yale.edu]:48089): Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+1: Exception raised from recvBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:682 (most recent call first):
+1: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1519a9a1305d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+1: frame #1: <unknown function> + 0x6a9172d (0x1519e5eee72d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+1: frame #2: c10d::TCPStore::doWait(c10::ArrayRef<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::chrono::duration<long, std::ratio<1l, 1000l> >) + 0x16b (0x1519e5ee82cb in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+1: frame #3: c10d::TCPStore::doGet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x2a (0x1519e5ee875a in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+1: frame #4: c10d::TCPStore::get(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x112 (0x1519e5ee88f2 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+1: frame #5: <unknown function> + 0xe7ff58 (0x1519f59b4f58 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_python.so)
+1: frame #6: <unknown function> + 0x410215 (0x1519f4f45215 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_python.so)
+1: <omitting python frames>
+1: frame #30: __libc_start_main + 0xe5 (0x151acd6af7e5 in /lib64/libc.so.6)
+1: frame #31: _start + 0x2e (0x55625a53074e in /vast/palmer/home.mccleary/bnq3/csproj/.venv/bin/python)
+1: 
+1: W0424 11:55:26.154000 3384163 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 3384443 closing signal SIGTERM
+1: W0424 11:55:26.165000 3384163 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 3384444 closing signal SIGTERM
+1: W0424 11:55:26.165000 3384163 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 3384445 closing signal SIGTERM
+1: W0424 11:55:26.165000 3384163 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 3384449 closing signal SIGTERM
+1: [W424 11:55:26.329324976 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=44, addr=[r106u28n01.mccleary.ycrc.yale.edu]:52214, remote=[r106u20n01.mccleary.ycrc.yale.edu]:48089): Broken pipe
+1: Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+1: frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1519a9a1305d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libc10.so)
+1: frame #1: <unknown function> + 0x6a90911 (0x1519e5eed911 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+1: frame #2: <unknown function> + 0x6a919c1 (0x1519e5eee9c1 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+1: frame #3: <unknown function> + 0x6a91b6d (0x1519e5eeeb6d in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+1: frame #4: c10d::TCPStore::doWait(c10::ArrayRef<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::chrono::duration<long, std::ratio<1l, 1000l> >) + 0xc8 (0x1519e5ee8228 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+1: frame #5: c10d::TCPStore::doGet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x2a (0x1519e5ee875a in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+1: frame #6: c10d::TCPStore::get(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x112 (0x1519e5ee88f2 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_cpu.so)
+1: frame #7: <unknown function> + 0xe7ff58 (0x1519f59b4f58 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_python.so)
+1: frame #8: <unknown function> + 0x410215 (0x1519f4f45215 in /vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/lib/libtorch_python.so)
+1: <omitting python frames>
+1: frame #29: __libc_start_main + 0xe5 (0x151acd6af7e5 in /lib64/libc.so.6)
+1: frame #30: _start + 0x2e (0x55625a53074e in /vast/palmer/home.mccleary/bnq3/csproj/.venv/bin/python)
+1: 
+1: W0424 11:55:26.296000 3384163 torch/distributed/elastic/rendezvous/dynamic_rendezvous.py:1293] The node 'r106u28n01.mccleary.ycrc.yale.edu_3384163_0' has failed to shutdown the rendezvous 'qwen-control-3984089-torchft' due to an error of type RendezvousConnectionError.
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/rendezvous/c10d_rendezvous_backend.py", line 114, in _call_store
+1:     return getattr(self._store, store_op)(*args, **kwargs)
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1: torch.distributed.DistNetworkError: Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+1: 
+1: The above exception was the direct cause of the following exception:
+1: 
+1: Traceback (most recent call last):
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/bin/torchrun", line 6, in <module>
+1:     sys.exit(main())
+1:              ^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+1:     return f(*args, **kwargs)
+1:            ^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 990, in main
+1:     run(args)
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 981, in run
+1:     elastic_launch(
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+1:     return launch_agent(self._config, self._entrypoint, list(args))
+1:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 308, in launch_agent
+1:     result = agent.run()
+1:              ^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/metrics/api.py", line 134, in wrapper
+1:     result = f(*args, **kwargs)
+1:              ^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/agent/server/api.py", line 731, in run
+1:     result = self._invoke_run(role)
+1:              ^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/agent/server/api.py", line 944, in _invoke_run
+1:     num_nodes_waiting = rdzv_handler.num_nodes_waiting()
+1:                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/rendezvous/dynamic_rendezvous.py", line 1264, in num_nodes_waiting
+1:     self._state_holder.sync()
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/rendezvous/dynamic_rendezvous.py", line 438, in sync
+1:     get_response = self._backend.get_state()
+1:                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/rendezvous/c10d_rendezvous_backend.py", line 75, in get_state
+1:     base64_state: bytes = self._call_store("get", self._key)
+1:                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/rendezvous/c10d_rendezvous_backend.py", line 116, in _call_store
+1:     raise RendezvousConnectionError(
+1: torch.distributed.elastic.rendezvous.api.RendezvousConnectionError: The connection to the C10d store has failed. See inner exception for details.
+srun: error: r106u28n01: task 1: Exited with exit code 1
+srun: Terminating StepId=3984089.0
+srun: error: r106u20n01: task 0: Exited with exit code 1

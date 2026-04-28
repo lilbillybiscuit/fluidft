@@ -1,0 +1,29 @@
+allocation nodes=r102u21n01,r102u28n01,r104u25n01,r106u20n01
+ntasks=16 model=Qwen/Qwen2.5-0.5B-Instruct modes=fluidft
+data=/vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+torch master=r102u21n01:48155
+coordinator=http://r102u21n01:47155
+prefetched Qwen/Qwen2.5-0.5B-Instruct
+start mode=fluidft run_id=qwen-control-3984155-fluidft
+12: runtime rank=12 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+13: runtime rank=13 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+14: runtime rank=14 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+ 2: runtime rank=2 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+ 5: runtime rank=5 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+15: runtime rank=15 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+ 3: runtime rank=3 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+ 6: runtime rank=6 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+ 0: runtime rank=0 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+ 7: runtime rank=7 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+ 1: runtime rank=1 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+ 4: runtime rank=4 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+11: runtime rank=11 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+ 8: runtime rank=8 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+ 9: runtime rank=9 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+10: runtime rank=10 local_rank=0 world=16 cuda_available=True cuda_count=1 cuda_visible=0
+ 0: loaded 7473 real examples from /vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+ 0: fluidft step=0 loss=3.4451
+ 0: fluidft step=1 loss=5.2386
+ 0: fluidft step=2 loss=1.4305
+ 0: fluidft step=3 loss=1.4482
+ 0: fluidft step=4 loss=1.7346

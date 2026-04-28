@@ -4,7 +4,7 @@ Verify that for representative (state, event) pairs the planner picks the
 expected transition by:
   1. enumerating candidates per event class (Loss/NodeLoss/Preempt/Degrade/Join/HealthOK)
   2. filtering by C1..C5 (pre- AND post-transition)
-  3. minimizing the analytical cost from fluidft.cost
+  3. minimizing the analytical cost from fluidft.compute.cost
 
 Synthetic states only; no GPU.
 """
@@ -14,9 +14,9 @@ from __future__ import annotations
 import pytest
 
 import fluidft as flft
-from fluidft.axes import Replicated, Sharded
-from fluidft.cost import cost
-from fluidft.events import Degrade, HealthOK, Join, Loss, NodeLoss
+from fluidft.compute.axes import Replicated, Sharded
+from fluidft.compute.cost import cost
+from fluidft.observe.events import Degrade, HealthOK, Join, Loss, NodeLoss
 
 from _state_helpers import make_state, small_param
 
@@ -311,7 +311,7 @@ class TestPostTransitionGate:
     def test_planner_rejects_apply_that_breaks_validity(self, dp4_state, monkeypatch):
         """If a transition's apply() produces an invalid state, the planner
         should drop it and fall back to the next-cheapest feasible option."""
-        from fluidft.transitions.drop_unit import DropUnit as _DU
+        from fluidft.compute.transitions.drop_unit import DropUnit as _DU
 
         original_apply = _DU.apply
         sentinel_called = []
@@ -319,12 +319,12 @@ class TestPostTransitionGate:
         def broken_apply(self, state):
             sentinel_called.append(self)
             # Return a state with no devices in the mesh -> C3 fails.
-            from fluidft.objects import Layout, TypedDeviceMesh
-            from fluidft.state import TrainingState
+            from fluidft.compute.objects import Layout, TypedDeviceMesh
+            from fluidft.compute.state import TrainingState
 
             empty_mesh = TypedDeviceMesh(devices=[], axes=list(state.mesh.axes))
             empty_layout = Layout(mesh=empty_mesh, pi={})
-            from fluidft.transitions import TransitionResult
+            from fluidft.compute.transitions import TransitionResult
 
             return TransitionResult(
                 new_state=TrainingState(

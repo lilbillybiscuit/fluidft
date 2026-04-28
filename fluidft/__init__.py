@@ -47,8 +47,37 @@ from fluidft.compute.objects import (
 )
 from fluidft.compute.optimizer import AdamWState, adamw_deviation_bound
 from fluidft.compute.optimizer import migrate_opt as migrate_opt_state
+from fluidft.compute.parallelism import (
+    AxisBinding,
+    AxisRole,
+    ParallelismSpec,
+    context_parallel,
+    custom_parallel,
+    data_parallel,
+    parallelism,
+    pipeline_parallel,
+    tensor_parallel,
+)
 from fluidft.compute.planner import Planner
 from fluidft.compute.policy import AxisPolicy, BatchMode, Policy, PropagationMode
+from fluidft.compute.syntax import (
+    RecoveryRule,
+    TransitionExpr,
+    admit_spares,
+    checkpoint_fallback,
+    drop_node,
+    drop_unit,
+    drain_pipeline,
+    expr,
+    grow,
+    on,
+    park_spares,
+    rebuild_schedule,
+    rebuild_groups,
+    repartition_stage,
+    restore_stage,
+    swap,
+)
 from fluidft.compute.state import (
     OptimizerStateMeta,
     TrainingState,
@@ -67,9 +96,44 @@ from fluidft.compute.transitions import (
     DropUnit,
     Grow,
     Rebalance,
+    RepartitionStage,
     Shrink,
     Swap,
     TransitionResult,
+)
+from fluidft.recovery import (
+    CostEstimate,
+    DataParallelRealization,
+    Exact,
+    FaultBatch,
+    FaultEvent,
+    FluidSession,
+    LayoutCandidate,
+    MigrationPlan,
+    Minimize,
+    PipelineParallelRealization,
+    Preservation,
+    ProcessGroupSpec,
+    Realization,
+    RecoveryCertificate,
+    RecoveryDecision,
+    RecoveryExecutor,
+    RecoveryObjective,
+    RecoveryPolicy,
+    RecoverySolver,
+    Recompute,
+    Replayable,
+    RuntimeState,
+    ShardedRealization,
+    SourceRef,
+    StateRegion,
+    TransitionIROp,
+    default_realizations,
+    recover,
+    recovery,
+    region,
+    session,
+    source,
 )
 
 # ----- L2: observation --------------------------------------------------
@@ -100,6 +164,7 @@ from fluidft.observe.events import (
     Preempt,
     affected_axes,
 )
+from fluidft.control import ControlClient
 
 # ----- L4: Backend ABC (framework-neutral interface) --------------------
 from fluidft.backend.base import Backend, BackendOp
@@ -118,6 +183,7 @@ try:
         SparePoolLauncher,
         StopRequest,
     )
+    from fluidft.backend.torch.fluid_ddp import FluidDDP
     from fluidft.backend.torch.pg import ReconfigurableProcessGroup
     from fluidft.backend.torch.pg_cache import PgCache
     from fluidft.backend.torch.pipeline import (
@@ -255,6 +321,16 @@ __all__ = [
     "COHORT",
     "Local",
     "Scoped",
+    # Parallelism bindings
+    "AxisBinding",
+    "AxisRole",
+    "ParallelismSpec",
+    "context_parallel",
+    "custom_parallel",
+    "data_parallel",
+    "parallelism",
+    "pipeline_parallel",
+    "tensor_parallel",
     # Axes
     "AxisType",
     "Replicated",
@@ -285,10 +361,44 @@ __all__ = [
     "Grow",
     "DropUnit",
     "Rebalance",
+    "RepartitionStage",
     "Swap",
     "Bypass",
     "CheckpointFallback",
     "TransitionResult",
+    # Recovery-layout compiler
+    "CostEstimate",
+    "DataParallelRealization",
+    "Exact",
+    "FaultBatch",
+    "FaultEvent",
+    "FluidSession",
+    "LayoutCandidate",
+    "MigrationPlan",
+    "Minimize",
+    "PipelineParallelRealization",
+    "Preservation",
+    "ProcessGroupSpec",
+    "Realization",
+    "RecoveryCertificate",
+    "RecoveryDecision",
+    "RecoveryExecutor",
+    "RecoveryObjective",
+    "RecoveryPolicy",
+    "RecoverySolver",
+    "Recompute",
+    "Replayable",
+    "RuntimeState",
+    "ShardedRealization",
+    "SourceRef",
+    "StateRegion",
+    "TransitionIROp",
+    "default_realizations",
+    "recover",
+    "recovery",
+    "region",
+    "session",
+    "source",
     # Policy + planner + cost
     "Policy",
     "AxisPolicy",
@@ -297,6 +407,23 @@ __all__ = [
     "Planner",
     "cost",
     "CostBreakdown",
+    # Declarative recovery syntax
+    "RecoveryRule",
+    "TransitionExpr",
+    "admit_spares",
+    "checkpoint_fallback",
+    "drop_node",
+    "drop_unit",
+    "drain_pipeline",
+    "expr",
+    "grow",
+    "on",
+    "park_spares",
+    "rebuild_schedule",
+    "rebuild_groups",
+    "repartition_stage",
+    "restore_stage",
+    "swap",
     # Boundary / Session
     "Session",
     "Boundary",
@@ -314,6 +441,8 @@ __all__ = [
     "MockEventSource",
     "NvrxHeartbeatSource",
     "NvrxStragglerSource",
+    # Control plane
+    "ControlClient",
     # Optimizer migration
     "AdamWState",
     "migrate_opt_state",
@@ -321,6 +450,7 @@ __all__ = [
     # PG
     "ReconfigurableProcessGroup",
     "PgCache",
+    "FluidDDP",
     # Elastic launcher
     "SparePoolLauncher",
     "LauncherCtx",

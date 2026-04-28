@@ -1,0 +1,98 @@
+{
+  "summaries": [
+    {
+      "completed_ranks": [
+        0
+      ],
+      "events": 96,
+      "exit_codes": {
+        "0": 0,
+        "1": -9
+      },
+      "failed_rank": 1,
+      "kinds": {
+        "boundary_phase": 33,
+        "fault_injected": 1,
+        "heartbeat": 40,
+        "metric_step": 6,
+        "rank_registered": 2,
+        "sidecar_command": 1,
+        "trainer_complete": 1,
+        "trainer_exited": 2,
+        "trainer_killed": 1,
+        "trainer_ready": 2,
+        "trainer_started": 2,
+        "transition_applied": 2,
+        "transition_applying": 2,
+        "transition_committed": 1
+      },
+      "max_step": 5,
+      "metric_steps": 6,
+      "path": "jobs/logs/qwen_control_3966723.jsonl",
+      "recovery_s": 0.5697360038757324,
+      "type": "control"
+    },
+    {
+      "completed_ranks": [
+        1
+      ],
+      "events": 83,
+      "exit_codes": {
+        "0": -9,
+        "1": 0
+      },
+      "failed_rank": 0,
+      "kinds": {
+        "boundary_phase": 27,
+        "fault_injected": 1,
+        "heartbeat": 35,
+        "metric_step": 5,
+        "rank_registered": 2,
+        "sidecar_command": 1,
+        "trainer_complete": 1,
+        "trainer_exited": 2,
+        "trainer_killed": 1,
+        "trainer_ready": 2,
+        "trainer_started": 2,
+        "transition_applied": 2,
+        "transition_applying": 1,
+        "transition_committed": 1
+      },
+      "max_step": 4,
+      "metric_steps": 5,
+      "path": "jobs/logs/qwen_control_3966740.jsonl",
+      "recovery_s": 0.5946300029754639,
+      "type": "control"
+    },
+    {
+      "dp": 2,
+      "elapsed_s": 0.46793603897094727,
+      "final_loss": 0.8514500856399536,
+      "max_step": 19,
+      "metric_steps": 20,
+      "path": "runs/dp_tp_demo/dp_tp_demo_3966786.jsonl",
+      "tp": 2,
+      "type": "dp_tp_demo"
+    },
+    {
+      "apply_s_max": 0.0011739805340766907,
+      "bytes_written": 1050624,
+      "dropped": 2,
+      "gather_s_max": 0.05566629022359848,
+      "max_diff": 0.0,
+      "path": "runs/tp_reshard/tp_reshard_3966780.jsonl",
+      "survivors": 2,
+      "type": "tp_reshard"
+    },
+    {
+      "apply_s_max": 0.0036791828460991383,
+      "bytes_written": 8396800,
+      "dropped": 2,
+      "gather_s_max": 1.81801463291049,
+      "max_diff": 0.0,
+      "path": "runs/tp_reshard/tp_reshard_3966784.jsonl",
+      "survivors": 2,
+      "type": "tp_reshard"
+    }
+  ]
+}

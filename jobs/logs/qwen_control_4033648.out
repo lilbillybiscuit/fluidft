@@ -1,0 +1,56 @@
+allocation nodes=r109u32n01
+ntasks=4 model=Qwen/Qwen2.5-0.5B-Instruct modes=fluidft,torchft,nvrx
+data=/vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+torch master=r109u32n01:47648
+coordinator=http://r109u32n01:46648
+prefetched Qwen/Qwen2.5-0.5B-Instruct
+start mode=fluidft run_id=qwen-control-4033648-fluidft
+3: runtime rank=3 local_rank=0 world=4 cuda_available=True cuda_count=1 cuda_visible=0
+2: runtime rank=2 local_rank=0 world=4 cuda_available=True cuda_count=1 cuda_visible=0
+0: runtime rank=0 local_rank=0 world=4 cuda_available=True cuda_count=1 cuda_visible=0
+1: runtime rank=1 local_rank=0 world=4 cuda_available=True cuda_count=1 cuda_visible=0
+0: loaded 7473 real examples from /vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+0: fluidft step=0 loss=3.4912
+0: fluidft step=1 loss=3.5668
+0: fluidft step=2 loss=1.0258
+0: fluidft step=3 loss=0.5646
+0: fluidft step=4 loss=2.3162
+0: fluidft step=5 loss=0.9477
+0: fluidft step=6 loss=0.8256
+0: fluidft step=7 loss=0.4278
+0: FluidFT done in 17.3s
+mode=fluidft status=0
+start mode=torchft run_id=qwen-control-4033648-torchft
+torchft torchrun nodes=1 nproc_per_node=4
+0: runtime rank=1 local_rank=1 world=4 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=0 local_rank=0 world=4 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=2 local_rank=2 world=4 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=3 local_rank=3 world=4 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: loaded 7473 real examples from /vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+mode=torchft status=1
+start mode=nvrx run_id=qwen-control-4033648-nvrx
+nvrx ft_launcher=/vast/palmer/home.mccleary/bnq3/csproj/.venv/bin/ft_launcher nodes=1 nproc_per_node=4
+0: runtime rank=1 local_rank=1 world=4 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=2 local_rank=2 world=4 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=0 local_rank=0 world=4 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=3 local_rank=3 world=4 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: loaded 7473 real examples from /vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+0: NVRx restart step=0
+0: nvrx step=0 loss=3.4912
+0: nvrx step=1 loss=3.5668
+0: runtime rank=1 local_rank=1 world=4 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=3 local_rank=3 world=4 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=2 local_rank=2 world=4 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: runtime rank=0 local_rank=0 world=4 cuda_available=True cuda_count=4 cuda_visible=0,1,2,3
+0: loaded 7473 real examples from /vast/palmer/home.mccleary/bnq3/csproj/rltest/data/gsm8k/train.parquet
+0: NVRx restart step=2
+0: nvrx step=2 loss=1.0258
+0: nvrx step=3 loss=0.5854
+0: nvrx step=4 loss=2.2829
+0: nvrx step=5 loss=0.8971
+0: nvrx step=6 loss=0.8050
+0: nvrx step=7 loss=0.4507
+0: NVRx done in 148.4s
+mode=nvrx status=0
+coordinator events: jobs/logs/qwen_control_4033648.jsonl
+failed modes: torchft

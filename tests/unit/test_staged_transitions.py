@@ -14,7 +14,7 @@ from __future__ import annotations
 import pytest
 
 import fluidft as flft
-from fluidft.axes import Replicated, Staged
+from fluidft.compute.axes import Replicated, Staged
 
 from _state_helpers import make_state, small_param
 
@@ -214,7 +214,10 @@ class TestPlannerOnStaged:
         plan = planner.plan(st, flft.Loss(device=failed))
         # Could be Shrink(pp, 3) or CkptFallback depending on cost ordering;
         # either way the chosen plan must produce a valid post-state.
-        assert isinstance(plan, (flft.Shrink, flft.CheckpointFallback, flft.DropUnit))
+        assert isinstance(
+            plan,
+            (flft.RepartitionStage, flft.Shrink, flft.CheckpointFallback, flft.DropUnit),
+        )
         if not isinstance(plan, flft.CheckpointFallback):
             res = plan.apply(st)
             assert flft.validate(res.new_state).ok

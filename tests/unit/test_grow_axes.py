@@ -14,8 +14,8 @@ from __future__ import annotations
 import pytest
 
 import fluidft as flft
-from fluidft.axes import Replicated, Sharded, Staged
-from fluidft.events import Join
+from fluidft.compute.axes import Replicated, Sharded, Staged
+from fluidft.observe.events import Join
 
 from _state_helpers import make_state, small_param
 

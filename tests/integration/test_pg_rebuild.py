@@ -40,7 +40,7 @@ def _worker(rank: int, world_size: int, port: int, results_q):
         init_dist(rank, world_size, port)
         import torch.distributed as dist
 
-        from fluidft.pg import ReconfigurableProcessGroup
+        from fluidft.backend.torch.pg import ReconfigurableProcessGroup
 
         # Drop the last rank: dropping the same set repeatedly keeps NCCL caches consistent.
         new_ranks = list(range(world_size - 1))

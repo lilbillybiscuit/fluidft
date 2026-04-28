@@ -1,0 +1,311 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 49/290 [00:00<00:00, 428.05it/s]Loading weights:  33%|███▎      | 96/290 [00:00<00:00, 439.32it/s]Loading weights:  50%|█████     | 146/290 [00:00<00:00, 456.99it/s]Loading weights:  69%|██████▉   | 201/290 [00:00<00:00, 484.33it/s]Loading weights:  90%|█████████ | 262/290 [00:00<00:00, 509.49it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 522.71it/s]
+0: W0427 10:48:51.817000 4020915 torch/distributed/run.py:851] 
+0: W0427 10:48:51.817000 4020915 torch/distributed/run.py:851] *****************************************
+0: W0427 10:48:51.817000 4020915 torch/distributed/run.py:851] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+0: W0427 10:48:51.817000 4020915 torch/distributed/run.py:851] *****************************************
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 15315.97it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34795.55it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 27037.17it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 22831.93it/s]
+0: torchft::manager: 2026-04-27T10:49:16.842-04:00 - INFO ManagerClient: establishing connection to http://r109u32n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-27T10:49:16.845-04:00 - INFO Manager qwen_torchft_0c92cb5f3-5801-4835-9948-b09ba04c28f6 listening on http://r109u32n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-27T10:49:16.845-04:00 - INFO Manager: connecting to lighthouse at http://r109u32n01:29510
+0: torchft::manager: 2026-04-27T10:49:16.876-04:00 - INFO ManagerClient: establishing connection to http://r109u32n01.mccleary.ycrc.yale.edu:29600
+0: torchft::manager: 2026-04-27T10:49:16.916-04:00 - INFO ManagerClient: establishing connection to http://r109u32n01.mccleary.ycrc.yale.edu:29600
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-27T10:49:16.923-04:00 - INFO default: got quorum request for rank 3
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-27T10:49:16.927-04:00 - INFO default: got quorum request for rank 0
+0: torchft::manager: 2026-04-27T10:49:16.949-04:00 - INFO default: got quorum request for rank 2
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-27T10:49:16.953-04:00 - INFO ManagerClient: establishing connection to http://r109u32n01.mccleary.ycrc.yale.edu:29600
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: torchft::manager: 2026-04-27T10:49:17.000-04:00 - INFO default: got quorum request for rank 1
+0: torchft::manager: 2026-04-27T10:49:17.000-04:00 - INFO default: all workers joined -- starting quorum
+0: torchft::manager: 2026-04-27T10:49:17.000-04:00 - INFO Manager: connecting to lighthouse at http://r109u32n01:29510
+0: [W427 10:49:17.464608693 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: [W427 10:49:17.468071787 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: [W427 10:49:17.471551673 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: [W427 10:49:17.474261219 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+0: W0427 10:49:43.261000 4020915 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 4020976 closing signal SIGTERM
+0: W0427 10:49:43.263000 4020915 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 4020978 closing signal SIGTERM
+0: W0427 10:49:43.263000 4020915 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 4020980 closing signal SIGTERM
+0: E0427 10:49:43.368000 4020915 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 137) local_rank: 1 (pid: 4020977) of binary: bash
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/bin/torchrun", line 6, in <module>
+0:     sys.exit(main())
+0:              ^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+0:     return f(*args, **kwargs)
+0:            ^^^^^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 990, in main
+0:     run(args)
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/run.py", line 981, in run
+0:     elastic_launch(
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+0:     return launch_agent(self._config, self._entrypoint, list(args))
+0:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/.venv/lib64/python3.11/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+0:     raise ChildFailedError(
+0: torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+0: ============================================================
+0: bash FAILED
+0: ------------------------------------------------------------
+0: Failures:
+0: [1]:
+0:   time      : 2026-04-27_10:49:43
+0:   host      : r109u32n01.mccleary.ycrc.yale.edu
+0:   rank      : 0 (local_rank: 0)
+0:   exitcode  : -15 (pid: 4020976)
+0:   error_file: <N/A>
+0:   traceback : Signal 15 (SIGTERM) received by PID 4020976
+0: [2]:
+0:   time      : 2026-04-27_10:49:43
+0:   host      : r109u32n01.mccleary.ycrc.yale.edu
+0:   rank      : 2 (local_rank: 2)
+0:   exitcode  : -15 (pid: 4020978)
+0:   error_file: <N/A>
+0:   traceback : Signal 15 (SIGTERM) received by PID 4020978
+0: [3]:
+0:   time      : 2026-04-27_10:49:43
+0:   host      : r109u32n01.mccleary.ycrc.yale.edu
+0:   rank      : 3 (local_rank: 3)
+0:   exitcode  : -15 (pid: 4020980)
+0:   error_file: <N/A>
+0:   traceback : Signal 15 (SIGTERM) received by PID 4020980
+0: ------------------------------------------------------------
+0: Root Cause (first observed failure):
+0: [0]:
+0:   time      : 2026-04-27_10:49:43
+0:   host      : r109u32n01.mccleary.ycrc.yale.edu
+0:   rank      : 1 (local_rank: 1)
+0:   exitcode  : 137 (pid: 4020977)
+0:   error_file: <N/A>
+0:   traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+0: ============================================================
+srun: error: r109u32n01: task 0: Exited with exit code 1
+srun: Terminating StepId=4031763.0
+0: 2026-04-27 10:49:47,178 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:3600 
+0: **************************************
+0: Rendezvous info:
+0: --rdzv-backend=c10d --rdzv-endpoint=localhost:0 --rdzv-id=84d4f5f8-d173-42ba-a450-9312bc005c92
+0: **************************************
+0: 
+0: 2026-04-27 10:49:47,224 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:2842 Using nproc_per_node=4.
+0: 2026-04-27 10:49:47,224 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:3028 
+0: *****************************************
+0: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+0: *****************************************
+0: 2026-04-27 10:49:47,310 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1509 Starting elastic_operator with launch configs:
+0:   entrypoint       : bash
+0:   min_nodes        : 1
+0:   max_nodes        : 1
+0:   nproc_per_node   : 4
+0:   run_id           : 84d4f5f8-d173-42ba-a450-9312bc005c92
+0:   rdzv_backend     : c10d
+0:   rdzv_endpoint    : localhost:0
+0:   rdzv_configs     : {'segment': None, 'enable_nic_healthcheck': True, 'link_state_path_template': None, 'timeout': 900, 'join_timeout': 300, 'close_timeout': 30, 'read_timeout': 60, 'store_connect_wait_seconds': 120, 'upscaling_enabled': True}
+0:   max_restarts     : 3
+0:   restart_policy   : any-failed
+0:   monitor_interval : 1.0
+0:   log_dir          : /tmp/tmp.IUDdfVsnzF/torchelastic_5kyge_2u
+0:   metrics_cfg      : {}
+0: 
+0: 2026-04-27 10:49:47,316 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:612 [default] starting workers for entrypoint: bash
+0: 2026-04-27 10:49:47,343 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1951 The node 'r109u32n01.mccleary.ycrc.yale.edu_4021169_0' attempts to join the next round of the rendezvous '84d4f5f8-d173-42ba-a450-9312bc005c92'.
+0: 2026-04-27 10:49:47,379 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 0 Event: rendezvous_started Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: None Time: 2026-04-27 14:49:47.379 UTC
+0: 2026-04-27 10:49:47,379 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1053 [slot=1] [Step 2] Constraint ok: 1 participants, min=1 (fetch 0.1ms, check 0.0ms)
+0: 2026-04-27 10:49:47,379 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:705 Rank assignment (seg_size=1): 1 active segs
+0: 2026-04-27 10:49:47,380 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1936 Assigned active rank 0 (round=0)
+0: 2026-04-27 10:49:47,381 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2002 The node 'r109u32n01.mccleary.ycrc.yale.edu_4021169_0' has joined the rendezvous '84d4f5f8-d173-42ba-a450-9312bc005c92' as rank 0 in a world of size 1.
+0: 2026-04-27 10:49:47,381 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 0 Event: rendezvous_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: None Time: 2026-04-27 14:49:47.381 UTC
+0: 2026-04-27 10:49:47,384 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 0 Event: worker_start_started Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:49:47.384 UTC
+0: 2026-04-27 10:49:47,399 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 0 Event: worker_start_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:49:47.399 UTC
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 133, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 46, in main
+0:     rank, local_rank, world, device = init_runtime()
+0:                                       ^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/qwen_sft_common.py", line 64, in init_runtime
+0:     raise RuntimeError(
+0: RuntimeError: LOCAL_RANK=3 exceeds visible CUDA device count=1
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 133, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 46, in main
+0:     rank, local_rank, world, device = init_runtime()
+0:                                       ^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/qwen_sft_common.py", line 64, in init_runtime
+0:     raise RuntimeError(
+0: RuntimeError: LOCAL_RANK=1 exceeds visible CUDA device count=1
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 133, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 46, in main
+0:     rank, local_rank, world, device = init_runtime()
+0:                                       ^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/qwen_sft_common.py", line 64, in init_runtime
+0:     raise RuntimeError(
+0: RuntimeError: LOCAL_RANK=2 exceeds visible CUDA device count=1
+0: E0427 10:49:58.444000 4021169 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 1 (pid: 4021202) of binary: bash
+0: 2026-04-27 10:49:58,445 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: failure_detected Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:49:58.445 UTC
+0: 2026-04-27 10:49:58,445 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] progress_tracker.py:157 Progress tracking is enabled but no iterations are being reported. Provide --ft-checkpoint-iteration-file with path to a file containing the latest checkpoint iteration (e.g. phase1/latest_checkpointed_iteration.txt). Progress tracking will be inactive until iterations are reported.
+0: 2026-04-27 10:49:58,445 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:593 [default] Worker group UNHEALTHY. 3/3 attempts left; will restart worker group
+0: 2026-04-27 10:49:58,445 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:912 Stopping workers... Timeout = 15 sec.
+0: W0427 10:49:58.445000 4021169 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 4021201 closing signal SIGTERM
+0: 2026-04-27 10:49:59,494 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] memory.py:109 Failed to get GPU memory information (device_index=1): Invalid Argument
+0: 2026-04-27 10:49:59,497 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] memory.py:109 Failed to get GPU memory information (device_index=2): Invalid Argument
+0: 2026-04-27 10:49:59,500 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] memory.py:109 Failed to get GPU memory information (device_index=3): Invalid Argument
+0: 2026-04-27 10:49:59,501 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 0 memory reclaimed in 0s (1 samples): 0MB@0s
+0: 2026-04-27 10:49:59,501 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: worker_terminated Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:49:59.501 UTC
+0: 2026-04-27 10:49:59,505 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1951 The node 'r109u32n01.mccleary.ycrc.yale.edu_4021169_0' attempts to join the next round of the rendezvous '84d4f5f8-d173-42ba-a450-9312bc005c92'.
+0: 2026-04-27 10:49:59,520 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:909 [r109u32n01.mccleary.ycrc.yale.edu_4021169_0] [Step 0] Round 0 closed (training in progress), waiting for next round...
+0: 2026-04-27 10:50:00,521 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: rendezvous_started Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: None Time: 2026-04-27 14:50:00.521 UTC
+0: 2026-04-27 10:50:00,521 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1053 [slot=1] [Step 2] Constraint ok: 1 participants, min=1 (fetch 0.1ms, check 0.0ms)
+0: 2026-04-27 10:50:00,521 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:705 Rank assignment (seg_size=1): 1 active segs
+0: 2026-04-27 10:50:00,522 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1936 Assigned active rank 0 (round=1)
+0: 2026-04-27 10:50:00,524 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2002 The node 'r109u32n01.mccleary.ycrc.yale.edu_4021169_0' has joined the rendezvous '84d4f5f8-d173-42ba-a450-9312bc005c92' as rank 0 in a world of size 1.
+0: 2026-04-27 10:50:00,524 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: rendezvous_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: None Time: 2026-04-27 14:50:00.524 UTC
+0: 2026-04-27 10:50:00,526 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: worker_start_started Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:50:00.526 UTC
+0: 2026-04-27 10:50:00,545 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: worker_start_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:50:00.545 UTC
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 133, in <module>
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 133, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 46, in main
+0:     rank, local_rank, world, device = init_runtime()
+0:                                       ^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/qwen_sft_common.py", line 64, in init_runtime
+0:     raise RuntimeError(
+0: RuntimeError: LOCAL_RANK=3 exceeds visible CUDA device count=1
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 46, in main
+0:     rank, local_rank, world, device = init_runtime()
+0:                                       ^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/qwen_sft_common.py", line 64, in init_runtime
+0:     raise RuntimeError(
+0: RuntimeError: LOCAL_RANK=1 exceeds visible CUDA device count=1
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 133, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 46, in main
+0:     rank, local_rank, world, device = init_runtime()
+0:                                       ^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/qwen_sft_common.py", line 64, in init_runtime
+0:     raise RuntimeError(
+0: RuntimeError: LOCAL_RANK=2 exceeds visible CUDA device count=1
+0: E0427 10:50:11.564000 4021169 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 1 (pid: 4021308) of binary: bash
+0: 2026-04-27 10:50:11,565 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 2 Event: failure_detected Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:50:11.565 UTC
+0: 2026-04-27 10:50:11,565 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:593 [default] Worker group UNHEALTHY. 2/3 attempts left; will restart worker group
+0: 2026-04-27 10:50:11,565 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:912 Stopping workers... Timeout = 15 sec.
+0: W0427 10:50:11.565000 4021169 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 4021307 closing signal SIGTERM
+0: 2026-04-27 10:50:12,604 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] memory.py:109 Failed to get GPU memory information (device_index=1): Invalid Argument
+0: 2026-04-27 10:50:12,607 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] memory.py:109 Failed to get GPU memory information (device_index=2): Invalid Argument
+0: 2026-04-27 10:50:12,610 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] memory.py:109 Failed to get GPU memory information (device_index=3): Invalid Argument
+0: 2026-04-27 10:50:12,611 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 0 memory reclaimed in 0s (1 samples): 0MB@0s
+0: 2026-04-27 10:50:12,611 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 2 Event: worker_terminated Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:50:12.611 UTC
+0: 2026-04-27 10:50:12,614 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1951 The node 'r109u32n01.mccleary.ycrc.yale.edu_4021169_0' attempts to join the next round of the rendezvous '84d4f5f8-d173-42ba-a450-9312bc005c92'.
+0: 2026-04-27 10:50:12,630 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:909 [r109u32n01.mccleary.ycrc.yale.edu_4021169_0] [Step 0] Round 1 closed (training in progress), waiting for next round...
+0: 2026-04-27 10:50:13,631 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 2 Event: rendezvous_started Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: None Time: 2026-04-27 14:50:13.631 UTC
+0: 2026-04-27 10:50:13,631 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1053 [slot=1] [Step 2] Constraint ok: 1 participants, min=1 (fetch 0.1ms, check 0.0ms)
+0: 2026-04-27 10:50:13,631 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:705 Rank assignment (seg_size=1): 1 active segs
+0: 2026-04-27 10:50:13,631 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1936 Assigned active rank 0 (round=2)
+0: 2026-04-27 10:50:13,634 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2002 The node 'r109u32n01.mccleary.ycrc.yale.edu_4021169_0' has joined the rendezvous '84d4f5f8-d173-42ba-a450-9312bc005c92' as rank 0 in a world of size 1.
+0: 2026-04-27 10:50:13,634 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 2 Event: rendezvous_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: None Time: 2026-04-27 14:50:13.634 UTC
+0: 2026-04-27 10:50:13,635 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 2 Event: worker_start_started Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:50:13.635 UTC
+0: 2026-04-27 10:50:13,649 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 2 Event: worker_start_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:50:13.649 UTC
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 133, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 46, in main
+0:     rank, local_rank, world, device = init_runtime()
+0:                                       ^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/qwen_sft_common.py", line 64, in init_runtime
+0:     raise RuntimeError(
+0: RuntimeError: LOCAL_RANK=2 exceeds visible CUDA device count=1
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 133, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 46, in main
+0:     rank, local_rank, world, device = init_runtime()
+0:                                       ^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/qwen_sft_common.py", line 64, in init_runtime
+0:     raise RuntimeError(
+0: RuntimeError: LOCAL_RANK=1 exceeds visible CUDA device count=1
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 133, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 46, in main
+0:     rank, local_rank, world, device = init_runtime()
+0:                                       ^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/qwen_sft_common.py", line 64, in init_runtime
+0:     raise RuntimeError(
+0: RuntimeError: LOCAL_RANK=3 exceeds visible CUDA device count=1
+0: E0427 10:50:24.689000 4021169 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 1 (pid: 4021402) of binary: bash
+0: 2026-04-27 10:50:24,689 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 3 Event: failure_detected Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:50:24.689 UTC
+0: 2026-04-27 10:50:24,689 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:593 [default] Worker group UNHEALTHY. 1/3 attempts left; will restart worker group
+0: 2026-04-27 10:50:24,690 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:912 Stopping workers... Timeout = 15 sec.
+0: W0427 10:50:24.690000 4021169 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 4021401 closing signal SIGTERM
+0: 2026-04-27 10:50:25,737 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] memory.py:109 Failed to get GPU memory information (device_index=1): Invalid Argument
+0: 2026-04-27 10:50:25,740 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] memory.py:109 Failed to get GPU memory information (device_index=2): Invalid Argument
+0: 2026-04-27 10:50:25,743 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] memory.py:109 Failed to get GPU memory information (device_index=3): Invalid Argument
+0: 2026-04-27 10:50:25,744 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 0 memory reclaimed in 0s (1 samples): 0MB@0s
+0: 2026-04-27 10:50:25,744 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 3 Event: worker_terminated Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:50:25.744 UTC
+0: 2026-04-27 10:50:25,746 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1951 The node 'r109u32n01.mccleary.ycrc.yale.edu_4021169_0' attempts to join the next round of the rendezvous '84d4f5f8-d173-42ba-a450-9312bc005c92'.
+0: 2026-04-27 10:50:25,762 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:909 [r109u32n01.mccleary.ycrc.yale.edu_4021169_0] [Step 0] Round 2 closed (training in progress), waiting for next round...
+0: 2026-04-27 10:50:26,763 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 3 Event: rendezvous_started Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: None Time: 2026-04-27 14:50:26.763 UTC
+0: 2026-04-27 10:50:26,763 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1053 [slot=1] [Step 2] Constraint ok: 1 participants, min=1 (fetch 0.1ms, check 0.0ms)
+0: 2026-04-27 10:50:26,763 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:705 Rank assignment (seg_size=1): 1 active segs
+0: 2026-04-27 10:50:26,764 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1936 Assigned active rank 0 (round=3)
+0: 2026-04-27 10:50:26,766 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2002 The node 'r109u32n01.mccleary.ycrc.yale.edu_4021169_0' has joined the rendezvous '84d4f5f8-d173-42ba-a450-9312bc005c92' as rank 0 in a world of size 1.
+0: 2026-04-27 10:50:26,766 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 3 Event: rendezvous_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: None Time: 2026-04-27 14:50:26.766 UTC
+0: 2026-04-27 10:50:26,768 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 3 Event: worker_start_started Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:50:26.768 UTC
+0: 2026-04-27 10:50:26,778 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 3 Event: worker_start_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:50:26.777 UTC
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 133, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 46, in main
+0:     rank, local_rank, world, device = init_runtime()
+0:                                       ^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/qwen_sft_common.py", line 64, in init_runtime
+0:     raise RuntimeError(
+0: RuntimeError: LOCAL_RANK=2 exceeds visible CUDA device count=1
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 133, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 46, in main
+0:     rank, local_rank, world, device = init_runtime()
+0:                                       ^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/qwen_sft_common.py", line 64, in init_runtime
+0:     raise RuntimeError(
+0: RuntimeError: LOCAL_RANK=3 exceeds visible CUDA device count=1
+0: Traceback (most recent call last):
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 133, in <module>
+0:     main()
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/09_qwen_nvrx.py", line 46, in main
+0:     rank, local_rank, world, device = init_runtime()
+0:                                       ^^^^^^^^^^^^^^
+0:   File "/vast/palmer/home.mccleary/bnq3/csproj/fluidft/examples/pytorch/qwen_sft_common.py", line 64, in init_runtime
+0:     raise RuntimeError(
+0: RuntimeError: LOCAL_RANK=1 exceeds visible CUDA device count=1
+0: E0427 10:50:37.816000 4021169 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 1 (pid: 4021502) of binary: bash
+0: 2026-04-27 10:50:37,816 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 4 Event: failure_detected Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:50:37.816 UTC
+0: 2026-04-27 10:50:37,816 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:912 Stopping workers... Timeout = 15 sec.
+0: W0427 10:50:37.816000 4021169 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 4021501 closing signal SIGTERM
+0: 2026-04-27 10:50:38,865 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] memory.py:109 Failed to get GPU memory information (device_index=1): Invalid Argument
+0: 2026-04-27 10:50:38,868 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] memory.py:109 Failed to get GPU memory information (device_index=2): Invalid Argument
+0: 2026-04-27 10:50:38,871 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] memory.py:109 Failed to get GPU memory information (device_index=3): Invalid Argument
+0: 2026-04-27 10:50:38,872 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 0 memory reclaimed in 0s (1 samples): 0MB@0s
+0: 2026-04-27 10:50:38,872 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 4 Event: worker_terminated Node: r109u32n01.mccleary.ycrc.yale.edu_4021169_0 Rank: 0 Time: 2026-04-27 14:50:38.872 UTC
+0: 2026-04-27 10:50:39,874 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1654 Agent .run() raised exception, e=AssertionError()
+0: 2026-04-27 10:50:39,879 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2151 The node 'r109u32n01.mccleary.ycrc.yale.edu_4021169_0' has permanently closed the rendezvous '84d4f5f8-d173-42ba-a450-9312bc005c92'.
+0: 2026-04-27 10:50:39,892 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1676 Store host waiting 3.0 seconds before exit to allow other nodes to read final TCPStore state...
+0: 2026-04-27 10:50:42,892 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:3643 Agent run ended with exception, e=AssertionError(). Agent's exit code = 1
+srun: error: r109u32n01: task 0: Exited with exit code 1

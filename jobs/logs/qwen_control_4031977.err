@@ -1,0 +1,175 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 13702.40it/s]
+0: 2026-04-27 10:54:52,556 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:3600 
+0: **************************************
+0: Rendezvous info:
+0: --rdzv-backend=c10d --rdzv-endpoint=localhost:0 --rdzv-id=d383a4f5-ac51-49e5-b9f8-7ef5bfb60858
+0: **************************************
+0: 
+0: 2026-04-27 10:54:52,601 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:2842 Using nproc_per_node=4.
+0: 2026-04-27 10:54:52,601 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:3028 
+0: *****************************************
+0: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+0: *****************************************
+0: 2026-04-27 10:54:52,710 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1509 Starting elastic_operator with launch configs:
+0:   entrypoint       : bash
+0:   min_nodes        : 1
+0:   max_nodes        : 1
+0:   nproc_per_node   : 4
+0:   run_id           : d383a4f5-ac51-49e5-b9f8-7ef5bfb60858
+0:   rdzv_backend     : c10d
+0:   rdzv_endpoint    : localhost:0
+0:   rdzv_configs     : {'segment': None, 'enable_nic_healthcheck': True, 'link_state_path_template': None, 'timeout': 900, 'join_timeout': 300, 'close_timeout': 30, 'read_timeout': 60, 'store_connect_wait_seconds': 120, 'upscaling_enabled': True}
+0:   max_restarts     : 3
+0:   restart_policy   : any-failed
+0:   monitor_interval : 1.0
+0:   log_dir          : /tmp/tmp.IUDdfVsnzF/torchelastic_0tbipe4l
+0:   metrics_cfg      : {}
+0: 
+0: 2026-04-27 10:54:52,716 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:612 [default] starting workers for entrypoint: bash
+0: 2026-04-27 10:54:52,743 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1951 The node 'r109u32n01.mccleary.ycrc.yale.edu_4023426_0' attempts to join the next round of the rendezvous 'd383a4f5-ac51-49e5-b9f8-7ef5bfb60858'.
+0: 2026-04-27 10:54:52,812 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 0 Event: rendezvous_started Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: None Time: 2026-04-27 14:54:52.812 UTC
+0: 2026-04-27 10:54:52,812 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1053 [slot=1] [Step 2] Constraint ok: 1 participants, min=1 (fetch 0.1ms, check 0.0ms)
+0: 2026-04-27 10:54:52,812 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:705 Rank assignment (seg_size=1): 1 active segs
+0: 2026-04-27 10:54:52,813 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1936 Assigned active rank 0 (round=0)
+0: 2026-04-27 10:54:52,814 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2002 The node 'r109u32n01.mccleary.ycrc.yale.edu_4023426_0' has joined the rendezvous 'd383a4f5-ac51-49e5-b9f8-7ef5bfb60858' as rank 0 in a world of size 1.
+0: 2026-04-27 10:54:52,814 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 0 Event: rendezvous_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: None Time: 2026-04-27 14:54:52.814 UTC
+0: 2026-04-27 10:54:52,817 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 0 Event: worker_start_started Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:54:52.817 UTC
+0: 2026-04-27 10:54:52,835 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 0 Event: worker_start_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:54:52.835 UTC
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 17392.80it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 26906.19it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 33734.97it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34069.47it/s]
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: 2026-04-27 10:55:47,690 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(0) infra:0(0)] rank_monitor_server.py:497 [Cycle 0] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: 2026-04-27 10:55:47,758 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(3) infra:0(0)] rank_monitor_server.py:497 [Cycle 0] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: 2026-04-27 10:55:47,759 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(2) infra:0(0)] rank_monitor_server.py:497 [Cycle 0] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: E0427 10:55:48.939000 4023426 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 137) local_rank: 0 (pid: 4023478) of binary: bash
+0: 2026-04-27 10:55:48,992 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: failure_detected Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:55:48.992 UTC
+0: 2026-04-27 10:55:48,992 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] progress_tracker.py:157 Progress tracking is enabled but no iterations are being reported. Provide --ft-checkpoint-iteration-file with path to a file containing the latest checkpoint iteration (e.g. phase1/latest_checkpointed_iteration.txt). Progress tracking will be inactive until iterations are reported.
+0: 2026-04-27 10:55:48,992 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:593 [default] Worker group UNHEALTHY. 3/3 attempts left; will restart worker group
+0: 2026-04-27 10:55:48,992 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:912 Stopping workers... Timeout = 15 sec.
+0: W0427 10:55:48.992000 4023426 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 4023481 closing signal SIGTERM
+0: 2026-04-27 10:55:50,082 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 0 memory reclaimed in 0s (1 samples): 0MB@0s
+0: 2026-04-27 10:55:50,082 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 1 memory reclaimed in 0s (1 samples): 0MB@0s
+0: 2026-04-27 10:55:50,082 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 2 memory reclaimed in 0s (1 samples): 0MB@0s
+0: 2026-04-27 10:55:50,082 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 3 memory reclaimed in 0s (1 samples): 0MB@0s
+0: 2026-04-27 10:55:50,083 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: worker_terminated Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:55:50.082 UTC
+0: 2026-04-27 10:55:50,084 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1951 The node 'r109u32n01.mccleary.ycrc.yale.edu_4023426_0' attempts to join the next round of the rendezvous 'd383a4f5-ac51-49e5-b9f8-7ef5bfb60858'.
+0: 2026-04-27 10:55:50,125 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:909 [r109u32n01.mccleary.ycrc.yale.edu_4023426_0] [Step 0] Round 0 closed (training in progress), waiting for next round...
+0: 2026-04-27 10:55:51,126 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: rendezvous_started Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: None Time: 2026-04-27 14:55:51.126 UTC
+0: 2026-04-27 10:55:51,126 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1053 [slot=1] [Step 2] Constraint ok: 1 participants, min=1 (fetch 0.1ms, check 0.0ms)
+0: 2026-04-27 10:55:51,127 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:705 Rank assignment (seg_size=1): 1 active segs
+0: 2026-04-27 10:55:51,127 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1936 Assigned active rank 0 (round=1)
+0: 2026-04-27 10:55:51,130 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2002 The node 'r109u32n01.mccleary.ycrc.yale.edu_4023426_0' has joined the rendezvous 'd383a4f5-ac51-49e5-b9f8-7ef5bfb60858' as rank 0 in a world of size 1.
+0: 2026-04-27 10:55:51,130 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: rendezvous_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: None Time: 2026-04-27 14:55:51.130 UTC
+0: 2026-04-27 10:55:51,132 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: worker_start_started Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:55:51.132 UTC
+0: 2026-04-27 10:55:51,148 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 1 Event: worker_start_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:55:51.148 UTC
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 28144.48it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34050.39it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 33117.73it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 27463.27it/s]
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: 2026-04-27 10:56:52,746 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(0) infra:0(0)] rank_monitor_server.py:497 [Cycle 1] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: 2026-04-27 10:56:52,781 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(1) infra:0(0)] rank_monitor_server.py:497 [Cycle 1] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: 2026-04-27 10:56:52,809 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(3) infra:0(0)] rank_monitor_server.py:497 [Cycle 1] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: 2026-04-27 10:56:52,820 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(2) infra:0(0)] rank_monitor_server.py:497 [Cycle 1] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: E0427 10:56:54.245000 4023426 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 137) local_rank: 1 (pid: 4023764) of binary: bash
+0: 2026-04-27 10:56:54,245 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 2 Event: failure_detected Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:56:54.245 UTC
+0: 2026-04-27 10:56:54,245 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:593 [default] Worker group UNHEALTHY. 2/3 attempts left; will restart worker group
+0: 2026-04-27 10:56:54,245 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:912 Stopping workers... Timeout = 15 sec.
+0: W0427 10:56:54.245000 4023426 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 4023763 closing signal SIGTERM
+0: 2026-04-27 10:56:57,751 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(0) infra:0(0)] rank_monitor_server.py:497 [Cycle 1] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: 2026-04-27 10:56:59,473 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 0 memory reclaimed in 4s (3 samples): 6327MB@0s, 6327MB@2s, 0MB@4s
+0: 2026-04-27 10:56:59,473 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 1 memory reclaimed in 4s (3 samples): 3MB@0s, 3MB@2s, 0MB@4s
+0: 2026-04-27 10:56:59,473 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 2 memory reclaimed in 4s (3 samples): 3MB@0s, 3MB@2s, 0MB@4s
+0: 2026-04-27 10:56:59,473 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 3 memory reclaimed in 4s (3 samples): 3MB@0s, 3MB@2s, 0MB@4s
+0: 2026-04-27 10:56:59,473 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 2 Event: worker_terminated Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:56:59.473 UTC
+0: 2026-04-27 10:56:59,482 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1951 The node 'r109u32n01.mccleary.ycrc.yale.edu_4023426_0' attempts to join the next round of the rendezvous 'd383a4f5-ac51-49e5-b9f8-7ef5bfb60858'.
+0: 2026-04-27 10:56:59,525 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:909 [r109u32n01.mccleary.ycrc.yale.edu_4023426_0] [Step 0] Round 1 closed (training in progress), waiting for next round...
+0: 2026-04-27 10:57:00,526 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 2 Event: rendezvous_started Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: None Time: 2026-04-27 14:57:00.526 UTC
+0: 2026-04-27 10:57:00,526 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1053 [slot=1] [Step 2] Constraint ok: 1 participants, min=1 (fetch 0.1ms, check 0.0ms)
+0: 2026-04-27 10:57:00,527 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:705 Rank assignment (seg_size=1): 1 active segs
+0: 2026-04-27 10:57:00,527 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1936 Assigned active rank 0 (round=2)
+0: 2026-04-27 10:57:00,529 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2002 The node 'r109u32n01.mccleary.ycrc.yale.edu_4023426_0' has joined the rendezvous 'd383a4f5-ac51-49e5-b9f8-7ef5bfb60858' as rank 0 in a world of size 1.
+0: 2026-04-27 10:57:00,529 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 2 Event: rendezvous_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: None Time: 2026-04-27 14:57:00.529 UTC
+0: 2026-04-27 10:57:00,531 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 2 Event: worker_start_started Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:57:00.531 UTC
+0: 2026-04-27 10:57:00,557 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 2 Event: worker_start_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:57:00.557 UTC
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 33880.62it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34760.75it/s]
+0: Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34277.81it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 33949.65it/s]
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: 2026-04-27 10:57:57,790 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(0) infra:0(0)] rank_monitor_server.py:497 [Cycle 2] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: 2026-04-27 10:57:57,837 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(1) infra:0(0)] rank_monitor_server.py:497 [Cycle 2] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: 2026-04-27 10:57:57,869 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(3) infra:0(0)] rank_monitor_server.py:497 [Cycle 2] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: 2026-04-27 10:57:57,880 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(2) infra:0(0)] rank_monitor_server.py:497 [Cycle 2] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: E0427 10:57:59.664000 4023426 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 137) local_rank: 1 (pid: 4024092) of binary: bash
+0: 2026-04-27 10:57:59,664 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 3 Event: failure_detected Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:57:59.664 UTC
+0: 2026-04-27 10:57:59,664 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:593 [default] Worker group UNHEALTHY. 1/3 attempts left; will restart worker group
+0: 2026-04-27 10:57:59,665 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:912 Stopping workers... Timeout = 15 sec.
+0: W0427 10:57:59.665000 4023426 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 4024091 closing signal SIGTERM
+0: 2026-04-27 10:58:02,815 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 0 memory reclaimed in 2s (2 samples): 6327MB@0s, 0MB@2s
+0: 2026-04-27 10:58:02,815 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 1 memory reclaimed in 2s (2 samples): 3MB@0s, 0MB@2s
+0: 2026-04-27 10:58:02,815 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 2 memory reclaimed in 2s (2 samples): 3MB@0s, 0MB@2s
+0: 2026-04-27 10:58:02,815 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 3 memory reclaimed in 2s (2 samples): 3MB@0s, 0MB@2s
+0: 2026-04-27 10:58:02,815 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 3 Event: worker_terminated Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:58:02.815 UTC
+0: 2026-04-27 10:58:02,824 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1951 The node 'r109u32n01.mccleary.ycrc.yale.edu_4023426_0' attempts to join the next round of the rendezvous 'd383a4f5-ac51-49e5-b9f8-7ef5bfb60858'.
+0: 2026-04-27 10:58:02,868 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:909 [r109u32n01.mccleary.ycrc.yale.edu_4023426_0] [Step 0] Round 2 closed (training in progress), waiting for next round...
+0: 2026-04-27 10:58:03,868 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 3 Event: rendezvous_started Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: None Time: 2026-04-27 14:58:03.868 UTC
+0: 2026-04-27 10:58:03,869 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1053 [slot=1] [Step 2] Constraint ok: 1 participants, min=1 (fetch 0.1ms, check 0.0ms)
+0: 2026-04-27 10:58:03,869 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:705 Rank assignment (seg_size=1): 1 active segs
+0: 2026-04-27 10:58:03,869 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:1936 Assigned active rank 0 (round=3)
+0: 2026-04-27 10:58:03,871 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2002 The node 'r109u32n01.mccleary.ycrc.yale.edu_4023426_0' has joined the rendezvous 'd383a4f5-ac51-49e5-b9f8-7ef5bfb60858' as rank 0 in a world of size 1.
+0: 2026-04-27 10:58:03,871 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 3 Event: rendezvous_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: None Time: 2026-04-27 14:58:03.871 UTC
+0: 2026-04-27 10:58:03,874 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 3 Event: worker_start_started Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:58:03.874 UTC
+0: 2026-04-27 10:58:03,896 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 3 Event: worker_start_completed Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:58:03.896 UTC
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 28844.61it/s]
+0: Loading weights: 100%|██████████| 290/290 [00:00<00:00, 7651.05it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34464.29it/s]
+0: Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 34112.46it/s]
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+0: 2026-04-27 10:59:02,820 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(0) infra:0(0)] rank_monitor_server.py:497 [Cycle 3] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: 2026-04-27 10:59:02,886 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(1) infra:0(0)] rank_monitor_server.py:497 [Cycle 3] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: 2026-04-27 10:59:02,909 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(2) infra:0(0)] rank_monitor_server.py:497 [Cycle 3] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: 2026-04-27 10:59:02,909 [WARNING] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(3) infra:0(0)] rank_monitor_server.py:497 [Cycle 3] Did not get subsequent heartbeat. Waited 10.00 seconds.
+0: E0427 10:59:05.033000 4023426 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 137) local_rank: 1 (pid: 4024455) of binary: bash
+0: 2026-04-27 10:59:05,033 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 4 Event: failure_detected Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:59:05.033 UTC
+0: 2026-04-27 10:59:05,033 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:912 Stopping workers... Timeout = 15 sec.
+0: W0427 10:59:05.033000 4023426 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 4024454 closing signal SIGTERM
+0: 2026-04-27 10:59:08,211 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 0 memory reclaimed in 2s (2 samples): 6327MB@0s, 0MB@2s
+0: 2026-04-27 10:59:08,211 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 1 memory reclaimed in 2s (2 samples): 3MB@0s, 0MB@2s
+0: 2026-04-27 10:59:08,211 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 2 memory reclaimed in 2s (2 samples): 3MB@0s, 0MB@2s
+0: 2026-04-27 10:59:08,211 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1160 GPU 3 memory reclaimed in 2s (2 samples): 3MB@0s, 0MB@2s
+0: 2026-04-27 10:59:08,211 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] profiling.py:90   - Cycle: 4 Event: worker_terminated Node: r109u32n01.mccleary.ycrc.yale.edu_4023426_0 Rank: 0 Time: 2026-04-27 14:59:08.211 UTC
+0: 2026-04-27 10:59:09,213 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1654 Agent .run() raised exception, e=AssertionError()
+0: 2026-04-27 10:59:09,220 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] ft_rendezvous_barrier.py:2151 The node 'r109u32n01.mccleary.ycrc.yale.edu_4023426_0' has permanently closed the rendezvous 'd383a4f5-ac51-49e5-b9f8-7ef5bfb60858'.
+0: 2026-04-27 10:59:09,233 [INFO] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:1676 Store host waiting 3.0 seconds before exit to allow other nodes to read final TCPStore state...
+0: 2026-04-27 10:59:12,233 [ERROR] [r109u32n01.mccleary.ycrc.yale.edu] [workload:?(?) infra:0(0)] launcher.py:3643 Agent run ended with exception, e=AssertionError(). Agent's exit code = 1
+srun: error: r109u32n01: task 0: Exited with exit code 1

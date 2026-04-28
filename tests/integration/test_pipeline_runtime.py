@@ -1,4 +1,4 @@
-"""Integration test for fluidft.pipeline.PipelineRuntime.migrate_to.
+"""Integration test for fluidft.backend.torch.pipeline.PipelineRuntime.migrate_to.
 
 Spawns 4 gloo CPU ranks, each holding a single ``nn.Linear`` "layer".
 Layers 0..3 start on ranks 0..3 (one each). We then simulate dropping rank
@@ -30,7 +30,7 @@ torch = pytest.importorskip("torch")
 import torch.distributed as dist
 import torch.nn as nn
 
-from fluidft.pipeline import (
+from fluidft.backend.torch.pipeline import (
     PipelineRuntime,
     diff_assignments,
     plan_shrink_assignment,

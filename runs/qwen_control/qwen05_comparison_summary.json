@@ -1,0 +1,95 @@
+{
+  "baseline_nofault": {
+    "name": "baseline_nofault",
+    "job": "3984061",
+    "label": "DDP no fault",
+    "color": "#4E79A7",
+    "ready_ts": 1777045619.7153075,
+    "rank0_elapsed_s": 16.606159687042236,
+    "completed": true,
+    "first_metric_after_ready_s": 10.4575674533844,
+    "median_step_gap_s": 0.8789150714874268,
+    "max_step_gap_s": 0.9202830791473389,
+    "final_step": 7,
+    "final_loss": 0.4535662531852722,
+    "metric_count": 8,
+    "fault_ranks": [],
+    "killed_ranks": []
+  },
+  "fluidft_nofault": {
+    "name": "fluidft_nofault",
+    "job": "3984071",
+    "label": "FluidFT no fault",
+    "color": "#59A14F",
+    "ready_ts": 1777045725.2650878,
+    "rank0_elapsed_s": 17.76180362701416,
+    "completed": true,
+    "first_metric_after_ready_s": 9.201599597930908,
+    "median_step_gap_s": 1.1880075931549072,
+    "max_step_gap_s": 1.2880873680114746,
+    "final_step": 7,
+    "final_loss": 0.4535662531852722,
+    "metric_count": 8,
+    "fault_ranks": [],
+    "killed_ranks": []
+  },
+  "torchft_nofault": {
+    "name": "torchft_nofault",
+    "job": "3984072",
+    "label": "TorchFT no fault",
+    "color": "#F28E2B",
+    "ready_ts": 1777045783.916546,
+    "rank0_elapsed_s": 80.20550751686096,
+    "completed": true,
+    "first_metric_after_ready_s": 65.93614864349365,
+    "median_step_gap_s": 0.33997058868408203,
+    "max_step_gap_s": 0.6678717136383057,
+    "final_step": 8,
+    "final_loss": 0.8615683317184448,
+    "metric_count": 8,
+    "fault_ranks": [],
+    "killed_ranks": []
+  },
+  "fluidft_fault": {
+    "name": "fluidft_fault",
+    "job": "3984088",
+    "label": "FluidFT fault",
+    "color": "#2F7D32",
+    "ready_ts": 1777045988.900293,
+    "rank0_elapsed_s": 28.194628715515137,
+    "completed": true,
+    "first_metric_after_ready_s": 9.010020017623901,
+    "median_step_gap_s": 1.228489637374878,
+    "max_step_gap_s": 2.253532648086548,
+    "final_step": 15,
+    "final_loss": 0.5766714215278625,
+    "metric_count": 16,
+    "fault_ranks": [
+      1
+    ],
+    "killed_ranks": [
+      1
+    ]
+  },
+  "torchft_fault": {
+    "name": "torchft_fault",
+    "job": "3984089",
+    "label": "TorchFT fault",
+    "color": "#B65F00",
+    "ready_ts": 1777046056.5822084,
+    "rank0_elapsed_s": null,
+    "completed": false,
+    "first_metric_after_ready_s": 65.99373412132263,
+    "median_step_gap_s": 0.4899938106536865,
+    "max_step_gap_s": 0.5318708419799805,
+    "final_step": 4,
+    "final_loss": 0.850429892539978,
+    "metric_count": 4,
+    "fault_ranks": [
+      1
+    ],
+    "killed_ranks": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+nodes=r102u21n01,r103u32n01,r104u12n01 framework=fluidft_dptp dp=3 tp=4 jsonl=runs/dp_tp_framework/fluidft_dptp_3991216.jsonl
+fault injection enabled plan=11@5 signal=SIGKILL
+0: {"dp": 3, "elapsed_s": 1.0652003288269043, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 256, "loss": 0.8756872415542603, "rank": 0, "step": 0, "tp": 4, "tp_sizes": [4, 4, 4]}
+0: {"dp": 3, "elapsed_s": 1.415473461151123, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 256, "loss": 0.8970216512680054, "rank": 0, "step": 1, "tp": 4, "tp_sizes": [4, 4, 4]}
+0: {"dp": 3, "elapsed_s": 1.753141164779663, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 256, "loss": 0.7995946407318115, "rank": 0, "step": 2, "tp": 4, "tp_sizes": [4, 4, 4]}
+0: {"dp": 3, "elapsed_s": 2.1142172813415527, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 256, "loss": 0.8490005135536194, "rank": 0, "step": 3, "tp": 4, "tp_sizes": [4, 4, 4]}
+0: {"dp": 3, "elapsed_s": 2.4740962982177734, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 256, "loss": 0.7647992968559265, "rank": 0, "step": 4, "tp": 4, "tp_sizes": [4, 4, 4]}
+0: {"dp": 3, "elapsed_s": 2.7965688705444336, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 256, "loss": 0.7520926594734192, "rank": 0, "step": 5, "tp": 4, "tp_sizes": [4, 4, 4]}
+0: {"dp": 3, "elapsed_s": 3.1257081031799316, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 256, "loss": 0.767609715461731, "rank": 0, "step": 6, "tp": 4, "tp_sizes": [4, 4, 4]}
+0: {"dp": 3, "elapsed_s": 3.456230401992798, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 256, "loss": 0.7894052267074585, "rank": 0, "step": 7, "tp": 4, "tp_sizes": [4, 4, 4]}
+0: {"dp": 3, "elapsed_s": 4.0900163650512695, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 256, "loss": 0.7346267700195312, "rank": 0, "step": 8, "tp": 4, "tp_sizes": [4, 4, 3]}
+0: {"dp": 3, "elapsed_s": 4.434756517410278, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 256, "loss": 0.7849509119987488, "rank": 0, "step": 9, "tp": 4, "tp_sizes": [4, 4, 3]}
+0: {"dp": 3, "elapsed_s": 4.770400285720825, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 256, "loss": 0.7673529386520386, "rank": 0, "step": 10, "tp": 4, "tp_sizes": [4, 4, 3]}
+0: {"dp": 3, "elapsed_s": 5.101623296737671, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 256, "loss": 0.6780622005462646, "rank": 0, "step": 11, "tp": 4, "tp_sizes": [4, 4, 3]}
+wrote runs/dp_tp_framework/fluidft_dptp_3991216.jsonl

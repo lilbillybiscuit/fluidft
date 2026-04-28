@@ -1,4 +1,4 @@
-"""Unit tests for fluidft.optimizer (grammar §5.3, Theorem 5.2).
+"""Unit tests for fluidft.compute.optimizer (grammar §5.3, Theorem 5.2).
 
 Covers:
   - rescale_factor: closed-form against worked examples
@@ -16,7 +16,7 @@ import math
 import pytest
 import torch
 
-from fluidft.optimizer import (
+from fluidft.compute.optimizer import (
     AdamWState,
     adamw_deviation_bound,
     migrate_opt,
