@@ -1,0 +1,2 @@
+<frozen runpy>:128: RuntimeWarning: 'fluidft.runtime.coordinator' found in sys.modules after import of package 'fluidft.runtime', but prior to execution of 'fluidft.runtime.coordinator'; this may result in unpredictable behaviour
+fluid coordinator listening on http://0.0.0.0:54686

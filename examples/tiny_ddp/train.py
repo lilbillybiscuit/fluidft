@@ -61,6 +61,7 @@ def main() -> None:
     parser.add_argument("--checkpoint-every", type=int, default=10)
     parser.add_argument("--checkpoint-dir", default="./ckpts")
     parser.add_argument("--batch-size", type=int, default=8)
+    parser.add_argument("--device", choices=["auto", "cpu", "cuda"], default="auto")
     args = parser.parse_args()
 
     _maybe_init_dist()
@@ -69,12 +70,21 @@ def main() -> None:
     job_id = os.environ.get("FLUID_JOB_ID", "tiny-ddp")
     coord = os.environ.get("FLUID_COORDINATOR_URL")
     policy = fluid.RecoveryPolicy.from_yaml(args.config) if args.config else fluid.RecoveryPolicy()
+    local_rank = int(os.environ.get("LOCAL_RANK", str(rank)))
+    use_cuda = args.device == "cuda" or (
+        args.device == "auto"
+        and os.environ.get("FLUID_DISABLE_CUDA") != "1"
+        and torch.cuda.is_available()
+    )
+    if use_cuda:
+        torch.cuda.set_device(local_rank)
+    device = torch.device(f"cuda:{local_rank}" if use_cuda else "cpu")
 
     torch.manual_seed(1234 + rank)
-    xs = torch.linspace(-1.0, 1.0, 128).unsqueeze(1)
+    xs = torch.linspace(-1.0, 1.0, 128, device=device).unsqueeze(1)
     ys = 3.0 * xs + 0.5
     dataset = TensorDataset(xs, ys)
-    model = nn.Linear(1, 1)
+    model = nn.Linear(1, 1).to(device)
     optimizer = torch.optim.SGD(model.parameters(), lr=0.1)
     loss_fn = nn.MSELoss()
 

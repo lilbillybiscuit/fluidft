@@ -1,0 +1,15 @@
+{
+  "checkpoint_count": 1,
+  "epoch": 0,
+  "event_count": 11,
+  "event_kinds": {
+    "job_registered": 1,
+    "metric_step": 8,
+    "trainer_complete": 1,
+    "trainer_ready": 1
+  },
+  "job_id": "fluid-rlc-scavenge-4117686-smoke",
+  "last_plan": null,
+  "rank_count": 1,
+  "store": "runs/fluid_rlc/scavenge_gpu/4117686/control_store.json"
+}

@@ -1,0 +1,1385 @@
+{
+  "accepted_node_count": 17,
+  "accepted_nodes": [
+    {
+      "alloc_tres": "cpu=8,mem=78G,gres/gpu=4,gres/gpu:rtx5000=4",
+      "allocated_gpus": {
+        "rtx5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r102u21n01",
+      "partitions": [
+        "gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "ALLOCATED",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=136G,gres/gpu=4,gres/gpu:rtx5000=4",
+      "allocated_gpus": {
+        "rtx5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r102u28n01",
+      "partitions": [
+        "gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "ALLOCATED",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=80G,gres/gpu=4,gres/gpu:rtx5000=4",
+      "allocated_gpus": {
+        "rtx5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r104u09n01",
+      "partitions": [
+        "pi_tomography",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "ALLOCATED",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=160G,gres/gpu=4,gres/gpu:rtx5000=4",
+      "allocated_gpus": {
+        "rtx5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r104u17n01",
+      "partitions": [
+        "pi_tomography",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "ALLOCATED",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=84G,gres/gpu=4,gres/gpu:rtx5000=4",
+      "allocated_gpus": {
+        "rtx5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r104u25n01",
+      "partitions": [
+        "pi_tomography",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "ALLOCATED",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=6,mem=134G,gres/gpu=4,gres/gpu:rtx5000=4",
+      "allocated_gpus": {
+        "rtx5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r104u33n01",
+      "partitions": [
+        "pi_tomography",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "MIXED",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=80G,gres/gpu=2,gres/gpu:rtx5000=2",
+      "allocated_gpus": {
+        "rtx5000": 2,
+        "untyped": 2
+      },
+      "free_gpus": {
+        "rtx5000": 2
+      },
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r105u01n01",
+      "partitions": [
+        "pi_tomography",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "ALLOCATED",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=64G,gres/gpu=4,gres/gpu:rtx5000=4",
+      "allocated_gpus": {
+        "rtx5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r105u09n01",
+      "partitions": [
+        "pi_tomography",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "ALLOCATED",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=160G,gres/gpu=4,gres/gpu:rtx5000=4",
+      "allocated_gpus": {
+        "rtx5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r105u25n01",
+      "partitions": [
+        "pi_tomography",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "ALLOCATED",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=18,mem=390G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r106u35n01",
+      "partitions": [
+        "pi_yong_xiong",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "MIXED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=5,mem=98G,gres/gpu=4,gres/gpu:rtx2080ti=4",
+      "allocated_gpus": {
+        "rtx2080ti": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx2080ti:4(S:0-1)",
+      "node": "r106u40n01",
+      "partitions": [
+        "pi_sindelar",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "MIXED",
+      "total_gpus": {
+        "rtx2080ti": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=36,mem=324G,gres/gpu=4,gres/gpu:v100=4",
+      "allocated_gpus": {
+        "untyped": 4,
+        "v100": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:v100:4(S:0-1)",
+      "node": "r107u01n01",
+      "partitions": [
+        "pi_falcone",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "ALLOCATED",
+      "total_gpus": {
+        "v100": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=156G,gres/gpu=4,gres/gpu:rtx3090=4",
+      "allocated_gpus": {
+        "rtx3090": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx3090:4(S:0-1)",
+      "node": "r108u09n01",
+      "partitions": [
+        "gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "ALLOCATED",
+      "total_gpus": {
+        "rtx3090": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=4,mem=128G,gres/gpu=4,gres/gpu:rtx3090=4",
+      "allocated_gpus": {
+        "rtx3090": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx3090:4(S:0-1)",
+      "node": "r109u12n01",
+      "partitions": [
+        "pi_yong_xiong",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "MIXED",
+      "total_gpus": {
+        "rtx3090": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=128G,gres/gpu=4,gres/gpu:rtx3090=4",
+      "allocated_gpus": {
+        "rtx3090": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx3090:4(S:0-1)",
+      "node": "r109u38n01",
+      "partitions": [
+        "gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "ALLOCATED",
+      "total_gpus": {
+        "rtx3090": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=6,mem=148G,gres/gpu=4,gres/gpu:rtx2080=4",
+      "allocated_gpus": {
+        "rtx2080": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx2080:4(S:0-1)",
+      "node": "r205u25n01",
+      "partitions": [
+        "pi_reinisch",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "MIXED",
+      "total_gpus": {
+        "rtx2080": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=6,mem=148G,gres/gpu=4,gres/gpu:rtx2080=4",
+      "allocated_gpus": {
+        "rtx2080": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx2080:4(S:0-1)",
+      "node": "r205u34n01",
+      "partitions": [
+        "pi_reinisch",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "MIXED",
+      "total_gpus": {
+        "rtx2080": 4
+      },
+      "unattributed_allocated_gpus": 0
+    }
+  ],
+  "allocated_gpus_by_model": {
+    "a5000": 4,
+    "rtx2080": 8,
+    "rtx2080ti": 4,
+    "rtx3090": 12,
+    "rtx5000": 34,
+    "untyped": 66,
+    "v100": 4
+  },
+  "eligible_node_count": 1,
+  "eligible_nodes": [
+    {
+      "alloc_tres": "cpu=8,mem=80G,gres/gpu=2,gres/gpu:rtx5000=2",
+      "allocated_gpus": {
+        "rtx5000": 2,
+        "untyped": 2
+      },
+      "free_gpus": {
+        "rtx5000": 2
+      },
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r105u01n01",
+      "partitions": [
+        "pi_tomography",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "state": "ALLOCATED",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    }
+  ],
+  "free_gpus_by_model": {
+    "rtx5000": 2
+  },
+  "partition": "scavenge_gpu",
+  "rejected_node_count": 47,
+  "rejected_nodes": [
+    {
+      "alloc_tres": "",
+      "allocated_gpus": {},
+      "free_gpus": {
+        "rtx5000": 4
+      },
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r102u07n01",
+      "partitions": [
+        "gpu_devel"
+      ],
+      "reason": "partition_mismatch",
+      "state": "IDLE",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=128G,gres/gpu=2,gres/gpu:a5000=2",
+      "allocated_gpus": {
+        "a5000": 2,
+        "untyped": 2
+      },
+      "free_gpus": {
+        "a5000": 2
+      },
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r102u10n01",
+      "partitions": [
+        "gpu_devel"
+      ],
+      "reason": "partition_mismatch",
+      "state": "MIXED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "",
+      "allocated_gpus": {},
+      "free_gpus": {
+        "rtx5000": 4
+      },
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r102u14n01",
+      "partitions": [
+        "gpu_devel"
+      ],
+      "reason": "partition_mismatch",
+      "state": "IDLE",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "",
+      "allocated_gpus": {},
+      "free_gpus": {
+        "a5000": 4
+      },
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r102u17n01",
+      "partitions": [
+        "gpu_devel"
+      ],
+      "reason": "partition_mismatch",
+      "state": "IDLE",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=27,mem=180G,gres/gpu=3,gres/gpu:a5000=3",
+      "allocated_gpus": {
+        "a5000": 3,
+        "untyped": 3
+      },
+      "free_gpus": {
+        "a5000": 1
+      },
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r102u24n01",
+      "partitions": [
+        "pi_cryoem",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "",
+      "allocated_gpus": {},
+      "free_gpus": {
+        "a5000": 4
+      },
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r102u31n01",
+      "partitions": [
+        "gpu_devel"
+      ],
+      "reason": "partition_mismatch",
+      "state": "IDLE",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=188G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r102u33n01",
+      "partitions": [
+        "gpu",
+        "priority_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=7,mem=156G,gres/gpu=4,gres/gpu:rtx5000=4",
+      "allocated_gpus": {
+        "rtx5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r102u36n01",
+      "partitions": [
+        "gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=17,mem=178G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r103u13n01",
+      "partitions": [
+        "gpu",
+        "priority_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=4,mem=48G,gres/gpu=4,gres/gpu:rtx2080ti=4",
+      "allocated_gpus": {
+        "rtx2080ti": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx2080ti:4(S:0-1)",
+      "node": "r103u17n01",
+      "partitions": [
+        "pi_sigworth",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "rtx2080ti": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=9,mem=114G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r103u19n01",
+      "partitions": [
+        "gpu",
+        "priority_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=10,mem=200G,gres/gpu=2,gres/gpu:a5000=2",
+      "allocated_gpus": {
+        "a5000": 2,
+        "untyped": 2
+      },
+      "free_gpus": {
+        "a5000": 2
+      },
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r103u22n01",
+      "partitions": [
+        "gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=7,mem=92G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r103u28n01",
+      "partitions": [
+        "pi_cryoem",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=7,mem=156G,gres/gpu=4,gres/gpu:rtx5000=4",
+      "allocated_gpus": {
+        "rtx5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx5000:4(S:0-1)",
+      "node": "r103u32n01",
+      "partitions": [
+        "gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "rtx5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=23,mem=136G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r104u12n01",
+      "partitions": [
+        "gpu",
+        "priority_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=25,mem=140G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r104u22n01",
+      "partitions": [
+        "gpu",
+        "priority_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=7,mem=182G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r104u28n01",
+      "partitions": [
+        "pi_cryoem",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=22,mem=164G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r105u12n01",
+      "partitions": [
+        "gpu",
+        "priority_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=13,mem=980G,gres/gpu=2,gres/gpu:rtx8000=2",
+      "allocated_gpus": {
+        "rtx8000": 2,
+        "untyped": 2
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx8000:2(S:0-1)",
+      "node": "r105u17n01",
+      "partitions": [
+        "pi_tomography",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "rtx8000": 2
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=4,mem=128G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r105u21n01",
+      "partitions": [
+        "pi_cryo_realtime",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=10,mem=200G,gres/gpu=2,gres/gpu:a5000=2",
+      "allocated_gpus": {
+        "a5000": 2,
+        "untyped": 2
+      },
+      "free_gpus": {
+        "a5000": 2
+      },
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r105u29n01",
+      "partitions": [
+        "gpu",
+        "priority_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=4,mem=32G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r106u12n01",
+      "partitions": [
+        "pi_cryoem",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=4,mem=128G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r106u20n01",
+      "partitions": [
+        "pi_cryoem",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=192G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r106u28n01",
+      "partitions": [
+        "pi_cryoem",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=9,mem=378G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r106u37n01",
+      "partitions": [
+        "pi_yong_xiong",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=10,mem=200G,gres/gpu=2,gres/gpu:a5000=2",
+      "allocated_gpus": {
+        "a5000": 2,
+        "untyped": 2
+      },
+      "free_gpus": {
+        "a5000": 2
+      },
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r107u12n01",
+      "partitions": [
+        "gpu",
+        "priority_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=6,mem=152G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r107u20n01",
+      "partitions": [
+        "gpu",
+        "priority_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=5,mem=178G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r107u27n01",
+      "partitions": [
+        "pi_yong_xiong",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=11,mem=478G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r107u35n01",
+      "partitions": [
+        "pi_yong_xiong",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "",
+      "allocated_gpus": {},
+      "free_gpus": {
+        "rtx3090": 4
+      },
+      "gres": "gpu:rtx3090:4(S:0-1)",
+      "node": "r108u03n01",
+      "partitions": [
+        "gpu_devel"
+      ],
+      "reason": "partition_mismatch",
+      "state": "IDLE",
+      "total_gpus": {
+        "rtx3090": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=9,mem=306G,gres/gpu=8,gres/gpu:rtx3090=8",
+      "allocated_gpus": {
+        "rtx3090": 8,
+        "untyped": 8
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx3090:8(S:0-1)",
+      "node": "r108u16n01",
+      "partitions": [
+        "pi_dijk",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "rtx3090": 8
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=4,mem=128G,gres/gpu=4,gres/gpu:a100=4",
+      "allocated_gpus": {
+        "a100": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a100:4(S:0-1)",
+      "node": "r108u22n01",
+      "partitions": [
+        "pi_bunick",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a100": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=5,mem=140G,gres/gpu=4,gres/gpu:a100=4",
+      "allocated_gpus": {
+        "a100": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a100:4(S:0-1)",
+      "node": "r108u25n01",
+      "partitions": [
+        "pi_krishnaswamy",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a100": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "",
+      "allocated_gpus": {},
+      "free_gpus": {
+        "a100": 4
+      },
+      "gres": "gpu:a100:4(S:0-1)",
+      "node": "r108u31n01",
+      "partitions": [
+        "gpu_devel"
+      ],
+      "reason": "partition_mismatch",
+      "state": "IDLE",
+      "total_gpus": {
+        "a100": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "",
+      "allocated_gpus": {},
+      "free_gpus": {
+        "rtx3090": 4
+      },
+      "gres": "gpu:rtx3090:4(S:0-1)",
+      "node": "r109u04n01",
+      "partitions": [
+        "gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "reservation:mainttest",
+      "state": "IDLE+MAINTENANCE+RESERVED",
+      "total_gpus": {
+        "rtx3090": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=4,mem=128G,gres/gpu=4,gres/gpu:a100=4",
+      "allocated_gpus": {
+        "a100": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a100:4(S:0-1)",
+      "node": "r109u18n01",
+      "partitions": [
+        "pi_butterwick",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a100": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=4,mem=108G,gres/gpu=4,gres/gpu:rtx3090=4",
+      "allocated_gpus": {
+        "rtx3090": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx3090:4(S:0-1)",
+      "node": "r109u24n01",
+      "partitions": [
+        "pi_gerstein_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "rtx3090": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=156G,gres/gpu=8,gres/gpu:rtx3090=8",
+      "allocated_gpus": {
+        "rtx3090": 8,
+        "untyped": 8
+      },
+      "free_gpus": {},
+      "gres": "gpu:rtx3090:8(S:0-1)",
+      "node": "r109u32n01",
+      "partitions": [
+        "pi_gerstein_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "rtx3090": 8
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=20,mem=856G,gres/gpu=8",
+      "allocated_gpus": {
+        "untyped": 8
+      },
+      "free_gpus": {},
+      "gres": "gpu:l40s:8(S:0-1)",
+      "node": "r202u17n01",
+      "partitions": [
+        "pi_yong_xiong",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "l40s": 8
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=4,mem=128G,gres/gpu=4,gres/gpu:a5000=4",
+      "allocated_gpus": {
+        "a5000": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:4(S:0-1)",
+      "node": "r205u38n01",
+      "partitions": [
+        "pi_reinisch",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=4,mem=116G,gres/gpu=4,gres/gpu:a100=4",
+      "allocated_gpus": {
+        "a100": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a100:4(S:0-1)",
+      "node": "r206u01n01",
+      "partitions": [
+        "pi_hall",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a100": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=4,mem=108G,gres/gpu=4,gres/gpu:a100=4",
+      "allocated_gpus": {
+        "a100": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a100:4(S:0-1)",
+      "node": "r207u13n01",
+      "partitions": [
+        "pi_hall",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a100": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=47,mem=736G,gres/gpu=8,gres/gpu:a5000=8",
+      "allocated_gpus": {
+        "a5000": 8,
+        "untyped": 8
+      },
+      "free_gpus": {},
+      "gres": "gpu:a5000:8(S:0-1)",
+      "node": "r305u01n01",
+      "partitions": [
+        "pi_yong_xiong",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a5000": 8
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=22,mem=904G,gres/gpu=4,gres/gpu:a100=4",
+      "allocated_gpus": {
+        "a100": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a100:4(S:0-1)",
+      "node": "r813u23n03",
+      "partitions": [
+        "gpu",
+        "priority_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a100": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=39,mem=224G,gres/gpu=4,gres/gpu:a100=4",
+      "allocated_gpus": {
+        "a100": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a100:4(S:0-1)",
+      "node": "r813u29n03",
+      "partitions": [
+        "pi_gerstein_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a100": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=18,mem=228G,gres/gpu=4,gres/gpu:a100=4",
+      "allocated_gpus": {
+        "a100": 4,
+        "untyped": 4
+      },
+      "free_gpus": {},
+      "gres": "gpu:a100:4(S:0-1)",
+      "node": "r813u29n09",
+      "partitions": [
+        "gpu",
+        "priority_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a100": 4
+      },
+      "unattributed_allocated_gpus": 0
+    },
+    {
+      "alloc_tres": "cpu=8,mem=152G,gres/gpu=2,gres/gpu:a100=2",
+      "allocated_gpus": {
+        "a100": 2,
+        "untyped": 2
+      },
+      "free_gpus": {
+        "a100": 2
+      },
+      "gres": "gpu:a100:4(S:0-1)",
+      "node": "r813u29n11",
+      "partitions": [
+        "gpu",
+        "priority_gpu",
+        "scavenge",
+        "scavenge_gpu"
+      ],
+      "reason": "bad_state:planned",
+      "state": "MIXED+PLANNED",
+      "total_gpus": {
+        "a100": 4
+      },
+      "unattributed_allocated_gpus": 0
+    }
+  ],
+  "total_gpus_by_model": {
+    "a5000": 4,
+    "rtx2080": 8,
+    "rtx2080ti": 4,
+    "rtx3090": 12,
+    "rtx5000": 36,
+    "v100": 4
+  },
+  "unattributed_allocated_gpus": 0
+}

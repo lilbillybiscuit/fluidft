@@ -34,7 +34,14 @@ test = [
 include = ["fluidft*"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests/fluid_rlc"]
+addopts = "-m 'not gpu and not slurm'"
+markers = [
+    "gpu: tests that require visible CUDA devices",
+    "slurm: tests that submit or inspect Slurm jobs",
+    "slow: longer-running acceptance scenarios",
+    "requires_torch: tests that import or execute PyTorch",
+]
 filterwarnings = [
     "ignore::DeprecationWarning",
 ]

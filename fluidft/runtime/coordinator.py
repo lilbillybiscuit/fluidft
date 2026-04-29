@@ -68,7 +68,7 @@ class Coordinator:
                 response = self.checkpoint(path[2], body)
             elif len(path) == 6 and path[:2] == ["v1", "jobs"] and path[3] == "checkpoints" and path[5] == "commit":
                 response = self.commit_checkpoint(path[2], path[4])
-            elif len(path) == 5 and path[:2] == ["v1", "jobs"] and path[3] == "latest-committed-checkpoint":
+            elif len(path) == 4 and path[:2] == ["v1", "jobs"] and path[3] == "latest-committed-checkpoint":
                 response = self.latest_committed(path[2])
             elif len(path) == 5 and path[:2] == ["v1", "jobs"] and path[3] == "rank-command":
                 response = self.rank_command(path[2], path[4])
@@ -203,6 +203,8 @@ class Coordinator:
 
     def _derive_command(self, job: JobState, event: dict[str, Any]) -> None:
         kind = str(event.get("kind", ""))
+        if kind not in {"degrade", "loss"}:
+            return
         job.last_plan = _plan_from_job(job, event)
         if kind == "degrade":
             weights = {str(rank): 1.0 for rank in job.ranks}
@@ -317,7 +319,10 @@ def _plan_from_job(job: JobState, event: dict[str, Any]) -> dict[str, Any]:
     import fluidft as fluid
 
     world_size = max(1, len(job.ranks))
-    state = fluid.simple_dp_state(world_size, policy=fluid.RecoveryPolicy())
+    policy = fluid.RecoveryPolicy()
+    if str(event.get("kind", "user_requested_replan")) == "loss" and job.checkpoints:
+        policy = fluid.RecoveryPolicy(allow=[fluid.Allow.RestoreCheckpoint])
+    state = fluid.simple_dp_state(world_size, policy=policy)
     checkpoint_records = tuple(
         fluid.CheckpointRecord(
             id=str(item["id"]),
@@ -343,7 +348,7 @@ def _plan_from_job(job: JobState, event: dict[str, Any]) -> dict[str, Any]:
             kind=kind,
             subject=str(event.get("rank", "0")),
         )
-    decision = fluid.recover(state, resource_event)
+    decision = fluid.recover(state, resource_event, policy=policy)
     payload = decision.as_dict()
     payload["epoch"] = job.epoch
     payload["command"] = "DRY_RUN"

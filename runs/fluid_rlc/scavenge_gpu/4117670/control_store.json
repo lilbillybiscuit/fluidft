@@ -1,0 +1,31 @@
+{
+  "jobs": {
+    "bootstrap": {
+      "checkpoints": [],
+      "commands": {},
+      "epoch": 0,
+      "events": [],
+      "last_plan": null,
+      "plans": {},
+      "ranks": {}
+    },
+    "fluid-rlc-scavenge-4117670-smoke": {
+      "checkpoints": [],
+      "commands": {},
+      "epoch": 0,
+      "events": [
+        {
+          "kind": "job_registered",
+          "payload": {
+            "job_id": "fluid-rlc-scavenge-4117670-smoke",
+            "mode": "smoke"
+          },
+          "ts": 1777504154.8284056
+        }
+      ],
+      "last_plan": null,
+      "plans": {},
+      "ranks": {}
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "checkpoint_count": 1,
+  "epoch": 0,
+  "event_count": 22,
+  "event_kinds": {
+    "job_registered": 2,
+    "metric_step": 16,
+    "trainer_complete": 2,
+    "trainer_ready": 2
+  },
+  "job_id": "fluid-rlc-scavenge-4117732-ddp",
+  "last_plan": null,
+  "rank_count": 2,
+  "store": "runs/fluid_rlc/scavenge_gpu/4117732/control_store.json"
+}

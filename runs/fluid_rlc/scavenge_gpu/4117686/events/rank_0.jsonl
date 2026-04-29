@@ -1,0 +1,11 @@
+{"backend": "nccl", "cuda_available": true, "cuda_device_name": "NVIDIA A100-SXM4-80GB", "host": "r813u29n11.mccleary.ycrc.yale.edu", "job_id": "fluid-rlc-scavenge-4117686-smoke", "kind": "trainer_ready", "mode": "smoke", "rank": 0, "timestamp": 1777504304.5156255, "world_size": 1}
+{"job_id": "fluid-rlc-scavenge-4117686-smoke", "kind": "metric_step", "loss": 1.5553745031356812, "mode": "smoke", "rank": 0, "step": 0, "timestamp": 1777504306.1065707, "world_size": 1}
+{"job_id": "fluid-rlc-scavenge-4117686-smoke", "kind": "metric_step", "loss": 1.00379478931427, "mode": "smoke", "rank": 0, "step": 1, "timestamp": 1777504306.1159866, "world_size": 1}
+{"job_id": "fluid-rlc-scavenge-4117686-smoke", "kind": "metric_step", "loss": 1.036360263824463, "mode": "smoke", "rank": 0, "step": 2, "timestamp": 1777504306.1250012, "world_size": 1}
+{"job_id": "fluid-rlc-scavenge-4117686-smoke", "kind": "metric_step", "loss": 0.8871244192123413, "mode": "smoke", "rank": 0, "step": 3, "timestamp": 1777504306.134231, "world_size": 1}
+{"job_id": "fluid-rlc-scavenge-4117686-smoke", "kind": "metric_step", "loss": 1.0395770072937012, "mode": "smoke", "rank": 0, "step": 4, "timestamp": 1777504306.143181, "world_size": 1}
+{"checkpoint_id": "step-4", "job_id": "fluid-rlc-scavenge-4117686-smoke", "kind": "checkpoint_committed", "path": "runs/fluid_rlc/scavenge_gpu/4117686/checkpoints/step-4.pt", "step": 4, "timestamp": 1777504306.1706996}
+{"job_id": "fluid-rlc-scavenge-4117686-smoke", "kind": "metric_step", "loss": 0.29806777834892273, "mode": "smoke", "rank": 0, "step": 5, "timestamp": 1777504306.1794534, "world_size": 1}
+{"job_id": "fluid-rlc-scavenge-4117686-smoke", "kind": "metric_step", "loss": 0.6910762786865234, "mode": "smoke", "rank": 0, "step": 6, "timestamp": 1777504306.1882792, "world_size": 1}
+{"job_id": "fluid-rlc-scavenge-4117686-smoke", "kind": "metric_step", "loss": 0.41243478655815125, "mode": "smoke", "rank": 0, "step": 7, "timestamp": 1777504306.1975052, "world_size": 1}
+{"elapsed_s": 0.31525754928588867, "job_id": "fluid-rlc-scavenge-4117686-smoke", "kind": "trainer_complete", "mode": "smoke", "rank": 0, "status": "completed", "timestamp": 1777504306.2048466}

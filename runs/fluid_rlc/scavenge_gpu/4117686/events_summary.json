@@ -1,0 +1,18 @@
+{
+  "event_count": 11,
+  "event_files": [
+    "runs/fluid_rlc/scavenge_gpu/4117686/events/rank_0.jsonl"
+  ],
+  "event_kinds": {
+    "checkpoint_committed": 1,
+    "metric_step": 8,
+    "trainer_complete": 1,
+    "trainer_ready": 1
+  },
+  "final_loss_by_rank": {
+    "0": 0.41243478655815125
+  },
+  "ranks": [
+    0
+  ]
+}
