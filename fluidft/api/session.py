@@ -95,6 +95,14 @@ class FluidSession:
 
     def _boundary_enter(self, snapshot: BoundarySnapshot) -> None:
         self._boundaries.append(snapshot)
+        if self.state is not None:
+            from dataclasses import replace
+            from fluidft.core.state import BoundaryStack
+
+            self.state = replace(
+                self.state,
+                boundaries=BoundaryStack(tuple(self._boundaries)),
+            )
 
     def _boundary_exit(self, _name: str, committed: bool) -> None:
         if committed:

@@ -12,6 +12,7 @@ from fluidft.core.state import (
     RecoverySource,
     ResourceEvent,
     StateRegion,
+    StorageRef,
 )
 from fluidft.ir.ops import CostEstimate, RecoveryPlan
 from fluidft.realization.base import Realization, TargetLayout, default_realizations
@@ -100,6 +101,16 @@ class RecoverySolver:
                 rejected=tuple(rejected),
             )
 
+        fallback = self._checkpoint_fallback(state, event_batch)
+        if fallback is not None:
+            return RecoveryDecision(
+                state=state,
+                events=event_batch,
+                candidates=tuple(rejected + [fallback]),
+                plan=fallback,
+                rejected=tuple(rejected),
+            )
+
         failed = fail_closed_plan(state, event_batch, "no certified candidate")
         return RecoveryDecision(
             state=state,
@@ -176,6 +187,69 @@ class RecoverySolver:
         )
         return cert
 
+    def _checkpoint_fallback(
+        self,
+        state: LayoutState,
+        events: tuple[ResourceEvent, ...],
+    ) -> RecoveryPlan | None:
+        if not self.policy.allows(RepairKind.RESTORE_CHECKPOINT):
+            return None
+        checkpoint = state.checkpoints.latest_committed()
+        if checkpoint is None:
+            return None
+        from dataclasses import replace
+        from fluidft.ir.ops import OpKind, TransitionIROp
+
+        checkpoint_source = RecoverySource(
+            kind="durable_checkpoint",
+            ref=StorageRef(
+                kind="remote_checkpoint",
+                location=checkpoint.path,
+                checkpoint_id=checkpoint.id,
+            ),
+            freshness_epoch=checkpoint.epoch,
+            committed=True,
+            cost=10.0,
+        )
+        sources = {
+            region_id: [checkpoint_source, *state.sources.for_region(region_id)]
+            for region_id, region in state.regions.items()
+            if isinstance(region, StateRegion) and region.critical
+        }
+        fallback_state = replace(
+            state,
+            epoch=state.epoch + 1,
+            sources=replace(state.sources, sources={**state.sources.sources, **sources}),
+        )
+        plan = RecoveryPlan(
+            id="checkpoint:fallback",
+            action=RepairKind.RESTORE_CHECKPOINT.value,
+            target_state=fallback_state,
+            ops=(
+                TransitionIROp("terminate-survivors", OpKind.EXIT_FOR_RESTART, {"events": [e.id for e in events]}),
+                TransitionIROp(
+                    "load-checkpoint",
+                    OpKind.LOAD_CHECKPOINT,
+                    {"checkpoint_id": checkpoint.id, "path": checkpoint.path},
+                    destructive=True,
+                ),
+                TransitionIROp("commit-epoch", OpKind.COMMIT_EPOCH, {"epoch": fallback_state.epoch}),
+            ),
+            certificate=Certificate(),
+            cost=CostEstimate({"rollback": 5.0, "recovery_time": 30.0, "data_movement": 10.0}, 0.0),
+            explanation="restore latest committed checkpoint after live candidates failed certification",
+            metadata={"checkpoint_id": checkpoint.id, "checkpoint_committed": True},
+        )
+        cert = self.certify(state, type("Target", (), {
+            "state": plan.target_state,
+            "action": plan.action,
+            "required_sources": ("durable_checkpoint",),
+            "required_backend_features": (),
+            "ops": plan.ops,
+            "metadata": plan.metadata,
+        })())
+        return replace(plan, certificate=cert, cost=CostEstimate(plan.cost.terms, self.policy.objective.score(plan.cost.terms)))
+
 
 def canonicalize_events(
     events: tuple[ResourceEvent, ...],
@@ -217,13 +291,14 @@ def _state_available(
 ) -> tuple[bool, str, dict]:
     required_kinds = set(target.required_sources)
     evidence: dict[str, str] = {}
+    source_table = target.state.sources
     for region_id, region in state.regions.items():
         if not isinstance(region, StateRegion) or not region.critical:
             continue
         if region.criticality == "recompute":
             evidence[region_id] = "recompute"
             continue
-        sources = state.sources.for_region(region_id)
+        sources = source_table.for_region(region_id)
         if not required_kinds and sources:
             evidence[region_id] = sources[0].kind
             continue

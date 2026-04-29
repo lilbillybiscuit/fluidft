@@ -21,6 +21,7 @@ class RepairKind(str, Enum):
     BYPASS_UNIT = "bypass_unit"
     DROP_STRUCTURAL_UNIT = "drop_structural_unit"
     SWAP_SPARE = "swap_spare"
+    ADMIT_UNIT = "admit_unit"
     RESHARD = "reshard"
     RESTORE_CHECKPOINT = "restore_checkpoint"
     RETRY_BOUNDARY = "retry_boundary"
@@ -138,6 +139,11 @@ _ACTION_ALIASES = {
     "drop_structural_unit": RepairKind.DROP_STRUCTURAL_UNIT.value,
     "swap": RepairKind.SWAP_SPARE.value,
     "swap_spare": RepairKind.SWAP_SPARE.value,
+    "admit": RepairKind.ADMIT_UNIT.value,
+    "admit_unit": RepairKind.ADMIT_UNIT.value,
+    "join": RepairKind.ADMIT_UNIT.value,
+    "grow": RepairKind.ADMIT_UNIT.value,
+    "grow_replica": RepairKind.ADMIT_UNIT.value,
     "reshard": RepairKind.RESHARD.value,
     "checkpoint": RepairKind.RESTORE_CHECKPOINT.value,
     "checkpoint_restore": RepairKind.RESTORE_CHECKPOINT.value,
@@ -163,6 +169,7 @@ class RecoveryPolicy:
             RepairKind.BYPASS_UNIT.value,
             RepairKind.DROP_STRUCTURAL_UNIT.value,
             RepairKind.SWAP_SPARE.value,
+            RepairKind.ADMIT_UNIT.value,
             RepairKind.RESHARD.value,
             RepairKind.RESTORE_CHECKPOINT.value,
         }
@@ -234,6 +241,7 @@ class RecoveryPolicy:
                 RepairKind.BYPASS_UNIT.value,
                 RepairKind.DROP_STRUCTURAL_UNIT.value,
                 RepairKind.SWAP_SPARE.value,
+                RepairKind.ADMIT_UNIT.value,
                 RepairKind.RESHARD.value,
                 RepairKind.RESTORE_CHECKPOINT.value,
             }
@@ -308,6 +316,7 @@ class Allow:
     BypassUnit = RepairKind.BYPASS_UNIT
     DropStructuralUnit = RepairKind.DROP_STRUCTURAL_UNIT
     SwapSpare = RepairKind.SWAP_SPARE
+    AdmitUnit = RepairKind.ADMIT_UNIT
     Reshard = RepairKind.RESHARD
     RestoreCheckpoint = RepairKind.RESTORE_CHECKPOINT
     RetryBoundary = RepairKind.RETRY_BOUNDARY

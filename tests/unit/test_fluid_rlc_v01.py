@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+from dataclasses import replace
+
 import fluidft as fluid
 
 
@@ -67,3 +69,50 @@ def test_sampler_weights_are_serializable():
     state = sampler.state_dict()
     sampler.load_state_dict(state)
     assert sampler.local_batch_size() == 0
+
+
+def test_severe_degrade_can_bypass_unit():
+    policy = fluid.RecoveryPolicy(allow=[fluid.Allow.BypassUnit], bypass_alpha_threshold=0.2)
+    state = fluid.simple_dp_state(2, policy=policy)
+    decision = fluid.recover(state, fluid.ResourceEvent.degrade("1", 0.1))
+    assert decision.ok
+    assert decision.plan.action == "bypass_unit"
+    assert decision.plan.metadata["rank_weights"]["1"] == 0.0
+
+
+def test_join_can_be_held_as_spare_by_admission_policy():
+    policy = fluid.RecoveryPolicy(
+        allow=[fluid.Allow.AdmitUnit],
+        admission=fluid.AdmissionPolicy(fluid.AdmissionMode.HOLD_AS_SPARE),
+    )
+    state = fluid.simple_dp_state(2, policy=policy)
+    decision = fluid.recover(
+        state,
+        fluid.ResourceEvent("join:2", fluid.EventKind.JOIN, "2"),
+    )
+    assert decision.ok
+    assert decision.plan.action == "admit_unit"
+    assert decision.plan.metadata["held_as_spare"] == ("2",)
+
+
+def test_committed_checkpoint_fallback_after_live_state_unavailable():
+    policy = fluid.RecoveryPolicy(allow=[fluid.Allow.RestoreCheckpoint])
+    state = fluid.simple_dp_state(2, policy=policy)
+    state = replace(
+        state,
+        sources=fluid.SourceTable({}),
+        checkpoints=fluid.CheckpointRegistry(
+            (
+                fluid.CheckpointRecord(
+                    "ckpt-10",
+                    "/tmp/ckpt-10",
+                    step=10,
+                    status=fluid.CheckpointStatus.COMMITTED,
+                ),
+            )
+        ),
+    )
+    decision = fluid.recover(state, fluid.ResourceEvent.loss("1"))
+    assert decision.ok
+    assert decision.plan.action == "restore_checkpoint"
+    assert decision.plan.metadata["checkpoint_id"] == "ckpt-10"

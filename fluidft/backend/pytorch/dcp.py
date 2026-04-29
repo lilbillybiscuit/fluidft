@@ -92,8 +92,10 @@ class DCPCheckpointManager:
         try:
             staged = _replace_record(record, status=CheckpointStatus.STAGED)
             self._replace(staged)
+            uploading = _replace_record(staged, status=CheckpointStatus.UPLOADING)
+            self._replace(uploading)
             _save_checkpoint(record.path, model, optimizer, scheduler, fluid_state)
-            committed = _replace_record(staged, status=CheckpointStatus.COMMITTED)
+            committed = _replace_record(uploading, status=CheckpointStatus.COMMITTED)
             self._replace(committed)
         except Exception as exc:
             failed = _replace_record(

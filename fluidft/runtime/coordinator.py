@@ -21,6 +21,7 @@ class JobState:
     events: list[dict[str, Any]] = field(default_factory=list)
     checkpoints: list[dict[str, Any]] = field(default_factory=list)
     commands: dict[str, list[dict[str, Any]]] = field(default_factory=dict)
+    plans: dict[str, dict[str, Any]] = field(default_factory=dict)
     last_plan: dict[str, Any] | None = None
 
 
@@ -61,6 +62,8 @@ class Coordinator:
                 response = self.state(path[2])
             elif len(path) == 5 and path[:2] == ["v1", "jobs"] and path[3:] == ["plan", "dry-run"]:
                 response = self.plan_dry_run(path[2], body)
+            elif len(path) == 6 and path[:2] == ["v1", "jobs"] and path[3] == "plans":
+                response = self.plan_lifecycle(path[2], path[4], path[5], body)
             elif len(path) == 4 and path[:2] == ["v1", "jobs"] and path[3] == "checkpoints":
                 response = self.checkpoint(path[2], body)
             elif len(path) == 6 and path[:2] == ["v1", "jobs"] and path[3] == "checkpoints" and path[5] == "commit":
@@ -112,6 +115,7 @@ class Coordinator:
             "ranks": job.ranks,
             "checkpoints": job.checkpoints,
             "last_plan": job.last_plan,
+            "plans": job.plans,
             "event_count": len(job.events),
         }
 
@@ -126,6 +130,44 @@ class Coordinator:
                 {"action": "RESTORE_CHECKPOINT", "accepted": bool(self._latest(job))},
             ],
         }
+        job.last_plan = plan
+        self._save()
+        return plan
+
+    def plan_lifecycle(
+        self,
+        job_id: str,
+        plan_id: str,
+        action: str,
+        body: dict[str, Any],
+    ) -> dict[str, Any]:
+        if action not in {"prepare", "stage", "commit", "abort"}:
+            raise ValueError(f"unsupported plan lifecycle action: {action}")
+        job = self.jobs.setdefault(job_id, JobState(job_id))
+        plan = job.plans.setdefault(
+            plan_id,
+            {
+                "id": plan_id,
+                "state": "draft",
+                "acks": {"prepare": [], "stage": [], "commit": [], "abort": []},
+                "created_at": time.time(),
+            },
+        )
+        transition = {
+            "prepare": "prepared",
+            "stage": "staged",
+            "commit": "committed",
+            "abort": "aborted",
+        }[action]
+        rank = body.get("rank")
+        if rank is not None:
+            plan["acks"].setdefault(action, []).append(str(rank))
+        plan["state"] = transition
+        plan["updated_at"] = time.time()
+        plan["payload"] = body
+        if action == "commit":
+            job.epoch += 1
+            plan["epoch"] = job.epoch
         job.last_plan = plan
         self._save()
         return plan
@@ -228,6 +270,7 @@ class Coordinator:
                 events=list(payload.get("events", [])),
                 checkpoints=list(payload.get("checkpoints", [])),
                 commands=dict(payload.get("commands", {})),
+                plans=dict(payload.get("plans", {})),
                 last_plan=payload.get("last_plan"),
             )
             for job_id, payload in data.get("jobs", {}).items()
@@ -245,6 +288,7 @@ class Coordinator:
                     "events": job.events,
                     "checkpoints": job.checkpoints,
                     "commands": job.commands,
+                    "plans": job.plans,
                     "last_plan": job.last_plan,
                 }
                 for job_id, job in self.jobs.items()

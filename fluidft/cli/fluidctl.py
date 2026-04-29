@@ -50,6 +50,10 @@ def main(argv: list[str] | None = None) -> None:
     plan.add_argument("--event", default="{}")
 
     sub.add_parser("replan")
+    lifecycle = sub.add_parser("plan")
+    lifecycle.add_argument("plan_id")
+    lifecycle.add_argument("action", choices=["prepare", "stage", "commit", "abort"])
+    lifecycle.add_argument("--rank", type=int, default=None)
 
     args = parser.parse_args(argv)
     base = args.url.rstrip("/")
@@ -96,6 +100,13 @@ def main(argv: list[str] | None = None) -> None:
     if args.cmd in {"explain-plan", "replan"}:
         event = json.loads(args.event) if args.cmd == "explain-plan" else {}
         payload = _json_request("POST", f"{base}/v1/jobs/{args.job}/plan/dry-run", {"event": event})
+        print(json.dumps(payload, indent=2, sort_keys=True))
+        return
+    if args.cmd == "plan":
+        body = {}
+        if args.rank is not None:
+            body["rank"] = args.rank
+        payload = _json_request("POST", f"{base}/v1/jobs/{args.job}/plans/{args.plan_id}/{args.action}", body)
         print(json.dumps(payload, indent=2, sort_keys=True))
 
 

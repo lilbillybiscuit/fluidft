@@ -25,6 +25,7 @@ class OpKind(str, Enum):
     MARK_DEGRADED = "mark_degraded"
     LEASE_DEVICES = "lease_devices"
     ADMIT_UNIT = "admit_unit"
+    HOLD_SPARE = "hold_spare"
     QUIESCE = "quiesce"
     ABORT_BOUNDARY = "abort_boundary"
     RESTORE_BOUNDARY = "restore_boundary"
