@@ -1,8 +1,8 @@
-"""Tiny Fluid-RLC DDP-style training example.
+"""Tiny local PyTorch DDP acceptance demo for Fluid-RLC.
 
-This example also runs as a single process. Under ``fluidrun`` each process
-uses the rank/world-size environment variables and registers with the local
-coordinator.
+Runs on CPU with ``gloo`` under ``fluidrun`` and exercises the MVP path:
+session preparation, Fluid sampler, weighted DDP hook, boundary snapshots,
+checkpoint registry updates, coordinator heartbeats, and injectable events.
 """
 
 from __future__ import annotations
@@ -17,10 +17,17 @@ from urllib import request
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
+import torch
+import torch.distributed as dist
+from torch import nn
+from torch.utils.data import TensorDataset
+
 import fluidft as fluid
 
 
-def _post(url: str, path: str, body: dict) -> None:
+def _post(url: str | None, path: str, body: dict) -> dict | None:
+    if not url:
+        return None
     data = json.dumps(body).encode()
     req = request.Request(
         f"{url.rstrip('/')}{path}",
@@ -29,9 +36,22 @@ def _post(url: str, path: str, body: dict) -> None:
         method="POST",
     )
     try:
-        request.urlopen(req, timeout=2).read()
+        with request.urlopen(req, timeout=2) as response:
+            return json.loads(response.read().decode())
     except Exception:
-        pass
+        return None
+
+
+def _maybe_init_dist() -> None:
+    if int(os.environ.get("WORLD_SIZE", "1")) <= 1:
+        return
+    if dist.is_available() and not dist.is_initialized():
+        dist.init_process_group("gloo")
+
+
+def _maybe_destroy_dist() -> None:
+    if dist.is_available() and dist.is_initialized():
+        dist.destroy_process_group()
 
 
 def main() -> None:
@@ -40,38 +60,77 @@ def main() -> None:
     parser.add_argument("--steps", type=int, default=20)
     parser.add_argument("--checkpoint-every", type=int, default=10)
     parser.add_argument("--checkpoint-dir", default="./ckpts")
+    parser.add_argument("--batch-size", type=int, default=8)
     args = parser.parse_args()
 
-    policy = fluid.RecoveryPolicy.from_yaml(args.config) if args.config else fluid.RecoveryPolicy()
+    _maybe_init_dist()
     rank = int(os.environ.get("RANK", "0"))
     world = int(os.environ.get("WORLD_SIZE", "1"))
     job_id = os.environ.get("FLUID_JOB_ID", "tiny-ddp")
     coord = os.environ.get("FLUID_COORDINATOR_URL")
-    if coord:
-        _post(coord, "/v1/jobs/register", {"job_id": job_id})
-        _post(coord, f"/v1/ranks/{rank}/heartbeat", {"job_id": job_id, "world_size": world})
+    policy = fluid.RecoveryPolicy.from_yaml(args.config) if args.config else fluid.RecoveryPolicy()
 
-    with fluid.session(policy=policy, backend="pytorch", job_name=job_id) as sess:
-        sess._objects["world_size"] = world
-        for step in range(args.steps):
-            with sess.boundary("train_step", rank=rank):
-                # Replace this with a normal PyTorch forward/backward step.
-                time.sleep(0.01)
-            if step and step % args.checkpoint_every == 0 and coord and rank == 0:
-                checkpoint_id = f"step-{step}"
-                _post(
-                    coord,
-                    f"/v1/jobs/{job_id}/checkpoints",
-                    {
-                        "checkpoint_id": checkpoint_id,
-                        "path": f"{args.checkpoint_dir}/{checkpoint_id}",
-                        "step": step,
-                    },
-                )
-                _post(coord, f"/v1/jobs/{job_id}/checkpoints/{checkpoint_id}/commit", {})
-            if coord:
+    torch.manual_seed(1234 + rank)
+    xs = torch.linspace(-1.0, 1.0, 128).unsqueeze(1)
+    ys = 3.0 * xs + 0.5
+    dataset = TensorDataset(xs, ys)
+    model = nn.Linear(1, 1)
+    optimizer = torch.optim.SGD(model.parameters(), lr=0.1)
+    loss_fn = nn.MSELoss()
+
+    _post(coord, "/v1/jobs/register", {"job_id": job_id})
+    _post(coord, f"/v1/ranks/{rank}/heartbeat", {"job_id": job_id, "world_size": world})
+
+    try:
+        with fluid.session(policy=policy, backend="pytorch", job_name=job_id) as sess:
+            model, optimizer, _scheduler, loader = sess.prepare_ddp(
+                model=model,
+                optimizer=optimizer,
+                dataset=dataset,
+                batch_size=args.batch_size,
+            )
+            batches = iter(loader)
+            for step in range(args.steps):
+                slow = os.environ.get("FLUID_SLOW_RANK")
+                if slow:
+                    slow_rank, _, alpha = slow.partition(":")
+                    if int(slow_rank) == rank:
+                        time.sleep(max(0.0, 1.0 - float(alpha or "0.5")) * 0.05)
+                        _post(coord, "/v1/events", {"job_id": job_id, "kind": "degrade", "rank": rank, "alpha": float(alpha or "0.5")})
+
+                fail = os.environ.get("FLUID_FAIL_RANK_AT_STEP")
+                if fail:
+                    fail_step, _, fail_rank = fail.partition(":")
+                    if int(fail_step) == step and int(fail_rank or rank) == rank:
+                        _post(coord, "/v1/events", {"job_id": job_id, "kind": "loss", "rank": rank})
+                        raise SystemExit(42)
+
+                with sess.boundary("train_step", rank=rank, step=step):
+                    try:
+                        batch = next(batches)
+                    except StopIteration:
+                        batches = iter(loader)
+                        batch = next(batches)
+                    x, y = batch
+                    pred = model(x)
+                    loss = loss_fn(pred, y)
+                    loss.backward()
+                    optimizer.step()
+                    optimizer.zero_grad(set_to_none=True)
+
+                if step and step % args.checkpoint_every == 0 and rank == 0:
+                    record = sess.checkpoint_async(args.checkpoint_dir)
+                    time.sleep(0.1)
+                    _post(
+                        coord,
+                        f"/v1/jobs/{job_id}/checkpoints",
+                        {"checkpoint_id": record.id, "path": record.path, "step": step},
+                    )
+                    _post(coord, f"/v1/jobs/{job_id}/checkpoints/{record.id}/commit", {})
                 _post(coord, f"/v1/ranks/{rank}/heartbeat", {"job_id": job_id, "step": step})
-    print(f"rank {rank} complete", flush=True)
+        print(f"rank {rank} complete", flush=True)
+    finally:
+        _maybe_destroy_dist()
 
 
 if __name__ == "__main__":

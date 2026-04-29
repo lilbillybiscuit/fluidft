@@ -10,6 +10,15 @@ See grammar/main.tex, Sections "Layer 1 -- Placement Algebra" and
 "Layer 3 -- Transition Grammar".
 """
 
+import warnings
+
+warnings.warn(
+    "fluidft.compute is deprecated by the Fluid-RLC replacement. "
+    "Use the top-level fluidft LayoutState/RecoveryPolicy/session/recover API.",
+    DeprecationWarning,
+    stacklevel=2,
+)
+
 from fluidft.compute.objects import (
     Device,
     DeviceSet,

@@ -372,6 +372,7 @@ class PlanningOnlyRealization:
     name: str
     kind: str
     axes: tuple[str, ...]
+    params: dict[str, object] = field(default_factory=dict)
 
     def propose(
         self,
@@ -433,25 +434,25 @@ def default_realizations(state: LayoutState | None = None) -> tuple[Realization,
                 "fsdp",
             }:
                 realizations.append(
-                    PlanningOnlyRealization(spec.name, spec.kind, spec.axes)
+                    PlanningOnlyRealization(spec.name, spec.kind, spec.axes, dict(spec.params))
                 )
     return tuple(realizations)
 
 
 def TensorParallel(axis: str = "tp", **params) -> PlanningOnlyRealization:
-    return PlanningOnlyRealization("tp0", "tensor_parallel", (axis,))
+    return PlanningOnlyRealization("tp0", "tensor_parallel", (axis,), dict(params))
 
 
 def PipelineParallel(axis: str = "pp", **params) -> PlanningOnlyRealization:
-    return PlanningOnlyRealization("pp0", "pipeline_parallel", (axis,))
+    return PlanningOnlyRealization("pp0", "pipeline_parallel", (axis,), dict(params))
 
 
 def ContextParallel(axis: str = "cp", **params) -> PlanningOnlyRealization:
-    return PlanningOnlyRealization("cp0", "context_parallel", (axis,))
+    return PlanningOnlyRealization("cp0", "context_parallel", (axis,), dict(params))
 
 
 def ExpertParallel(axis: str = "ep", **params) -> PlanningOnlyRealization:
-    return PlanningOnlyRealization("ep0", "expert_parallel", (axis,))
+    return PlanningOnlyRealization("ep0", "expert_parallel", (axis,), dict(params))
 
 
 __all__ = [

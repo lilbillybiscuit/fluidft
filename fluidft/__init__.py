@@ -44,6 +44,8 @@ from fluidft.backend.pytorch import (
 )
 from fluidft.core.certificates import Certificate, CertificateItem
 from fluidft.core.state import (
+    Axis,
+    AxisCollection,
     AxisSpec,
     CheckpointRecord,
     CheckpointRegistry,
@@ -56,13 +58,16 @@ from fluidft.core.state import (
     MeshSpec,
     Organization,
     OwnershipTable,
+    Partial,
     ProcessGroupRegistry,
     ProcessGroupSpec,
     RealizationSpec,
     RecoverySource,
+    Replicate,
     RegionKind,
     ResourceEvent,
     SourceTable,
+    Shard,
     StateRegion,
     StorageRef,
     TopologyGraph,
@@ -87,11 +92,48 @@ RecoveryObjective = ObjectiveWeights
 RuntimeState = LayoutState
 FaultEvent = ResourceEvent
 
+_LEGACY_ALIASES = {
+    "Axis": "fluidft.compute.objects",
+    "TypedDeviceMesh": "fluidft.compute.objects",
+    "Layout": "fluidft.compute.objects",
+    "Scope": "fluidft.compute.objects",
+    "Shrink": "fluidft.compute.transitions",
+    "Grow": "fluidft.compute.transitions",
+    "DropUnit": "fluidft.compute.transitions",
+    "Rebalance": "fluidft.compute.transitions",
+    "RepartitionStage": "fluidft.compute.transitions",
+    "Swap": "fluidft.compute.transitions",
+    "Bypass": "fluidft.compute.transitions",
+    "CheckpointFallback": "fluidft.compute.transitions",
+    "Policy": "fluidft.compute.policy",
+    "AxisPolicy": "fluidft.compute.policy",
+}
+
+
+def __getattr__(name: str):
+    if name in _LEGACY_ALIASES:
+        import importlib
+        import warnings
+
+        warnings.warn(
+            f"fluidft.{name} is a deprecated compatibility alias; use the Fluid-RLC "
+            "top-level policy/session/recover API for new code.",
+            DeprecationWarning,
+            stacklevel=2,
+        )
+        module = importlib.import_module(_LEGACY_ALIASES[name])
+        value = getattr(module, name)
+        globals()[name] = value
+        return value
+    raise AttributeError(name)
+
 
 __all__ = [
     "AdmissionMode",
     "AdmissionPolicy",
     "Allow",
+    "Axis",
+    "AxisCollection",
     "AxisSpec",
     "Boundary",
     "BoundarySnapshot",
@@ -126,6 +168,7 @@ __all__ = [
     "OpKind",
     "Organization",
     "OwnershipTable",
+    "Partial",
     "PipelineParallel",
     "PlanState",
     "PreferLocalThenScopedThenCohort",
@@ -145,12 +188,14 @@ __all__ = [
     "RecoveryPolicy",
     "RecoverySolver",
     "RecoverySource",
+    "Replicate",
     "RegionKind",
     "RepairKind",
     "Replayable",
     "ResourceEvent",
     "RuntimeState",
     "SourceTable",
+    "Shard",
     "StateRegion",
     "StorageRef",
     "TensorParallel",

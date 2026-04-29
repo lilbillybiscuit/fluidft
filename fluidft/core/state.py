@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field, replace
 from enum import Enum
+from functools import reduce
+from operator import mul
 from typing import Any, Literal
 
 
@@ -81,11 +83,99 @@ class AxisSpec:
         return tuple(sorted(k for k in self.valid_sizes if self.min_size <= k < self.size))
 
 
+def Axis(
+    size: int,
+    *,
+    min_size: int = 1,
+    valid_sizes: set[int] | Literal["auto"] = "auto",
+    name: str = "",
+) -> AxisSpec:
+    """User-facing axis builder.
+
+    Axis names are handles only; runtime semantics come from realizations.
+    """
+
+    return AxisSpec(name=name, size=int(size), min_size=int(min_size), valid_sizes=valid_sizes)
+
+
+@dataclass(frozen=True)
+class Shard:
+    dim: int
+
+
+@dataclass(frozen=True)
+class Replicate:
+    pass
+
+
+@dataclass(frozen=True)
+class Partial:
+    op: str = "sum"
+
+
+class AxisCollection:
+    """Tuple-like mesh-axis collection that is also the ``MeshSpec.axes`` builder."""
+
+    def __init__(
+        self,
+        axes: tuple[AxisSpec, ...] = (),
+        *,
+        mesh_name: str = "train",
+        device_ids: tuple[DeviceId, ...] = (),
+    ) -> None:
+        self._axes = tuple(axes)
+        self._mesh_name = mesh_name
+        self._device_ids = tuple(device_ids)
+
+    def __call__(self, **axes: AxisSpec | int) -> "MeshSpec":
+        normalized: list[AxisSpec] = []
+        for name, axis in axes.items():
+            if isinstance(axis, int):
+                normalized.append(AxisSpec(name=name, size=axis))
+            else:
+                normalized.append(replace(axis, name=name) if not axis.name else axis)
+        shape = tuple(axis.size for axis in normalized)
+        count = reduce(mul, shape, 1) if shape else 0
+        device_ids = self._device_ids or tuple(str(rank) for rank in range(count))
+        return MeshSpec(self._mesh_name, tuple(normalized), device_ids)
+
+    def __iter__(self):
+        return iter(self._axes)
+
+    def __len__(self) -> int:
+        return len(self._axes)
+
+    def __getitem__(self, idx):
+        return self._axes[idx]
+
+    def __bool__(self) -> bool:
+        return bool(self._axes)
+
+    def __eq__(self, other: object) -> bool:
+        if isinstance(other, AxisCollection):
+            return self._axes == other._axes
+        if isinstance(other, tuple):
+            return self._axes == other
+        return False
+
+    def __repr__(self) -> str:
+        return repr(self._axes)
+
+    def as_tuple(self) -> tuple[AxisSpec, ...]:
+        return self._axes
+
+
 @dataclass(frozen=True)
 class MeshSpec:
     name: str
-    axes: tuple[AxisSpec, ...]
-    device_ids: tuple[DeviceId, ...]
+    axes: tuple[AxisSpec, ...] | AxisCollection = ()
+    device_ids: tuple[DeviceId, ...] = ()
+
+    def __post_init__(self) -> None:
+        axes = self.axes
+        if not isinstance(axes, AxisCollection):
+            axes = AxisCollection(tuple(axes), mesh_name=self.name, device_ids=self.device_ids)
+        object.__setattr__(self, "axes", axes)
 
     @property
     def shape(self) -> tuple[int, ...]:
@@ -408,6 +498,8 @@ def simple_dp_state(
 
 
 __all__ = [
+    "Axis",
+    "AxisCollection",
     "AxisSpec",
     "BoundarySnapshot",
     "BoundaryStack",
@@ -424,15 +516,18 @@ __all__ = [
     "MeshSpec",
     "Organization",
     "OwnershipTable",
+    "Partial",
     "PreservationMode",
     "ProcessGroupRegistry",
     "ProcessGroupSpec",
     "RealizationSpec",
     "RecoverySource",
+    "Replicate",
     "RegionId",
     "RegionKind",
     "ResourceEvent",
     "SourceTable",
+    "Shard",
     "StateRegion",
     "StorageRef",
     "TopologyGraph",

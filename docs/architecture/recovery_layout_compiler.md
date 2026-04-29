@@ -1,134 +1,68 @@
-# Fluid-RLC: Recovery Layout Compiler
+# Recovery Layout Compiler
 
-FluidFT now has a compiler-facing recovery API in `fluidft.recovery`.
+FluidFT's canonical implementation is now the Fluid-RLC path exposed from the
+top-level `fluidft` package. The old `fluidft.compute`, `fluidft.recovery`, and
+`fluidft.control` packages are deprecated research surfaces and are not the
+source of truth for new runtime behavior.
 
-The core problem is:
-
-```text
-Recover(S, F, P) -> (L', G', mu, certificate)
-```
-
-where `S` is the current runtime state, `F` is a fault batch, `P` is the
-recovery policy, `L'` is the recovered layout, `G'` is the recovered process
-group structure, `mu` is the migration plan, and `certificate` explains why the
-plan is safe.
-
-The user-facing code is intentionally declarative:
-
-```python
-import fluidft as fluid
-
-policy = fluid.recovery(
-    preserve=[
-        fluid.Exact("params"),
-        fluid.Exact("optimizer"),
-        fluid.Replayable("rng"),
-        fluid.Replayable("sampler"),
-        fluid.Recompute("activations"),
-    ],
-    allow=[
-        "swap",
-        "drop_replica",
-        "repartition_stage",
-        "rebalance",
-        "restore_checkpoint",
-    ],
-    objective=fluid.Minimize(
-        rollback=100,
-        lost_capacity=20,
-        recovery_time=1,
-        slowdown=10,
-    ),
-    min_replicas=2,
-)
-```
-
-The runtime/compiler state keeps axis coordinates separate from runtime
-semantics:
-
-```python
-spec = (
-    fluid.parallelism("dp", "tp", "pp")
-    .bind(fluid.data_parallel("dp"))
-    .bind(fluid.tensor_parallel("tp"))
-    .bind(fluid.pipeline_parallel("pp", state_source="dp_peer"))
-)
-
-runtime = fluid.RuntimeState(
-    training=training_state,
-    parallelism=spec,
-    regions=[
-        fluid.region("params", "params", sources=[fluid.source("dp_peer")]),
-        fluid.region("optimizer", "optimizer", sources=[fluid.source("dp_peer")]),
-    ],
-)
-```
-
-Then a control plane or sidecar reports an external fault batch:
-
-```python
-decision = fluid.recover(runtime, fluid.FaultEvent.loss(5), policy=policy)
-plan = decision.require()
-```
-
-## Algorithm
-
-`RecoverySolver.recover` implements the compiler pipeline:
-
-1. Canonicalize one event, an iterable of events, or a `FaultBatch`.
-2. Ask each registered realization for target-layout candidates.
-3. Validate each candidate's post-state with the existing transition-calculus
-   checks.
-4. Check policy admission, state-source availability, backend capabilities, and
-   transactionality.
-5. Score certified plans with `RecoveryObjective`.
-6. Return the minimum-cost `MigrationPlan` plus a `RecoveryCertificate`.
-
-The current default realizations are:
+## Contract
 
 ```text
-DataParallelRealization
-    swap, drop_replica, rebalance
-
-PipelineParallelRealization
-    exact-position repartition_stage using RepartitionStage
-
-ShardedRealization
-    checkpoint fallback for TP/CP/EP-style axes until backend lowering exists
-
-CheckpointRealization
-    final safe fallback
+Recover(LayoutState, ResourceEventBatch, RecoveryPolicy)
+  -> RecoveryPlan(target LayoutState, TransitionIR, Certificate)
 ```
 
-## Backend Honesty
+On each event batch, Fluid-RLC must either:
 
-Offline compile mode does not require backend capabilities. If a backend
-capability record is supplied, unsupported live plans are rejected. For example,
-stock PyTorch without survivor process-group rebuild support will reject a live
-`drop_replica` candidate and can fall back to checkpoint restore.
+1. commit a certified recovery plan,
+2. restore from the latest committed checkpoint, or
+3. fail closed.
 
-This is deliberate. The compiler should never claim that arbitrary live TP/PP
-resharding is executable in stock PyTorch/JAX when the backend cannot actually
-rebuild the relevant runtime safely.
+It must never continue execution in a structurally invalid layout.
 
-## Simple Training-Loop Shape
+## Canonical Pipeline
 
-`fluid.session` is an identity wrapper by default, so existing PyTorch loops can
-adopt the declarative boundary syntax without moving optimizer code into
-FluidFT:
-
-```python
-with fluid.session(policy=policy, state=runtime) as sess:
-    model, optimizer, dataloader = sess.prepare(model, optimizer, dataloader)
-
-    for batch in sess.loader(dataloader):
-        with sess.boundary("train_step"):
-            loss = model(**batch).loss
-            sess.backward(loss)
-            sess.step(optimizer)
+```text
+canonicalize events
+-> apply resource state changes
+-> ask realization plugins for target layouts
+-> certify liveness/state/memory/groups/policy/backend/transactionality
+-> score certified plans
+-> prepare/stage/commit or restart from checkpoint
 ```
 
-Real frameworks should deliver externally detected failures to `sess.recover`.
-The default executor is conservative and records transition IR; backend-specific
-executors can lower the same plan into PyTorch DDP, DTensor, DCP, TorchFT, NVRx,
-or JAX/Orbax operations.
+The planner solves for target layouts, not hand-written fault handlers. DP
+rebalance and bypass are executable in the PyTorch MVP. TP/PP/CP/EP candidates
+are real planner objects, but complex live reshapes lower to checkpoint restore
+unless a backend plugin declares and tests support.
+
+## Runtime Shape
+
+- `fluidft.api`: user session, boundary, and policy.
+- `fluidft.core`: `LayoutState`, devices, meshes, regions, sources, groups,
+  checkpoints, and events.
+- `fluidft.realization`: DP executable realization plus planning-only TP/PP/CP/EP
+  plugins.
+- `fluidft.planner`: target-layout solver and certification.
+- `fluidft.backend.pytorch`: DDP hook, variable-work sampler, DCP checkpoint
+  manager, and PyTorch object registration.
+- `fluidft.runtime`: coordinator, rank commands, lifecycle state, and
+  heartbeats.
+- `fluidft.launcher` / `fluidft.cli`: local launch and operator controls.
+
+## First Acceptance Target
+
+The first complete proof is local PyTorch DDP on CPU/gloo:
+
+```bash
+../.venv/bin/python -m fluidft.launcher.fluidrun \
+  --nproc-per-node 2 \
+  --job tiny-ddp \
+  -- ../.venv/bin/python examples/tiny_ddp/train.py \
+  --config examples/tiny_ddp/policy.yaml
+```
+
+This validates the coordinator, launcher, PyTorch registration, weighted hook,
+sampler, boundary snapshots, checkpoint registry, and rank heartbeat path. Slurm
+GPU validation is a later environment-specific proof, not the first acceptance
+gate.

@@ -121,15 +121,7 @@ class Coordinator:
 
     def plan_dry_run(self, job_id: str, body: dict[str, Any]) -> dict[str, Any]:
         job = self.jobs.setdefault(job_id, JobState(job_id))
-        plan = {
-            "epoch": job.epoch,
-            "command": "DRY_RUN",
-            "event": body.get("event", body),
-            "candidates": [
-                {"action": "REBALANCE_WORK", "accepted": True},
-                {"action": "RESTORE_CHECKPOINT", "accepted": bool(self._latest(job))},
-            ],
-        }
+        plan = _plan_from_job(job, body.get("event", body))
         job.last_plan = plan
         self._save()
         return plan
@@ -211,6 +203,7 @@ class Coordinator:
 
     def _derive_command(self, job: JobState, event: dict[str, Any]) -> None:
         kind = str(event.get("kind", ""))
+        job.last_plan = _plan_from_job(job, event)
         if kind == "degrade":
             weights = {str(rank): 1.0 for rank in job.ranks}
             weights[str(event.get("rank"))] = float(event.get("alpha", 1.0))
@@ -226,7 +219,7 @@ class Coordinator:
             for rank in job.ranks:
                 job.commands.setdefault(str(rank), []).append(command)
             job.epoch += 1
-            job.last_plan = {"chosen": "REBALANCE_WORK", "command": command}
+            job.last_plan = {**(job.last_plan or {}), "command": command}
         elif kind == "loss":
             rank = str(event.get("rank"))
             command = {
@@ -238,7 +231,7 @@ class Coordinator:
                 if target_rank != rank:
                     job.commands.setdefault(str(target_rank), []).append(command)
             job.epoch += 1
-            job.last_plan = {"chosen": "RESTORE_CHECKPOINT", "command": command}
+            job.last_plan = {**(job.last_plan or {}), "command": command}
 
     def _latest(self, job: JobState) -> dict[str, Any] | None:
         committed = [c for c in job.checkpoints if c.get("status") == "committed"]
@@ -318,3 +311,40 @@ if __name__ == "__main__":
 
 
 __all__ = ["Coordinator", "JobState", "main"]
+
+
+def _plan_from_job(job: JobState, event: dict[str, Any]) -> dict[str, Any]:
+    import fluidft as fluid
+
+    world_size = max(1, len(job.ranks))
+    state = fluid.simple_dp_state(world_size, policy=fluid.RecoveryPolicy())
+    checkpoint_records = tuple(
+        fluid.CheckpointRecord(
+            id=str(item["id"]),
+            path=str(item.get("path", item["id"])),
+            step=int(item.get("step", 0)),
+            epoch=int(item.get("epoch", job.epoch)),
+            status=fluid.CheckpointStatus(str(item.get("status", "requested"))),
+        )
+        for item in job.checkpoints
+    )
+    if checkpoint_records:
+        from dataclasses import replace
+
+        state = replace(state, epoch=job.epoch, checkpoints=fluid.CheckpointRegistry(checkpoint_records))
+    kind = str(event.get("kind", "user_requested_replan"))
+    if kind == "loss":
+        resource_event = fluid.ResourceEvent.loss(str(event.get("rank", "0")))
+    elif kind == "degrade":
+        resource_event = fluid.ResourceEvent.degrade(str(event.get("rank", "0")), float(event.get("alpha", 1.0)))
+    else:
+        resource_event = fluid.ResourceEvent(
+            id=f"{kind}:{len(job.events)}",
+            kind=kind,
+            subject=str(event.get("rank", "0")),
+        )
+    decision = fluid.recover(state, resource_event)
+    payload = decision.as_dict()
+    payload["epoch"] = job.epoch
+    payload["command"] = "DRY_RUN"
+    return payload

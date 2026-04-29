@@ -8,7 +8,7 @@ from typing import Any, Iterable
 
 from fluidft.api.boundary import Boundary, BoundarySnapshot
 from fluidft.api.policy import RecoveryPolicy
-from fluidft.core.state import LayoutState, ResourceEvent, simple_dp_state
+from fluidft.core.state import LayoutState, MeshSpec, RealizationSpec, ResourceEvent, simple_dp_state
 from fluidft.planner.solver import RecoveryDecision, RecoverySolver
 
 
@@ -37,10 +37,22 @@ class FluidSession:
 
     def register_mesh(self, mesh: Any) -> Any:
         self._objects["mesh"] = mesh
+        if self.state is not None and isinstance(mesh, MeshSpec):
+            from dataclasses import replace
+            from fluidft.core.state import Organization
+
+            self.state = replace(self.state, organization=Organization(meshes={mesh.name: mesh}))
         return mesh
 
     def realize(self, realization: Any) -> Any:
         self._objects.setdefault("realizations", []).append(realization)
+        if self.state is not None:
+            from dataclasses import replace
+
+            self.state = replace(
+                self.state,
+                realizations=(*self.state.realizations, _realization_spec(realization)),
+            )
         return realization
 
     def prepare(self, *objects: Any, **named: Any):
@@ -82,6 +94,7 @@ class FluidSession:
                 "optimizer": prepared.optimizer,
                 "scheduler": prepared.scheduler,
                 "loader": prepared.loader,
+                "sampler": prepared.sampler,
                 "ddp_state": prepared.ddp_state,
             }
         )
@@ -167,6 +180,16 @@ def session(
         backend=backend,
         job_name=job_name,
         state=state,
+    )
+
+
+def _realization_spec(realization: Any) -> RealizationSpec:
+    return RealizationSpec(
+        name=str(getattr(realization, "name", getattr(realization, "kind", "custom"))),
+        kind=str(getattr(realization, "kind", getattr(realization, "name", "custom"))),
+        axes=tuple(getattr(realization, "axes", ())),
+        params=dict(getattr(realization, "params", {}) or {}),
+        backend=str(getattr(realization, "backend", "pytorch")),
     )
 
 

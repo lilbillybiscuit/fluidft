@@ -27,6 +27,16 @@ policy:
     assert policy.objective.rollback == 10
 
 
+def test_mesh_builder_keeps_axis_names_separate_from_realizations():
+    mesh = fluid.MeshSpec("train").axes(dp=fluid.Axis(2), tp=fluid.Axis(4))
+    assert mesh.shape == (2, 4)
+    assert mesh.axis_names == ("dp", "tp")
+    tp = fluid.TensorParallel(axis="tp", placements={"weight": fluid.Shard(dim=1)})
+    assert tp.kind == "tensor_parallel"
+    assert tp.axes == ("tp",)
+    assert tp.params["placements"]["weight"] == fluid.Shard(dim=1)
+
+
 def test_rebalance_degraded_rank_is_executable_offline():
     policy = fluid.RecoveryPolicy(allow=[fluid.Allow.RebalanceWork])
     state = fluid.simple_dp_state(2, policy=policy)
@@ -69,6 +79,23 @@ def test_sampler_weights_are_serializable():
     state = sampler.state_dict()
     sampler.load_state_dict(state)
     assert sampler.local_batch_size() == 0
+
+
+def test_sampler_fixed_microbatch_mode_is_serializable():
+    sampler = fluid.FluidDistributedSampler(
+        dataset=list(range(32)),
+        rank=1,
+        world_size=2,
+        global_batch=4,
+        batch_mode="fixed_micro",
+    )
+    sampler.set_rank_weights({0: 1.0, 1: 0.0})
+    assert sampler.local_batch_size() == 4
+    state = sampler.state_dict()
+    restored = fluid.FluidDistributedSampler(list(range(32)), rank=1, world_size=2, global_batch=1)
+    restored.load_state_dict(state)
+    assert restored.batch_mode == "fixed_micro"
+    assert restored.global_batch == 4
 
 
 def test_severe_degrade_can_bypass_unit():

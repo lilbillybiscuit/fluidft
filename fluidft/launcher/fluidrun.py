@@ -39,6 +39,7 @@ def main(argv: list[str] | None = None) -> None:
         parser.error("worker command is required")
 
     port = args.coordinator_port or _free_port()
+    master_port = _free_port()
     coord = subprocess.Popen(
         [
             sys.executable,
@@ -64,6 +65,8 @@ def main(argv: list[str] | None = None) -> None:
                     "RANK": str(rank),
                     "LOCAL_RANK": str(rank),
                     "WORLD_SIZE": str(args.nproc_per_node),
+                    "MASTER_ADDR": "127.0.0.1",
+                    "MASTER_PORT": str(master_port),
                     "FLUID_COORDINATOR_URL": url,
                     "FLUID_JOB_ID": args.job,
                 }
