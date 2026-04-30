@@ -1,0 +1,36 @@
+policy:
+  preserve:
+    params: exact
+    optimizer: exact
+    scheduler: exact
+    rng: replayable
+    sampler: replayable
+    activations: recompute
+
+  allow:
+    - rebalance_work
+    - bypass_unit
+    - drop_structural_unit
+    - swap_spare
+    - reshard
+    - restore_checkpoint
+
+  admission:
+    mode: bundle
+    unit: replica
+
+  propagation:
+    order: [local, scoped, cohort]
+    max_fragments: 4
+
+  objective:
+    rollback: 100
+    lost_capacity: 20
+    steady_state_slowdown: 10
+    recovery_time: 1
+    heterogeneity: 5
+    data_movement: 0.1
+    risk: 1
+
+  fallback:
+    type: latest_committed_checkpoint
