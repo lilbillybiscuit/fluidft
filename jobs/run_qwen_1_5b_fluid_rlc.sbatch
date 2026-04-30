@@ -5,7 +5,7 @@
 #SBATCH --ntasks-per-node=1
 #SBATCH --cpus-per-task=8
 #SBATCH --gres=gpu:1
-#SBATCH --mem=96G
+#SBATCH --mem-per-cpu=12G
 #SBATCH --time=01:00:00
 #SBATCH --output=jobs/logs/qwen_1_5b_fluid_rlc_%j.out
 #SBATCH --error=jobs/logs/qwen_1_5b_fluid_rlc_%j.err
@@ -94,7 +94,7 @@ raise SystemExit(f"coordinator did not become reachable: {url}")
 PY
 
 if [[ "${NPROC_PER_NODE}" -gt 1 ]]; then
-  srun --nodes=1 \
+  env -u SLURM_MEM_PER_NODE -u SLURM_MEM_PER_GPU srun --nodes=1 \
     --ntasks=1 \
     --cpus-per-task="${SLURM_CPUS_PER_TASK}" \
     --gres="gpu:${NPROC_PER_NODE}" \
@@ -116,7 +116,7 @@ if [[ "${NPROC_PER_NODE}" -gt 1 ]]; then
       --checkpoint-timeout "${CHECKPOINT_TIMEOUT}" \
       --device cuda
 else
-  srun --nodes=1 \
+  env -u SLURM_MEM_PER_NODE -u SLURM_MEM_PER_GPU srun --nodes=1 \
     --ntasks=1 \
     --cpus-per-task="${SLURM_CPUS_PER_TASK}" \
     --gres=gpu:1 \
