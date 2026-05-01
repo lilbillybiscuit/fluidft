@@ -5,3 +5,44 @@ __pycache__/
 *.egg-info/
 .ipynb_checkpoints/
 *.tfevents.*
+
+# vendored upstream forks: ignore build artifacts, venvs, caches
+vendor/pytorch/.venv/
+vendor/pytorch/build/
+vendor/pytorch/build_caffe2/
+vendor/pytorch/dist/
+vendor/pytorch/torch.egg-info/
+vendor/pytorch/torch/_C*.so
+vendor/pytorch/torch/_C_flatbuffer*.so
+vendor/pytorch/torch/lib/lib*.so
+vendor/pytorch/torch/lib/lib*.so.*
+vendor/pytorch/torch/lib/*.dylib
+vendor/pytorch/torch/lib/*.dll
+vendor/pytorch/torch/lib/cmake/
+vendor/pytorch/torch/include/
+vendor/pytorch/torch/bin/
+vendor/pytorch/torch/share/
+vendor/pytorch/torch/version.py
+vendor/pytorch/.gradle/
+vendor/pytorch/.eggs/
+vendor/pytorch/test/cpp/
+vendor/pytorch/compile_commands.json
+vendor/pytorch/CMakeCache.txt
+
+vendor/jax/.venv/
+vendor/jax/dist/
+vendor/jax/build/
+vendor/jax/bazel-*
+vendor/jax/jaxlib/dist/
+vendor/jax/jaxlib.egg-info/
+vendor/jax/jax.egg-info/
+
+# vendored upstream third_party libs we don't compile against (USE_*=0 in our build).
+# Re-fetch if you flip the flag: see .gitmodules for upstream URL + SHA.
+vendor/pytorch/third_party/flash-attention/
+vendor/pytorch/third_party/fbgemm/
+vendor/pytorch/third_party/XNNPACK/
+vendor/pytorch/third_party/kineto/
+vendor/pytorch/third_party/ideep/
+vendor/pytorch/third_party/composable_kernel/
+vendor/pytorch/third_party/onnx/
