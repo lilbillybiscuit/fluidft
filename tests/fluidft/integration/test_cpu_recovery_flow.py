@@ -153,7 +153,11 @@ def test_executor_dispatches_new_ops_with_no_backend():
     assert decision.plan is not None
 
     session = _StubSession(decision.plan.target_state)
-    executor = RecoveryPlanExecutor(session=session, backend=None, allow_exit=False)
+    # No backend installed: opt into lenient handler dispatch so transfer
+    # ops record-and-skip rather than raising under the new strict default.
+    executor = RecoveryPlanExecutor(
+        session=session, backend=None, allow_exit=False, strict_handlers=False
+    )
     record = executor.execute(decision.plan)
     assert record.committed
     op_kinds = [op.kind for op in record.ops]
@@ -182,7 +186,11 @@ def test_executor_dispatches_same_shape_swap_with_spare():
     assert decision.plan.action in {"tp_same_shape_swap", "tp_reduced_shape_repair", "swap_spare"}
 
     session = _StubSession(decision.plan.target_state)
-    executor = RecoveryPlanExecutor(session=session, backend=None, allow_exit=False)
+    # No backend installed: opt into lenient handler dispatch so transfer
+    # ops record-and-skip rather than raising under the new strict default.
+    executor = RecoveryPlanExecutor(
+        session=session, backend=None, allow_exit=False, strict_handlers=False
+    )
     record = executor.execute(decision.plan)
     assert record.committed
     op_kinds = [op.kind for op in record.ops]

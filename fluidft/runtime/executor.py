@@ -42,15 +42,18 @@ class RecoveryPlanExecutor:
         session: Any | None = None,
         backend: Any | None = None,
         allow_exit: bool = False,
-        strict_handlers: bool = False,
+        strict_handlers: bool = True,
     ) -> None:
         self.session = session
         self.backend = backend
         self.allow_exit = bool(allow_exit)
-        # When True, transfer ops (copy_region, copy_shard_from_peer,
-        # repartition_region) that lack a backend installer raise instead of
-        # silently recording. Production launchers should set this; tests and
-        # planning-only flows leave it False.
+        # When True (the default), transfer ops (copy_region,
+        # copy_shard_from_peer, repartition_region) that lack a backend
+        # installer raise instead of silently recording. The thesis's
+        # "no silent fallback" contract is what this enforces; planner-only
+        # tests, simulators, and any flow that constructs the executor
+        # without a real backend installed should pass ``strict_handlers=False``
+        # explicitly so the intent is visible at the call site.
         self.strict_handlers = bool(strict_handlers)
         self.records: list[RecoveryExecutionRecord] = []
         self.staging = StagingArea()

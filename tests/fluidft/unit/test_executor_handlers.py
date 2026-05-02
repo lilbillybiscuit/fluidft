@@ -134,14 +134,26 @@ def test_rebind_region_replaces_ranks(sess, executor):
 
 
 # --- COPY_REGION / REPARTITION_REGION (no backend) ----------------------------
+# These two tests exercise the lenient handler path explicitly: with
+# ``strict_handlers=False`` (opt-in since the new strict default landed),
+# transfer ops without a backend installer record-and-skip rather than
+# raising. The corresponding strict-mode behavior is covered by
+# ``test_copy_region_strict_raises_without_backend`` and
+# ``test_repartition_region_strict_raises_without_backend`` below.
 
-def test_copy_region_records_without_backend(executor):
+def _lenient_executor(sess):
+    return fluid.RecoveryPlanExecutor(session=sess, strict_handlers=False)
+
+
+def test_copy_region_records_without_backend(sess):
+    executor = _lenient_executor(sess)
     out = executor._dispatch(fluid.TransitionIROp("cr", fluid.OpKind.COPY_REGION, {"region": "p1"}))
     assert out.status == "recorded"
     assert "no backend" in out.detail["reason"]
 
 
-def test_repartition_region_records_without_backend(executor):
+def test_repartition_region_records_without_backend(sess):
+    executor = _lenient_executor(sess)
     out = executor._dispatch(fluid.TransitionIROp("rp", fluid.OpKind.REPARTITION_REGION, {"region": "p1"}))
     assert out.status == "recorded"
 
