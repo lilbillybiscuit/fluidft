@@ -1,4 +1,4 @@
-# Fluid-RLC Invariants
+# FluidFT Invariants
 
 1. No failed device appears in the active target layout.
 2. No transition commits unless every critical target region has a source.

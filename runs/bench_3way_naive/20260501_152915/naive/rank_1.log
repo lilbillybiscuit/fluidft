@@ -1,0 +1,18 @@
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<00:34,  9.84it/s]Loading weights:   1%|          | 2/339 [00:00<00:38,  8.81it/s]Loading weights:  22%|██▏       | 76/339 [00:00<00:00, 311.02it/s]Loading weights:  45%|████▌     | 153/339 [00:00<00:00, 403.58it/s]Loading weights:  57%|█████▋    | 193/339 [00:01<00:00, 163.07it/s]Loading weights:  70%|██████▉   | 237/339 [00:01<00:00, 204.78it/s]Loading weights:  84%|████████▍ | 285/339 [00:01<00:00, 250.94it/s]Loading weights:  95%|█████████▌| 323/339 [00:01<00:00, 272.83it/s]Loading weights: 100%|██████████| 339/339 [00:01<00:00, 244.14it/s]
+[rank1]:[W501 15:32:51.193895299 TCPStore.cpp:125] [c10d] recvValue failed on SocketImpl(fd=94, addr=[localhost]:33118, remote=[localhost]:43133): Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+Exception raised from recvBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:682 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f34bc77eeb0 in /home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f34a07bb4d1 in /home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d6a8cd (0x7f34a07bc8cd in /home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b47a (0x7f34a07bd47a in /home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x31e (0x7f34a07b819e in /home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f345fc9db18 in /home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdc253 (0x7f3443643253 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x94ac3 (0x7f34bd77eac3 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x1268c0 (0x7f34bd8108c0 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W501 15:32:51.197377325 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?

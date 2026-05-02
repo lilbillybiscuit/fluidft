@@ -91,6 +91,26 @@ def _parse_alloc_tres(alloc_tres: str) -> Counter[str]:
     return allocated
 
 
+def _parse_int_field(record: dict[str, str], *names: str) -> int | None:
+    for name in names:
+        value = record.get(name)
+        if value is None or value.lower() in EMPTY_VALUES:
+            continue
+        try:
+            return int(float(value))
+        except ValueError:
+            continue
+    return None
+
+
+def _idle_cpus(record: dict[str, str]) -> int | None:
+    total = _parse_int_field(record, "CPUTot", "TotalCPUs")
+    allocated = _parse_int_field(record, "CPUAlloc", "AllocCPUs")
+    if total is None or allocated is None:
+        return None
+    return max(0, total - allocated)
+
+
 def _free_by_model(total: Counter[str], allocated: Counter[str]) -> tuple[Counter[str], int]:
     free: Counter[str] = Counter()
     typed_alloc = Counter({model: count for model, count in allocated.items() if model != "untyped"})
@@ -143,6 +163,9 @@ def build_summary(text: str, partition: str = "scavenge_gpu") -> dict[str, Any]:
             "partitions": sorted(_partition_names(record)),
             "gres": record.get("Gres", ""),
             "alloc_tres": record.get("AllocTRES", ""),
+            "cpu_total": _parse_int_field(record, "CPUTot", "TotalCPUs"),
+            "cpu_allocated": _parse_int_field(record, "CPUAlloc", "AllocCPUs"),
+            "idle_cpus": _idle_cpus(record),
             "total_gpus": dict(sorted(total.items())),
             "allocated_gpus": dict(sorted(allocated.items())),
             "free_gpus": dict(sorted((model, count) for model, count in free.items() if count)),
@@ -154,11 +177,16 @@ def build_summary(text: str, partition: str = "scavenge_gpu") -> dict[str, Any]:
             rejected_nodes.append(node)
             continue
         accepted_nodes.append(node)
-        if sum(free.values()) > 0:
+        schedulable = sum(free.values()) > 0 and (node["idle_cpus"] is None or node["idle_cpus"] > 0)
+        node["schedulable"] = schedulable
+        if sum(free.values()) > 0 and not schedulable:
+            node["reason"] = "no_idle_cpus"
+        if schedulable:
             eligible_nodes.append(node)
         totals_by_model.update(total)
         allocated_by_model.update(allocated)
-        free_by_model.update(free)
+        if schedulable:
+            free_by_model.update(free)
         unattributed_allocated += unattributed
     return {
         "partition": partition,

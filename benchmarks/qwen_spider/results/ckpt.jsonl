@@ -1,0 +1,8 @@
+{"step": 0, "loss": 3.1528406143188477, "seconds": 2.1035380363464355, "tokens": 55, "note": ""}
+{"step": 1, "loss": 0.9227316379547119, "seconds": 0.4927828311920166, "tokens": 105, "note": ""}
+{"step": 2, "loss": 0.8812468647956848, "seconds": 0.2767140865325928, "tokens": 66, "note": ""}
+{"step": 3, "loss": 0.5071304440498352, "seconds": 0.2611410617828369, "tokens": 81, "note": ""}
+{"step": 4, "loss": 1.176608681678772, "seconds": 0.25270557403564453, "tokens": 66, "note": "recovered:ckpt:drop_structural_unit:ops=4"}
+{"step": 5, "loss": 1.8053343296051025, "seconds": 0.3848130702972412, "tokens": 66, "note": ""}
+{"step": 6, "loss": 1.6599310636520386, "seconds": 0.24633026123046875, "tokens": 85, "note": ""}
+{"step": 7, "loss": 1.165177345275879, "seconds": 0.2487502098083496, "tokens": 70, "note": ""}

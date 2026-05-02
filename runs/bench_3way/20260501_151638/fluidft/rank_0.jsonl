@@ -1,0 +1,34 @@
+{"ts": 1777648598.7332923, "event": "boot", "rank": 0, "world": 8, "pid": 13206}
+{"ts": 1777648608.3001432, "event": "mesh_ready", "dp_size": 2, "tp_size": 4, "dp_rank": 0, "tp_rank": 0}
+{"ts": 1777648612.8108132, "event": "model_ready"}
+{"ts": 1777648617.831781, "event": "step_committed", "step": 0, "loss": 3.312025785446167, "wall_s": 5.019424200057983}
+{"ts": 1777648618.6621559, "event": "step_committed", "step": 1, "loss": 1.4751651287078857, "wall_s": 0.8294479846954346}
+{"ts": 1777648618.8057678, "event": "step_committed", "step": 2, "loss": 0.968262255191803, "wall_s": 0.14297008514404297}
+{"ts": 1777648618.9453566, "event": "step_committed", "step": 3, "loss": 0.42616134881973267, "wall_s": 0.13906121253967285}
+{"ts": 1777648618.945463, "event": "ckpt_saved", "step": 4}
+{"ts": 1777648619.26997, "event": "step_committed", "step": 4, "loss": 0.22942940890789032, "wall_s": 0.32402849197387695}
+{"ts": 1777648619.5619812, "event": "step_committed", "step": 5, "loss": 0.21149396896362305, "wall_s": 0.29137372970581055}
+{"ts": 1777648619.6999416, "event": "step_committed", "step": 6, "loss": 0.21270257234573364, "wall_s": 0.13745403289794922}
+{"ts": 1777648619.8389037, "event": "step_committed", "step": 7, "loss": 0.21193809807300568, "wall_s": 0.1384878158569336}
+{"ts": 1777648619.8411055, "event": "ckpt_saved", "step": 8}
+{"ts": 1777648619.9774683, "event": "step_committed", "step": 8, "loss": 0.2100221961736679, "wall_s": 0.13594937324523926}
+{"ts": 1777648620.1189654, "event": "step_committed", "step": 9, "loss": 0.13083481788635254, "wall_s": 0.14110660552978516}
+{"ts": 1777648620.256305, "event": "step_committed", "step": 10, "loss": 0.09154129773378372, "wall_s": 0.13689804077148438}
+{"ts": 1777648620.3936877, "event": "step_committed", "step": 11, "loss": 0.18338003754615784, "wall_s": 0.13698053359985352}
+{"ts": 1777648620.3938088, "event": "ckpt_saved", "step": 12}
+{"ts": 1777648620.5256557, "event": "step_committed", "step": 12, "loss": 0.09115613996982574, "wall_s": 0.13144826889038086}
+{"ts": 1777648620.6630712, "event": "step_committed", "step": 13, "loss": 0.10901062935590744, "wall_s": 0.13700389862060547}
+{"ts": 1777648620.8013325, "event": "step_committed", "step": 14, "loss": 0.14681176841259003, "wall_s": 0.13785552978515625}
+{"ts": 1777648620.9398627, "event": "step_committed", "step": 15, "loss": 0.12394648790359497, "wall_s": 0.1380448341369629}
+{"ts": 1777648620.9399893, "event": "ckpt_saved", "step": 16}
+{"ts": 1777648621.0720968, "event": "step_committed", "step": 16, "loss": 0.09260599315166473, "wall_s": 0.13161349296569824}
+{"ts": 1777648621.213378, "event": "step_committed", "step": 17, "loss": 0.14856846630573273, "wall_s": 0.14087581634521484}
+{"ts": 1777648621.35216, "event": "step_committed", "step": 18, "loss": 0.1389113813638687, "wall_s": 0.13836669921875}
+{"ts": 1777648621.4847145, "event": "step_committed", "step": 19, "loss": 0.09647147357463837, "wall_s": 0.13216280937194824}
+{"ts": 1777648621.484818, "event": "ckpt_saved", "step": 20}
+{"ts": 1777648621.6218405, "event": "step_committed", "step": 20, "loss": 0.1834966540336609, "wall_s": 0.13664650917053223}
+{"ts": 1777648621.7581673, "event": "step_committed", "step": 21, "loss": 0.13722547888755798, "wall_s": 0.13590693473815918}
+{"ts": 1777648621.8900068, "event": "step_committed", "step": 22, "loss": 0.09794189035892487, "wall_s": 0.1314537525177002}
+{"ts": 1777648622.1830742, "event": "step_committed", "step": 23, "loss": 0.16866056621074677, "wall_s": 0.2926640510559082}
+{"ts": 1777648622.183182, "event": "ckpt_saved", "step": 24}
+{"ts": 1777648623.0385654, "event": "exit", "completed_steps": 24, "survived": true, "exit_for_restart": false}

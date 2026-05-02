@@ -1,0 +1,16 @@
+{"event": "sigkill_sent", "victim": 1, "pid": 59635, "ts": 1777655307.7103817}
+{"event": "sigkill_sent", "victim": 1, "pid": 59635, "ts": 1777655307.7103817, "step_at_kill": 544, "kill_index": 1, "wall_s": 90.29289174079895}
+{"event": "cohort_ready", "cohort": 2, "wall_s": 93.80330300331116, "ts": 1777655311.2210813}
+{"event": "recovery_latency_observed", "cohort": 2, "kill_index": 1, "kill_ts": 1777655307.7103817, "first_post_kill_step_ts": 1777655330.507692, "latency_s": 22.79731035232544}
+{"event": "sigkill_sent", "victim": 6, "pid": 12983, "ts": 1777655421.2954073}
+{"event": "sigkill_sent", "victim": 6, "pid": 12983, "ts": 1777655421.2954073, "step_at_kill": 1133, "kill_index": 2, "wall_s": 203.8778998851776}
+{"event": "cohort_ready", "cohort": 3, "wall_s": 207.38968563079834, "ts": 1777655424.807464}
+{"event": "recovery_latency_observed", "cohort": 3, "kill_index": 2, "kill_ts": 1777655421.2954073, "first_post_kill_step_ts": 1777655444.596127, "latency_s": 23.300719738006592}
+{"event": "sigkill_sent", "victim": 5, "pid": 28734, "ts": 1777655535.7152424}
+{"event": "sigkill_sent", "victim": 5, "pid": 28734, "ts": 1777655535.7152424, "step_at_kill": 1739, "kill_index": 3, "wall_s": 318.2976818084717}
+{"event": "cohort_ready", "cohort": 4, "wall_s": 324.81181049346924, "ts": 1777655542.229589}
+{"event": "recovery_latency_observed", "cohort": 4, "kill_index": 3, "kill_ts": 1777655535.7152424, "first_post_kill_step_ts": 1777655535.8696592, "latency_s": 0.15441679954528809}
+{"event": "sigkill_sent", "victim": 2, "pid": 43365, "ts": 1777655633.5297449}
+{"event": "sigkill_sent", "victim": 2, "pid": 43365, "ts": 1777655633.5297449, "step_at_kill": 2192, "kill_index": 4, "wall_s": 416.11218070983887}
+{"event": "cohort_ready", "cohort": 5, "wall_s": 420.1243722438812, "ts": 1777655637.5421507}
+{"event": "recovery_latency_observed", "cohort": 5, "kill_index": 4, "kill_ts": 1777655633.5297449, "first_post_kill_step_ts": 1777655658.019539, "latency_s": 24.48979425430298}

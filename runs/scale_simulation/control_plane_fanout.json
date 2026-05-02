@@ -1,0 +1,80 @@
+{
+  "nodes": 100000,
+  "trials": 200,
+  "seed": 20260501,
+  "elapsed_s": 70.3,
+  "rows": [
+    {
+      "topology": "flat rank-0",
+      "fanout": null,
+      "depth": 1,
+      "internal_forwarders": 1,
+      "root_children": 99999,
+      "push_p50_ms_median": 751.3065214421983,
+      "push_p95_ms_median": 1426.3009046014345,
+      "push_max_ms_median": 1503.0501702524525,
+      "ack_converge_ms_median": 1503.0501702524525,
+      "trials": 200
+    },
+    {
+      "topology": "fanout 16",
+      "fanout": 16,
+      "depth": 5,
+      "internal_forwarders": 4369,
+      "root_children": 16,
+      "push_p50_ms_median": 6.864375988368002,
+      "push_p95_ms_median": 9.457279130950539,
+      "push_max_ms_median": 14.516312228177965,
+      "ack_converge_ms_median": 14.516312228177965,
+      "trials": 200
+    },
+    {
+      "topology": "fanout 32",
+      "fanout": 32,
+      "depth": 4,
+      "internal_forwarders": 1057,
+      "root_children": 32,
+      "push_p50_ms_median": 5.867092879868311,
+      "push_p95_ms_median": 8.264014268698407,
+      "push_max_ms_median": 13.31445883040838,
+      "ack_converge_ms_median": 13.31445883040838,
+      "trials": 200
+    },
+    {
+      "topology": "fanout 64",
+      "fanout": 64,
+      "depth": 3,
+      "internal_forwarders": 65,
+      "root_children": 64,
+      "push_p50_ms_median": 4.967963951241863,
+      "push_p95_ms_median": 7.151339212546133,
+      "push_max_ms_median": 11.941006647863924,
+      "ack_converge_ms_median": 11.941006647863924,
+      "trials": 200
+    },
+    {
+      "topology": "fanout 128",
+      "fanout": 128,
+      "depth": 3,
+      "internal_forwarders": 129,
+      "root_children": 128,
+      "push_p50_ms_median": 5.814521642031766,
+      "push_p95_ms_median": 8.234298204486779,
+      "push_max_ms_median": 13.275254811834609,
+      "ack_converge_ms_median": 13.275254811834609,
+      "trials": 200
+    },
+    {
+      "topology": "fanout 256",
+      "fanout": 256,
+      "depth": 3,
+      "internal_forwarders": 257,
+      "root_children": 256,
+      "push_p50_ms_median": 6.840805824822326,
+      "push_p95_ms_median": 9.663598369494178,
+      "push_max_ms_median": 14.588686061569966,
+      "ack_converge_ms_median": 14.588686061569966,
+      "trials": 200
+    }
+  ]
+}

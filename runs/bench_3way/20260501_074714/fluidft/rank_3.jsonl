@@ -1,0 +1,11 @@
+{"ts": 1777621635.797263, "event": "boot", "rank": 3, "world": 8, "pid": 43037}
+{"ts": 1777621650.1616306, "event": "model_ready"}
+{"ts": 1777621663.5041118, "event": "step_committed", "step": 0, "loss": 2.884140968322754, "wall_s": 9.587408065795898}
+{"ts": 1777621672.3032546, "event": "boot", "rank": 3, "world": 8, "pid": 49633}
+{"ts": 1777621685.282011, "event": "model_ready"}
+{"ts": 1777621696.661188, "event": "step_committed", "step": 0, "loss": 2.884140968322754, "wall_s": 7.760872840881348}
+{"ts": 1777621703.744191, "event": "step_committed", "step": 1, "loss": 1.058754324913025, "wall_s": 7.081786632537842}
+{"ts": 1777621765.1110713, "event": "boot", "rank": 3, "world": 8, "pid": 57893}
+{"ts": 1777621779.2222774, "event": "model_ready"}
+{"ts": 1777621790.3874931, "event": "step_committed", "step": 0, "loss": 2.884140968322754, "wall_s": 7.421628475189209}
+{"ts": 1777621797.2454042, "event": "step_committed", "step": 1, "loss": 1.058754324913025, "wall_s": 6.8567962646484375}

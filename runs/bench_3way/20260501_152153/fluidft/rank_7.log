@@ -1,0 +1,10 @@
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:30, 11.05it/s]Loading weights:  10%|█         | 34/339 [00:00<00:02, 140.63it/s]Loading weights:  31%|███▏      | 106/339 [00:00<00:00, 357.31it/s]Loading weights:  51%|█████     | 172/339 [00:00<00:00, 460.64it/s]Loading weights:  76%|███████▌  | 257/339 [00:00<00:00, 583.54it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 497.67it/s]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:27, 12.13it/s]Loading weights:  12%|█▏        | 40/339 [00:00<00:01, 181.77it/s]Loading weights:  29%|██▉       | 100/339 [00:00<00:00, 346.07it/s]Loading weights:  54%|█████▍    | 184/339 [00:00<00:00, 523.90it/s]Loading weights:  74%|███████▍  | 251/339 [00:00<00:00, 568.61it/s]Loading weights:  99%|█████████▉| 336/339 [00:00<00:00, 659.87it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 503.53it/s]

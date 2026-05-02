@@ -1,0 +1,14 @@
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+[r0] world=8 mesh=(dp=4,pp=1,tp=2)  dtype=bf16
+[r0] after TP wrap, per-rank params=8.16 GB (tp=2)
+[r0] model loaded + TP+DP wrapped in 4.4s; per-rank params=2.04 GB
+[r0] layout: 8 devices, axes=(('dp', 4), ('tp', 2)), realizations=('data_parallel', 'tensor_parallel')
+[r0] step   0 loss=3.1528     55 tok  3502 ms 
+[r0] step   1 loss=0.9227    105 tok  495 ms 
+[r0] step   2 loss=0.8812     66 tok  422 ms 
+[r0] step   3 loss=0.5071     81 tok  260 ms 
+[r0] step   4 loss=1.1766     66 tok  249 ms 
+[r0] step   5 loss=1.8053     66 tok  373 ms 
+[r0] step   6 loss=1.6599     85 tok  250 ms 
+[r0] step   7 loss=1.1652     70 tok  249 ms 
+[r0] wrote /home/bq/projects/csproj/fluidft/benchmarks/qwen_spider/results/none.jsonl  (8 steps in 5.8s)

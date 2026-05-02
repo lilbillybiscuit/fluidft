@@ -1,0 +1,94 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 12717.52it/s]
+[rank0]:[E501 19:02:45.034755210 ProcessGroupNCCL.cpp:758] [Rank 0] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=1197, OpType=ALLREDUCE, NumelIn=544997376, NumelOut=544997376, Timeout(ms)=10000) ran for 10060 milliseconds before timing out.
+[rank0]:[E501 19:02:45.035118576 ProcessGroupNCCL.cpp:2403] [PG ID 0 PG GUID 0(default_pg) Rank 0]  failure detected by watchdog at work sequence id: 1197 PG status: last enqueued work: 1338, last completed work: 1196
+[rank0]:[E501 19:02:45.035377194 ProcessGroupNCCL.cpp:802] Stack trace of the failed collective: 
+#0 all_reduce from /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/distributed_c10d.py:3174
+#1 wrapper from /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/c10d_logger.py:83
+#2 weighted_allreduce_hook from /home/bq/projects/csproj/fluidft/fluidft/backend/pytorch/ddp_hooks.py:73
+
+[rank0]:[E501 19:02:45.035667681 ProcessGroupNCCL.cpp:2423] [PG ID 0 PG GUID 0(default_pg) Rank 0] FluidFT swallowed NCCL watchdog exception for work sequence id: 1197
+[rank0]:[E501 19:02:45.827386271 ProcessGroupNCCL.cpp:819] [Rank 0] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank0]:[E501 19:02:45.827438780 ProcessGroupNCCL.cpp:673] [Rank 0] Collective WorkNCCL(SeqNum=1198, OpType=ALLREDUCE, NumelIn=67898880, NumelOut=67898880, Timeout(ms)=10000) raised the following async exception: NCCL error: unhandled system error (run with NCCL_DEBUG=INFO for details), NCCL version 2.29.3
+ncclSystemError: System call (e.g. socket, malloc) or external library call failed or device error. 
+Last error:
+
+Exception raised from checkForNCCLErrorsInternal at /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2896 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xac (0x7f2b4f8e96bc in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x367 (0x7f2b508bb2e7 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0xb0 (0x7f2b508bdcd0 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xb20 (0x7f2b508ca4e0 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x162 (0x7f2b508ce102 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #5: <unknown function> + 0xdc253 (0x7f2b4f3fe253 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #6: <unknown function> + 0x94ac3 (0x7f2b6ed30ac3 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #7: <unknown function> + 0x1268c0 (0x7f2b6edc28c0 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[E501 19:02:45.828267355 ProcessGroupNCCL.cpp:2403] [PG ID 0 PG GUID 0(default_pg) Rank 0]  failure detected by watchdog at work sequence id: 1198 PG status: last enqueued work: 1338, last completed work: 1196
+[rank0]:[E501 19:02:45.829084162 ProcessGroupNCCL.cpp:802] Stack trace of the failed collective: 
+#0 all_reduce from /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/distributed_c10d.py:3174
+#1 wrapper from /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/c10d_logger.py:83
+#2 weighted_allreduce_hook from /home/bq/projects/csproj/fluidft/fluidft/backend/pytorch/ddp_hooks.py:73
+
+[rank0]:[E501 19:02:45.832105741 ProcessGroupNCCL.cpp:2423] [PG ID 0 PG GUID 0(default_pg) Rank 0] FluidFT swallowed NCCL watchdog exception for work sequence id: 1198
+[rank0]:[E501 19:02:45.832125050 ProcessGroupNCCL.cpp:819] [Rank 0] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank0]:[E501 19:02:45.832137259 ProcessGroupNCCL.cpp:673] [Rank 0] Collective WorkNCCL(SeqNum=1199, OpType=ALLREDUCE, NumelIn=67895296, NumelOut=67895296, Timeout(ms)=10000) raised the following async exception: NCCL error: unhandled system error (run with NCCL_DEBUG=INFO for details), NCCL version 2.29.3
+ncclSystemError: System call (e.g. socket, malloc) or external library call failed or device error. 
+Last error:
+
+Exception raised from checkForNCCLErrorsInternal at /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2896 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xac (0x7f2b4f8e96bc in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x367 (0x7f2b508bb2e7 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0xb0 (0x7f2b508bdcd0 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xb20 (0x7f2b508ca4e0 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x162 (0x7f2b508ce102 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #5: <unknown function> + 0xdc253 (0x7f2b4f3fe253 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #6: <unknown function> + 0x94ac3 (0x7f2b6ed30ac3 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #7: <unknown function> + 0x1268c0 (0x7f2b6edc28c0 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[E501 19:02:45.832912553 ProcessGroupNCCL.cpp:2403] [PG ID 0 PG GUID 0(default_pg) Rank 0]  failure detected by watchdog at work sequence id: 1199 PG status: last enqueued work: 1338, last completed work: 1196
+[rank0]:[E501 19:02:45.833111793 ProcessGroupNCCL.cpp:802] Stack trace of the failed collective: 
+#0 all_reduce from /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/distributed_c10d.py:3174
+#1 wrapper from /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/c10d_logger.py:83
+#2 weighted_allreduce_hook from /home/bq/projects/csproj/fluidft/fluidft/backend/pytorch/ddp_hooks.py:73
+
+[rank0]:[E501 19:02:45.833147446 ProcessGroupNCCL.cpp:2762] [PG ID 0 PG GUID 0(default_pg) Rank 0] First PG on this rank to signal dumping.
+[rank0]:[E501 19:03:26.396916644 ProcessGroupNCCL.cpp:1995] [PG ID 0 PG GUID 0(default_pg) Rank 0] ProcessGroupNCCL's watchdog got stuck for 30 seconds without making progress in monitoring enqueued collectives. This typically indicates a NCCL/CUDA API (e.g., CudaEventDestroy) hang blocking the watchdog, and could be triggered by another thread holding the GIL inside a CUDA api (for example, CudaEventDestroy), or other deadlock-prone behaviors.If you suspect the watchdog is not actually stuck and a longer timeout would help, you can either increase the timeout (TORCH_NCCL_HEARTBEAT_TIMEOUT_SEC) to a larger value or disable the heartbeat monitor (TORCH_NCCL_ENABLE_MONITORING=0).If either of aforementioned helps, feel free to file an issue to PyTorch about the short timeout or false positive abort; otherwise, please attempt to debug the hang. 
+[rank0]:[E501 19:03:45.833285353 ProcessGroupNCCL.cpp:819] [Rank 0] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank0]:[E501 19:03:45.833339003 ProcessGroupNCCL.cpp:833] [Rank 0] To avoid data inconsistency, we are taking the entire process down.
+[rank0]:[E501 19:03:45.833427526 ProcessGroupNCCL.cpp:2205] [PG ID 0 PG GUID 0(default_pg) Rank 0] Process group watchdog thread terminated with exception: NCCL error: unhandled system error (run with NCCL_DEBUG=INFO for details), NCCL version 2.29.3
+ncclSystemError: System call (e.g. socket, malloc) or external library call failed or device error. 
+Last error:
+
+Exception raised from checkForNCCLErrorsInternal at /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2896 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xac (0x7f2b4f8e96bc in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x367 (0x7f2b508bb2e7 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0xb0 (0x7f2b508bdcd0 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xb20 (0x7f2b508ca4e0 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x162 (0x7f2b508ce102 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #5: <unknown function> + 0xdc253 (0x7f2b4f3fe253 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #6: <unknown function> + 0x94ac3 (0x7f2b6ed30ac3 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #7: <unknown function> + 0x1268c0 (0x7f2b6edc28c0 in /lib/x86_64-linux-gnu/libc.so.6)
+
+terminate called after throwing an instance of 'c10::DistBackendError'
+  what():  [PG ID 0 PG GUID 0(default_pg) Rank 0] Process group watchdog thread terminated with exception: NCCL error: unhandled system error (run with NCCL_DEBUG=INFO for details), NCCL version 2.29.3
+ncclSystemError: System call (e.g. socket, malloc) or external library call failed or device error. 
+Last error:
+
+Exception raised from checkForNCCLErrorsInternal at /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2896 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xac (0x7f2b4f8e96bc in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::checkForNCCLErrorsInternal(std::shared_ptr<c10d::NCCLComm>&) + 0x367 (0x7f2b508bb2e7 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::WorkNCCL::checkAndSetException() + 0xb0 (0x7f2b508bdcd0 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0xb20 (0x7f2b508ca4e0 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::run() + 0x162 (0x7f2b508ce102 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #5: <unknown function> + 0xdc253 (0x7f2b4f3fe253 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #6: <unknown function> + 0x94ac3 (0x7f2b6ed30ac3 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #7: <unknown function> + 0x1268c0 (0x7f2b6edc28c0 in /lib/x86_64-linux-gnu/libc.so.6)
+
+Exception raised from run at /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2211 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xac (0x7f2b4f8e96bc in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libc10.so)
+frame #1: <unknown function> + 0xa55400 (0x7f2b50454400 in /home/bq/projects/csproj/fluidft/vendor/pytorch/torch/lib/libtorch_cuda.so)
+frame #2: <unknown function> + 0xdc253 (0x7f2b4f3fe253 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #3: <unknown function> + 0x94ac3 (0x7f2b6ed30ac3 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #4: <unknown function> + 0x1268c0 (0x7f2b6edc28c0 in /lib/x86_64-linux-gnu/libc.so.6)
+

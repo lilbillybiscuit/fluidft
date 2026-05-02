@@ -1,0 +1,8 @@
+{"step": 0, "loss": 3.1528406143188477, "seconds": 2.7348954677581787, "tokens": 55, "note": ""}
+{"step": 1, "loss": 0.9227316379547119, "seconds": 0.3271782398223877, "tokens": 105, "note": ""}
+{"step": 2, "loss": 0.8812468647956848, "seconds": 0.32494688034057617, "tokens": 66, "note": ""}
+{"step": 3, "loss": 0.5071304440498352, "seconds": 0.3790719509124756, "tokens": 81, "note": ""}
+{"step": 4, "loss": 1.176608681678772, "seconds": 0.2729825973510742, "tokens": 66, "note": "recovered:swap_spare:reshard:ops=6"}
+{"step": 5, "loss": 1.8053343296051025, "seconds": 0.36827659606933594, "tokens": 66, "note": ""}
+{"step": 6, "loss": 1.6599310636520386, "seconds": 0.2579371929168701, "tokens": 85, "note": ""}
+{"step": 7, "loss": 1.165177345275879, "seconds": 0.25220704078674316, "tokens": 70, "note": ""}

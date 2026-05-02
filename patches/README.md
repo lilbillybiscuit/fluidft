@@ -10,16 +10,16 @@ isolated, applied against a pinned upstream commit.
 |---|---|---|---|
 | 0001 | `DeviceMesh.mesh_dim_types` | First-class axis type metadata on the upstream object so the planner doesn't carry a side dict. | **Applied** (in-place to installed `torch==2.11.0+cu130`) |
 | 0002 | Cross-mesh `DTensor.redistribute` (shrink **and** grow subcases) | Remove the `NotImplementedError` at `torch/distributed/tensor/_redistribute.py:1462` and route to `_fluidft_cross_mesh_redistribute`. That helper handles two subcases: (a) **shrink** -- `target_mesh.ranks ⊆ current_mesh.ranks` -- via one allgather on the source mesh + a local slice on the target mesh, the canonical post-`Shrink` path; (b) **grow** -- `target_mesh.ranks ⊄ current_mesh.ranks` -- via `_fluidft_grow_redistribute`, which expects a bridge process group spanning `source ∪ target` and a publisher rank, then runs allgather-on-source + broadcast-on-bridge + slice-on-target. The bridge PG is supplied by `fluidft.ops.bridge_pg` through a module-level provider hook. | **Applied** (in-place to installed `torch==2.11.0+cu130`) |
-| 0003 | `ncclCommSplit`-routed PG rebuild | **Not needed for current PyTorch.** PyTorch ≥ 2.4 already exposes `dist.split_group` which routes to `ncclCommSplit`. We use it directly from `fluidft/pg.py` and `fluidft/ops.py`. *See empirical caveat below.* | **N/A** |
+| 0003 | NCCL abort-and-continue API anchor | Adds the FluidFT force-shutdown hook used after NCCL reports a hard peer failure. The Python runtime calls this before survivor-only Gloo/NCCL rebuild. Full bounded NCCL watchdog teardown still requires rebuilding the vendored fork with the C++ side of this patch. | **Applied in vendor tree / rebuild required for wheel** |
 | 0004 | Dynamic pipeline stage repartitioning | Add `redistribute_stages(new_assignment, source_state)` to `torch.distributed.pipelining` for in-place layer movement and schedule rebuild. Without this, Staged Shrink degrades to checkpoint-roundtrip (minutes). | **Pending** (P4) |
 
 ## Why we don't fork what already exists
 
-`dist.split_group` was added in PyTorch 2.4 and is the right primitive for
-`ncclCommSplit`-based PG rebuilds. Our `ReconfigurableProcessGroup` calls it
-directly with the correct `parent_pg=` / `split_ranks=` arguments and falls
-back to `abort + new_group` when split is unavailable or fails (necessary for
-hard-fault scenarios where dead ranks cannot enter the collective).
+`dist.split_group` was added in PyTorch 2.4 and remains the preferred primitive
+for `ncclCommSplit`-based PG rebuilds when the parent communicator is healthy
+enough to split. FluidFT calls it from the runtime rendezvous path and falls
+back to force-shutdown plus `new_group` when split is unavailable or fails,
+which is the expected hard-fault path after a SIGKILL.
 
 The patches we **do** carry are real upstream gaps — features that genuinely
 do not exist in stock PyTorch and that the grammar's quoted recovery latencies

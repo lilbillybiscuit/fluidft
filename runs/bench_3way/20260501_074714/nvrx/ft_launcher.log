@@ -1,0 +1,238 @@
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[2026-05-01 07:50:58,465] [INFO] [ft_launcher2383@gpu003] 
+**************************************
+Rendezvous info:
+--rdzv-backend=c10d --rdzv-endpoint=localhost:0 --rdzv-id=59f2600d-10b5-4997-8ee4-3633052fc013
+**************************************
+
+[2026-05-01 07:50:58,467] [INFO] [ft_launcher2383@gpu003] Using nproc_per_node=8.
+[2026-05-01 07:50:58,467] [WARNING] [ft_launcher2383@gpu003] 
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+[2026-05-01 07:50:58,467] [INFO] [ft_launcher2383@gpu003] Starting elastic_operator with launch configs:
+  entrypoint       : /home/bq/projects/csproj/fluidft/benchmarks/3way/run_nvrx.py
+  min_nodes        : 1
+  max_nodes        : 1
+  nproc_per_node   : 8
+  run_id           : 59f2600d-10b5-4997-8ee4-3633052fc013
+  rdzv_backend     : c10d
+  rdzv_endpoint    : localhost:0
+  rdzv_configs     : {'use_infra_group_rank': 'false', 'timeout': 900, 'join_timeout': 900, 'close_timeout': 600, 'read_timeout': 600, 'upscaling_enabled': True}
+  max_restarts     : 2
+  restart_policy   : any-failed
+  monitor_interval : 0.1
+  log_dir          : /tmp/torchelastic_nh_3axv2
+  metrics_cfg      : {}
+
+[2026-05-01 07:50:58,468] [INFO] [ft_launcher2383@gpu003] Process 2383 hosts the TCP store for the C10d rendezvous backend.
+[2026-05-01 07:50:58,469] [INFO] [ft_launcher2383@gpu003] [default] starting workers for entrypoint: python
+[2026-05-01 07:50:58,472] [INFO] [ft_launcher2383@gpu003] The node 'gpu003_2383_0' attempts to join the next round of the rendezvous '59f2600d-10b5-4997-8ee4-3633052fc013'.
+[2026-05-01 07:50:59,390] [INFO] [ft_launcher2383@gpu003] The node 'gpu003_2383_0' has joined round 0 of the rendezvous '59f2600d-10b5-4997-8ee4-3633052fc013' as rank 0 in a world of size 1.
+[2026-05-01 07:50:59,391] [INFO] [ft_launcher2383@gpu003] Environment variable 'TORCHELASTIC_ENABLE_FILE_TIMER' not found. Do not start FileTimerServer.
+[2026-05-01 07:50:59,456] [INFO] [RankMonServer2539@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 07:50:59,568] [INFO] [ft_launcher2383@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 07:50:59,571] [INFO] [ft_launcher2383@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 07:50:59,642] [INFO] [RankMonServer2542@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 07:50:59,752] [INFO] [ft_launcher2383@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 07:50:59,755] [INFO] [ft_launcher2383@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 07:50:59,821] [INFO] [RankMonServer2544@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 07:50:59,977] [INFO] [ft_launcher2383@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 07:50:59,981] [INFO] [ft_launcher2383@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 07:51:00,079] [INFO] [RankMonServer2559@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 07:51:00,191] [INFO] [ft_launcher2383@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 07:51:00,196] [INFO] [ft_launcher2383@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 07:51:00,287] [INFO] [RankMonServer2604@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 07:51:00,508] [INFO] [ft_launcher2383@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 07:51:00,512] [INFO] [ft_launcher2383@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 07:51:01,145] [INFO] [RankMonServer2625@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 07:51:01,849] [INFO] [ft_launcher2383@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 07:51:01,853] [INFO] [ft_launcher2383@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 07:51:01,923] [INFO] [RankMonServer2675@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 07:51:02,014] [INFO] [ft_launcher2383@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 07:51:02,018] [INFO] [ft_launcher2383@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 07:51:02,109] [INFO] [RankMonServer2679@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 07:51:02,263] [INFO] [ft_launcher2383@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 07:51:02,267] [INFO] [ft_launcher2383@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[2026-05-01 07:51:08,704] [INFO] [ft_launcher2383@gpu003] Local rank: 1 Nic name: mlx5_4
+[2026-05-01 07:51:08,717] [INFO] [ft_launcher2383@gpu003] Local rank: 4 Nic name: mlx5_6
+[2026-05-01 07:51:08,722] [INFO] [ft_launcher2383@gpu003] Local rank: 5 Nic name: mlx5_8
+[2026-05-01 07:51:08,723] [INFO] [ft_launcher2383@gpu003] Local rank: 3 Nic name: mlx5_0
+[2026-05-01 07:51:08,877] [INFO] [ft_launcher2383@gpu003] Local rank: 7 Nic name: mlx5_5
+[2026-05-01 07:51:08,886] [INFO] [ft_launcher2383@gpu003] Local rank: 6 Nic name: mlx5_7
+[2026-05-01 07:51:09,427] [INFO] [ft_launcher2383@gpu003] Local rank: 2 Nic name: mlx5_2
+[2026-05-01 07:51:09,432] [INFO] [ft_launcher2383@gpu003] Local rank: 0 Nic name: mlx5_1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 19431.61it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s][transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 17492.61it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 16144.94it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 16036.06it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 16238.80it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 16491.37it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 15657.63it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 16943.55it/s]
+[2026-05-01 07:51:29,058] [ALWAYS] [RankMonServer.Restarter] [NestedRestarter] name=[InJob] state=initialize
+[2026-05-01 07:51:38,879] [INFO] [RankMonServer2542@gpu003:1] Started periodic restart check.
+[2026-05-01 07:51:38,941] [ERROR] [ft_launcher2383@gpu003] failed (exitcode: -9) local_rank: 1 (pid: 2695) of binary: /home/bq/projects/csproj/fluidft/.venv/bin/python
+[2026-05-01 07:51:38,942] [INFO] [ft_launcher2383@gpu003] [default] Worker group UNHEALTHY. 2/2 attempts left; will restart worker group
+[2026-05-01 07:51:38,942] [INFO] [ft_launcher2383@gpu003] Stopping workers... Timeout = 30 sec.
+[2026-05-01 07:51:38,943] [INFO] [RankMonServer2539@gpu003:0] Received request from launcher to close worker IPC connection
+[2026-05-01 07:51:38,944] [ALWAYS] [RankMonServer.Restarter] [NestedRestarter] name=[InJob] state=handling stage=starting
+[2026-05-01 07:51:38,944] [INFO] [RankMonServer2539@gpu003:0] Started periodic restart check.
+[2026-05-01 07:51:38,944] [INFO] [RankMonServer2542@gpu003:<none>] Received request from launcher to close worker IPC connection
+[2026-05-01 07:51:38,944] [WARNING] [RankMonServer2542@gpu003:<none>] No active connection to close
+[2026-05-01 07:51:38,944] [INFO] [RankMonServer2544@gpu003:2] Received request from launcher to close worker IPC connection
+[2026-05-01 07:51:38,944] [INFO] [RankMonServer2559@gpu003:3] Received request from launcher to close worker IPC connection
+[2026-05-01 07:51:38,944] [INFO] [RankMonServer2544@gpu003:2] Started periodic restart check.
+[2026-05-01 07:51:38,944] [INFO] [RankMonServer2604@gpu003:4] Received request from launcher to close worker IPC connection
+[2026-05-01 07:51:38,944] [WARNING] [ft_launcher2383@gpu003] Sending process 2687 closing signal SIGTERM
+[2026-05-01 07:51:38,944] [INFO] [RankMonServer2559@gpu003:3] Started periodic restart check.
+[2026-05-01 07:51:38,944] [INFO] [RankMonServer2625@gpu003:5] Received request from launcher to close worker IPC connection
+[2026-05-01 07:51:38,944] [INFO] [RankMonServer2675@gpu003:6] Received request from launcher to close worker IPC connection
+[2026-05-01 07:51:38,944] [INFO] [RankMonServer2604@gpu003:4] Started periodic restart check.
+[2026-05-01 07:51:38,945] [INFO] [RankMonServer2675@gpu003:6] Started periodic restart check.
+[2026-05-01 07:51:38,945] [INFO] [RankMonServer2625@gpu003:5] Started periodic restart check.
+[2026-05-01 07:51:38,945] [WARNING] [ft_launcher2383@gpu003] Sending process 2696 closing signal SIGTERM
+[2026-05-01 07:51:38,946] [INFO] [RankMonServer2679@gpu003:7] Received request from launcher to close worker IPC connection
+[2026-05-01 07:51:38,946] [INFO] [RankMonServer2679@gpu003:7] Started periodic restart check.
+[2026-05-01 07:51:38,947] [WARNING] [ft_launcher2383@gpu003] Sending process 2697 closing signal SIGTERM
+[2026-05-01 07:51:38,953] [WARNING] [ft_launcher2383@gpu003] Sending process 2698 closing signal SIGTERM
+[2026-05-01 07:51:38,955] [WARNING] [ft_launcher2383@gpu003] Sending process 2699 closing signal SIGTERM
+[2026-05-01 07:51:38,955] [WARNING] [ft_launcher2383@gpu003] Sending process 2700 closing signal SIGTERM
+[2026-05-01 07:51:38,956] [WARNING] [ft_launcher2383@gpu003] Sending process 2701 closing signal SIGTERM
+[2026-05-01 07:51:40,450] [INFO] [ft_launcher2383@gpu003] The node 'gpu003_2383_0' attempts to join the next round of the rendezvous '59f2600d-10b5-4997-8ee4-3633052fc013'.
+[2026-05-01 07:51:41,826] [INFO] [ft_launcher2383@gpu003] The node 'gpu003_2383_0' has joined round 1 of the rendezvous '59f2600d-10b5-4997-8ee4-3633052fc013' as rank 0 in a world of size 1.
+[2026-05-01 07:51:41,828] [INFO] [ft_launcher2383@gpu003] Environment variable 'TORCHELASTIC_ENABLE_FILE_TIMER' not found. Do not start FileTimerServer.
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[2026-05-01 07:51:49,267] [INFO] [ft_launcher2383@gpu003] Local rank: 2 Nic name: mlx5_2
+[2026-05-01 07:51:49,494] [INFO] [ft_launcher2383@gpu003] Local rank: 5 Nic name: mlx5_8
+[2026-05-01 07:51:49,521] [INFO] [ft_launcher2383@gpu003] Local rank: 4 Nic name: mlx5_6
+[2026-05-01 07:51:49,530] [INFO] [ft_launcher2383@gpu003] Local rank: 7 Nic name: mlx5_5
+[2026-05-01 07:51:49,551] [INFO] [ft_launcher2383@gpu003] Local rank: 1 Nic name: mlx5_4
+[2026-05-01 07:51:49,697] [INFO] [ft_launcher2383@gpu003] Local rank: 6 Nic name: mlx5_7
+[2026-05-01 07:51:50,101] [INFO] [ft_launcher2383@gpu003] Local rank: 3 Nic name: mlx5_0
+[2026-05-01 07:51:50,105] [INFO] [ft_launcher2383@gpu003] Local rank: 0 Nic name: mlx5_1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 18180.38it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 21683.10it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 20036.77it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 17075.61it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 16415.02it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 22736.08it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 17732.58it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 21488.12it/s]
+[2026-05-01 07:52:09,849] [INFO] [RankMonServer2679@gpu003:7] Periodic restart check task cancelled.
+[2026-05-01 07:52:09,851] [INFO] [RankMonServer2675@gpu003:6] Periodic restart check task cancelled.
+[2026-05-01 07:52:09,853] [INFO] [RankMonServer2625@gpu003:5] Periodic restart check task cancelled.
+[2026-05-01 07:52:09,854] [INFO] [RankMonServer2604@gpu003:4] Periodic restart check task cancelled.
+[2026-05-01 07:52:09,856] [INFO] [RankMonServer2559@gpu003:3] Periodic restart check task cancelled.
+[2026-05-01 07:52:09,858] [INFO] [RankMonServer2544@gpu003:2] Periodic restart check task cancelled.
+[2026-05-01 07:52:09,858] [INFO] [RankMonServer2539@gpu003:0] Periodic restart check task cancelled.
+[2026-05-01 07:52:09,858] [ALWAYS] [RankMonServer.Restarter] [NestedRestarter] name=[InJob] state=handling stage=completed
+[2026-05-01 07:52:09,859] [INFO] [RankMonServer2542@gpu003:1] Periodic restart check task cancelled.
+[rank3]:[E501 07:52:50.240982572 ProcessGroupNCCL.cpp:685] [Rank 3] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=481, OpType=BROADCAST, NumelIn=128, NumelOut=128, Timeout(ms)=20000) ran for 20069 milliseconds before timing out.
+[rank3]:[E501 07:52:50.241393530 ProcessGroupNCCL.cpp:2252] [PG ID 0 PG GUID 0(default_pg) Rank 3]  failure detected by watchdog at work sequence id: 481 PG status: last enqueued work: 481, last completed work: 480
+[rank3]:[E501 07:52:50.241415894 ProcessGroupNCCL.cpp:732] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank3]:[E501 07:52:50.241472068 ProcessGroupNCCL.cpp:2584] [PG ID 0 PG GUID 0(default_pg) Rank 3] First PG on this rank to signal dumping.
+[rank6]:[E501 07:52:50.541467508 ProcessGroupNCCL.cpp:1806] [PG ID 0 PG GUID 0(default_pg) Rank 6] Observed flight recorder dump signal from another rank via TCPStore.
+[rank6]:[E501 07:52:50.541613377 ProcessGroupNCCL.cpp:1870] [PG ID 0 PG GUID 0(default_pg) Rank 6] Received a dump signal due to a collective timeout from  rank 3 and we will try our best to dump the debug info. Last enqueued NCCL work: 481, last completed NCCL work: 480.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank6]:[E501 07:52:50.541817514 ProcessGroupNCCL.cpp:1589] [PG ID 0 PG GUID 0(default_pg) Rank 6] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank6]:[E501 07:52:50.574408743 ProcessGroupNCCL.cpp:685] [Rank 6] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=481, OpType=BROADCAST, NumelIn=128, NumelOut=128, Timeout(ms)=20000) ran for 20095 milliseconds before timing out.
+[rank6]:[E501 07:52:50.574710466 ProcessGroupNCCL.cpp:2252] [PG ID 0 PG GUID 0(default_pg) Rank 6]  failure detected by watchdog at work sequence id: 481 PG status: last enqueued work: 481, last completed work: 480
+[rank6]:[E501 07:52:50.574722254 ProcessGroupNCCL.cpp:732] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank2]:[E501 07:52:50.641475963 ProcessGroupNCCL.cpp:685] [Rank 2] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=481, OpType=BROADCAST, NumelIn=128, NumelOut=128, Timeout(ms)=20000) ran for 20074 milliseconds before timing out.
+[rank2]:[E501 07:52:50.641771838 ProcessGroupNCCL.cpp:2252] [PG ID 0 PG GUID 0(default_pg) Rank 2]  failure detected by watchdog at work sequence id: 481 PG status: last enqueued work: 481, last completed work: 480
+[rank2]:[E501 07:52:50.641790225 ProcessGroupNCCL.cpp:732] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank2]:[E501 07:52:50.641841032 ProcessGroupNCCL.cpp:2584] [PG ID 0 PG GUID 0(default_pg) Rank 2] First PG on this rank to signal dumping.
+[rank1]:[E501 07:52:50.643726336 ProcessGroupNCCL.cpp:685] [Rank 1] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=481, OpType=BROADCAST, NumelIn=128, NumelOut=128, Timeout(ms)=20000) ran for 20093 milliseconds before timing out.
+[rank1]:[E501 07:52:50.644028951 ProcessGroupNCCL.cpp:2252] [PG ID 0 PG GUID 0(default_pg) Rank 1]  failure detected by watchdog at work sequence id: 481 PG status: last enqueued work: 481, last completed work: 480
+[rank1]:[E501 07:52:50.644048431 ProcessGroupNCCL.cpp:732] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank1]:[E501 07:52:50.644154891 ProcessGroupNCCL.cpp:2584] [PG ID 0 PG GUID 0(default_pg) Rank 1] First PG on this rank to signal dumping.
+[rank5]:[E501 07:52:50.644950587 ProcessGroupNCCL.cpp:685] [Rank 5] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=481, OpType=BROADCAST, NumelIn=128, NumelOut=128, Timeout(ms)=20000) ran for 20099 milliseconds before timing out.
+[rank5]:[E501 07:52:50.645303868 ProcessGroupNCCL.cpp:2252] [PG ID 0 PG GUID 0(default_pg) Rank 5]  failure detected by watchdog at work sequence id: 481 PG status: last enqueued work: 481, last completed work: 480
+[rank5]:[E501 07:52:50.645322626 ProcessGroupNCCL.cpp:732] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank5]:[E501 07:52:50.645376838 ProcessGroupNCCL.cpp:2584] [PG ID 0 PG GUID 0(default_pg) Rank 5] First PG on this rank to signal dumping.
+[rank4]:[E501 07:52:50.648224258 ProcessGroupNCCL.cpp:685] [Rank 4] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=481, OpType=BROADCAST, NumelIn=128, NumelOut=128, Timeout(ms)=20000) ran for 20079 milliseconds before timing out.
+[rank4]:[E501 07:52:50.648567544 ProcessGroupNCCL.cpp:2252] [PG ID 0 PG GUID 0(default_pg) Rank 4]  failure detected by watchdog at work sequence id: 481 PG status: last enqueued work: 481, last completed work: 480
+[rank4]:[E501 07:52:50.648582627 ProcessGroupNCCL.cpp:732] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank4]:[E501 07:52:50.648644850 ProcessGroupNCCL.cpp:2584] [PG ID 0 PG GUID 0(default_pg) Rank 4] First PG on this rank to signal dumping.
+[rank7]:[E501 07:52:50.650017594 ProcessGroupNCCL.cpp:685] [Rank 7] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=481, OpType=BROADCAST, NumelIn=128, NumelOut=128, Timeout(ms)=20000) ran for 20059 milliseconds before timing out.
+[rank7]:[E501 07:52:50.650296213 ProcessGroupNCCL.cpp:2252] [PG ID 0 PG GUID 0(default_pg) Rank 7]  failure detected by watchdog at work sequence id: 481 PG status: last enqueued work: 481, last completed work: 480
+[rank7]:[E501 07:52:50.650313068 ProcessGroupNCCL.cpp:732] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank7]:[E501 07:52:50.650405838 ProcessGroupNCCL.cpp:2584] [PG ID 0 PG GUID 0(default_pg) Rank 7] First PG on this rank to signal dumping.
+[rank1]:[E501 07:52:50.791239260 ProcessGroupNCCL.cpp:1870] [PG ID 0 PG GUID 0(default_pg) Rank 1] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 481, last completed NCCL work: 480.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank4]:[E501 07:52:50.791268364 ProcessGroupNCCL.cpp:1870] [PG ID 0 PG GUID 0(default_pg) Rank 4] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 481, last completed NCCL work: 480.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank7]:[E501 07:52:50.791268805 ProcessGroupNCCL.cpp:1870] [PG ID 0 PG GUID 0(default_pg) Rank 7] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 481, last completed NCCL work: 480.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank2]:[E501 07:52:50.791282896 ProcessGroupNCCL.cpp:1870] [PG ID 0 PG GUID 0(default_pg) Rank 2] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 481, last completed NCCL work: 480.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank5]:[E501 07:52:50.791303016 ProcessGroupNCCL.cpp:1870] [PG ID 0 PG GUID 0(default_pg) Rank 5] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 481, last completed NCCL work: 480.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank1]:[E501 07:52:50.791427694 ProcessGroupNCCL.cpp:1589] [PG ID 0 PG GUID 0(default_pg) Rank 1] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank2]:[E501 07:52:50.791459261 ProcessGroupNCCL.cpp:1589] [PG ID 0 PG GUID 0(default_pg) Rank 2] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank4]:[E501 07:52:50.791452251 ProcessGroupNCCL.cpp:1589] [PG ID 0 PG GUID 0(default_pg) Rank 4] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank7]:[E501 07:52:50.791452220 ProcessGroupNCCL.cpp:1589] [PG ID 0 PG GUID 0(default_pg) Rank 7] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank5]:[E501 07:52:50.791467443 ProcessGroupNCCL.cpp:1589] [PG ID 0 PG GUID 0(default_pg) Rank 5] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank3]:[E501 07:52:51.947143440 ProcessGroupNCCL.cpp:1870] [PG ID 0 PG GUID 0(default_pg) Rank 3] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 481, last completed NCCL work: 480.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank3]:[E501 07:52:51.947337752 ProcessGroupNCCL.cpp:1589] [PG ID 0 PG GUID 0(default_pg) Rank 3] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank0]:[E501 07:52:51.950629871 ProcessGroupNCCL.cpp:1806] [PG ID 0 PG GUID 0(default_pg) Rank 0] Observed flight recorder dump signal from another rank via TCPStore.
+[rank0]:[E501 07:52:51.950760347 ProcessGroupNCCL.cpp:1870] [PG ID 0 PG GUID 0(default_pg) Rank 0] Received a dump signal due to a collective timeout from  rank 7 and we will try our best to dump the debug info. Last enqueued NCCL work: 480, last completed NCCL work: 480.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank0]:[E501 07:52:51.950956042 ProcessGroupNCCL.cpp:1589] [PG ID 0 PG GUID 0(default_pg) Rank 0] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1

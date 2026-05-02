@@ -1,0 +1,2 @@
+{"event": "killer_start", "victim": 5, "delay_s": 10.427796248699224, "ts": 1777648926.6279874}
+{"event": "sigkill_sent", "victim": 5, "pid": 40691, "ts": 1777648937.0666854}

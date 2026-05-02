@@ -1,0 +1,29 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 12219.78it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/bq/projects/csproj/fluidft/fluidft/api/session.py", line 364, in run
+[rank0]:     result = train_fn(self, mesh, **call_kwargs)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/bq/projects/csproj/fluidft/benchmarks/chaos/run_fluidft_inproc.py", line 95, in train
+[rank0]:     with train_sess.boundary("train_step", step=step):
+[rank0]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/bq/projects/csproj/fluidft/fluidft/api/boundary.py", line 69, in __enter__
+[rank0]:     self.session._boundary_enter(self.snapshot)
+[rank0]:   File "/home/bq/projects/csproj/fluidft/fluidft/api/session.py", line 419, in _boundary_enter
+[rank0]:     raise RecoveryRequested(step, event)
+[rank0]: fluidft.api.session.RecoveryRequested: recovery requested at step 7: loss:1
+
+[rank0]: During handling of the above exception, another exception occurred:
+
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/bq/projects/csproj/fluidft/benchmarks/chaos/run_fluidft_inproc.py", line 144, in <module>
+[rank0]:     main()
+[rank0]:   File "/home/bq/projects/csproj/fluidft/benchmarks/chaos/run_fluidft_inproc.py", line 121, in main
+[rank0]:     sess.run(train, total_steps=args.steps, recovery_max_attempts=args.recovery_max_attempts)
+[rank0]:   File "/home/bq/projects/csproj/fluidft/fluidft/api/session.py", line 367, in run
+[rank0]:     self._recover_from_live_failure(exc.event, recovery_max_attempts=recovery_max_attempts)
+[rank0]:   File "/home/bq/projects/csproj/fluidft/fluidft/api/session.py", line 621, in _recover_from_live_failure
+[rank0]:     raise RuntimeError(f"FluidFT recovery planning failed: {decision.explanation}")
+[rank0]:                                                             ^^^^^^^^^^^^^^^^^^^^
+[rank0]: AttributeError: 'RecoveryDecision' object has no attribute 'explanation'

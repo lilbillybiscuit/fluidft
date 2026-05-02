@@ -1,0 +1,8 @@
+{"step": 0, "loss": 3.1528406143188477, "seconds": 4.718267917633057, "tokens": 55, "note": ""}
+{"step": 1, "loss": 0.9227316379547119, "seconds": 0.27671098709106445, "tokens": 105, "note": ""}
+{"step": 2, "loss": 0.8812468647956848, "seconds": 0.25456666946411133, "tokens": 66, "note": ""}
+{"step": 3, "loss": 0.5071304440498352, "seconds": 0.5477480888366699, "tokens": 81, "note": ""}
+{"step": 4, "loss": 1.176608681678772, "seconds": 0.2575201988220215, "tokens": 66, "note": "recovered:drop_dp_rank:reshard:ops=6"}
+{"step": 5, "loss": 1.8053343296051025, "seconds": 0.2548487186431885, "tokens": 66, "note": ""}
+{"step": 6, "loss": 1.6599310636520386, "seconds": 0.24567723274230957, "tokens": 85, "note": ""}
+{"step": 7, "loss": 1.165177345275879, "seconds": 0.25595760345458984, "tokens": 70, "note": ""}

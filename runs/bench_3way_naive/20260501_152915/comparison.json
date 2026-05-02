@@ -1,0 +1,67 @@
+{
+  "args": {
+    "out_root": "runs/bench_3way_naive",
+    "steps": 200,
+    "world": 8,
+    "kill_after_min_s": 6.0,
+    "kill_after_max_s": 14.0,
+    "seed": 2024,
+    "timeout_s": 200.0
+  },
+  "results": {
+    "naive": {
+      "framework": "naive",
+      "world": 8,
+      "ranks_progressed": 8,
+      "ranks_completed_steps": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "max_completed_steps": 21,
+      "min_completed_steps": 21,
+      "ranks_survived_kill": 0,
+      "kill_event": {
+        "event": "sigkill_sent",
+        "victim": 4,
+        "pid": 23039,
+        "ts": 1777649377.8246274
+      },
+      "pre_kill_step": 20,
+      "post_kill_step": null,
+      "recovery_latency_s": null,
+      "losses_aggregate": [
+        3.589209794998169,
+        1.412104845046997,
+        0.9213676154613495,
+        0.38835033774375916,
+        0.25742875784635544,
+        0.17819562554359436,
+        0.19428566843271255,
+        0.1879049465060234,
+        0.17744668573141098,
+        0.1567269042134285,
+        0.12080476060509682,
+        0.19764812290668488,
+        0.09328882768750191,
+        0.10881967097520828,
+        0.14591125398874283,
+        0.11769106984138489,
+        0.11782698333263397,
+        0.14730486273765564,
+        0.11559616774320602,
+        0.09888728708028793,
+        0.15921131521463394
+      ],
+      "initial_loss": 3.589209794998169,
+      "final_loss": 0.15921131521463394,
+      "ranks_resumed_from_ckpt": 0,
+      "ranks_with_collective_error": 0
+    }
+  }
+}

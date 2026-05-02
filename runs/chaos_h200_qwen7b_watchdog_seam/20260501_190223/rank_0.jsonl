@@ -1,0 +1,16 @@
+{"ts": 1777662144.3848217, "event": "boot", "rank": 0, "world": 2, "pid": 57020}
+{"ts": 1777662146.5419447, "event": "fluidft_seam_armed"}
+{"ts": 1777662153.064952, "event": "model_ready"}
+{"ts": 1777662153.5153453, "event": "step_committed", "step": 0, "loss": 3.312039852142334, "wall_s": 0.4176619052886963}
+{"ts": 1777662153.6987746, "event": "step_committed", "step": 1, "loss": 1.4914969205856323, "wall_s": 0.18268346786499023}
+{"ts": 1777662153.8799005, "event": "step_committed", "step": 2, "loss": 0.9154178500175476, "wall_s": 0.18059325218200684}
+{"ts": 1777662154.0637486, "event": "step_committed", "step": 3, "loss": 0.3792860507965088, "wall_s": 0.18344712257385254}
+{"ts": 1777662154.247618, "event": "step_committed", "step": 4, "loss": 0.21406859159469604, "wall_s": 0.18181371688842773}
+{"ts": 1777662154.4275732, "event": "step_committed", "step": 5, "loss": 0.23049427568912506, "wall_s": 0.1795508861541748}
+{"ts": 1777662154.6078339, "event": "step_committed", "step": 6, "loss": 0.20024250447750092, "wall_s": 0.17988014221191406}
+{"ts": 1777662154.788666, "event": "step_committed", "step": 7, "loss": 0.2241547852754593, "wall_s": 0.18045425415039062}
+{"ts": 1777662154.969846, "event": "step_committed", "step": 8, "loss": 0.18092869222164154, "wall_s": 0.18064212799072266}
+{"event": "fluidft_seam_fired", "pg_desc": "default_pg", "seq": 1197, "rank": 0, "ts": 1777662165.1804256}
+{"ts": 1777662165.9725885, "event": "step_committed", "step": 9, "loss": 0.1318855732679367, "wall_s": 11.0022873878479}
+{"event": "fluidft_seam_fired", "pg_desc": "default_pg", "seq": 1198, "rank": 0, "ts": 1777662165.9754066}
+{"ts": 1777662165.9770617, "event": "fatal", "err": "RuntimeError('FluidFT recovery planning failed: no certified candidate')"}

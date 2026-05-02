@@ -1,0 +1,2 @@
+{"event": "sigkill_sent", "victim": 1, "pid": 49264, "ts": 1777661973.4864767}
+{"event": "sigkill_sent", "victim": 1, "pid": 49264, "ts": 1777661973.4864767, "step_at_kill": 9, "kill_index": 1, "wall_s": 2.00106143951416}

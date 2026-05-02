@@ -1,0 +1,6 @@
+{"step": 0, "loss": 3.5962650775909424, "seconds": 6.450559854507446, "tokens": 55, "note": ""}
+{"step": 1, "loss": 5.656620502471924, "seconds": 0.3031437397003174, "tokens": 64, "note": ""}
+{"step": 2, "loss": 4.143320560455322, "seconds": 0.30168676376342773, "tokens": 105, "note": ""}
+{"step": 3, "loss": 4.306362152099609, "seconds": 0.2841346263885498, "tokens": 91, "note": "recovered:drop_dp_rank:drop_structural_unit:ops=4"}
+{"step": 4, "loss": 3.7115821838378906, "seconds": 0.2672243118286133, "tokens": 66, "note": ""}
+{"step": 5, "loss": 6.504849910736084, "seconds": 0.27021336555480957, "tokens": 42, "note": ""}

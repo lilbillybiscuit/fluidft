@@ -32,5 +32,10 @@ policy:
     data_movement: 0.1
     risk: 1
 
+  metadata:
+    recovery_transport: c10d
+    live_reshard: true
+    per_replica_tp: true
+
   fallback:
     type: latest_committed_checkpoint

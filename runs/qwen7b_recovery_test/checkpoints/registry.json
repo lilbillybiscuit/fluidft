@@ -1,0 +1,14 @@
+{
+  "records": [
+    {
+      "epoch": 0,
+      "id": "step_4",
+      "metadata": {
+        "error": "TypeError(\"save() got an unexpected keyword argument 'use_collectives'\")"
+      },
+      "path": "runs/qwen7b_recovery_test/checkpoints/step_4",
+      "status": "failed",
+      "step": 4
+    }
+  ]
+}

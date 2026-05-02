@@ -1,0 +1,9 @@
+{
+  "kill_ts": 1777619673.5165858,
+  "phase1_duration_s": 152.31074953079224,
+  "phase2_duration_s": 234.08381628990173,
+  "phase2_exit": 0,
+  "first_post_restart_step": "3",
+  "end_to_end_recovery_s": 381.39456582069397,
+  "checkpoint_dir": "/tmp/qwen_spider_ckpt"
+}

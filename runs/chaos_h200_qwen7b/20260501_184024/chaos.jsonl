@@ -1,0 +1,3 @@
+{"event": "sigkill_sent", "victim": 1, "pid": 49950, "ts": 1777660837.597681}
+{"event": "sigkill_sent", "victim": 1, "pid": 49950, "ts": 1777660837.597681, "step_at_kill": 9, "kill_index": 1, "wall_s": 2.0009093284606934}
+{"event": "recovery_latency_observed", "cohort": 1, "kill_index": 1, "kill_ts": 1777660837.597681, "first_post_kill_step_ts": 1777660908.7688317, "latency_s": 71.17115068435669, "mode": "in_process"}

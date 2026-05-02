@@ -1,0 +1,40 @@
+{
+  "max_planner_latency_ms": 29779.063269961625,
+  "mean_smoothness_gap": 0.47614377650669637,
+  "mechanism_frequencies": {
+    "512": {
+      "bypass_unit": 1,
+      "fail_closed": 3,
+      "reshard": 3
+    },
+    "4096": {
+      "bypass_unit": 1,
+      "fail_closed": 3,
+      "reshard": 3
+    },
+    "16384": {
+      "bypass_unit": 1,
+      "fail_closed": 3,
+      "reshard": 3
+    },
+    "100000": {
+      "bypass_unit": 1,
+      "fail_closed": 3,
+      "reshard": 3
+    }
+  },
+  "min_planner_latency_ms": 0.796067004557699,
+  "rows": 28,
+  "scenarios_per_size": {
+    "512": 7,
+    "4096": 7,
+    "16384": 7,
+    "100000": 7
+  },
+  "sizes_tested": [
+    512,
+    4096,
+    16384,
+    100000
+  ]
+}

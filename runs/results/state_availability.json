@@ -1,0 +1,45 @@
+{
+  "description": "State availability certification",
+  "cases": [
+    {
+      "case": "1 TP shard lost, peer replica alive",
+      "shape_valid": true,
+      "state_available": true,
+      "fluidft_action": "tp_reduced_shape_repair",
+      "expected": "live_repair",
+      "ok": true
+    },
+    {
+      "case": "Same TP shard lost in both replicas (no peer)",
+      "shape_valid": true,
+      "state_available": false,
+      "fluidft_action": "reshard",
+      "expected": "checkpoint_restore_or_fail_closed",
+      "ok": false
+    },
+    {
+      "case": "Optimizer shard lost, params replicated",
+      "shape_valid": true,
+      "state_available": "partial",
+      "fluidft_action": "tp_reduced_shape_repair",
+      "expected": "any_live_path",
+      "ok": true
+    },
+    {
+      "case": "Entire DP replica lost (4 simultaneous losses)",
+      "shape_valid": true,
+      "state_available": true,
+      "fluidft_action": "drop_structural_unit",
+      "expected": "drop_structural_unit_or_restore",
+      "ok": true
+    },
+    {
+      "case": "All sources empty (catastrophic state loss)",
+      "shape_valid": true,
+      "state_available": false,
+      "fluidft_action": "fail_closed",
+      "expected": "fail_closed",
+      "ok": true
+    }
+  ]
+}

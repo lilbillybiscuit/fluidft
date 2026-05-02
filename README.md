@@ -1,7 +1,7 @@
-# FluidFT / Fluid-RLC
+# FluidFT
 
-FluidFT is now implemented as **Fluid-RLC**, a recovery-layout compiler for
-distributed ML. It is not a new training framework. The canonical path is:
+FluidFT is a recovery-layout compiler for distributed ML training. It is not a
+new training framework. The canonical path is:
 
 ```text
 resource event batch
@@ -11,10 +11,8 @@ resource event batch
 -> transactional prepare/stage/commit or checkpoint restore
 ```
 
-The old transition-calculus packages under `fluidft.compute`,
-`fluidft.recovery`, and `fluidft.control` are deprecated research surfaces.
-They remain importable for old experiments, but new code should use the
-top-level `fluidft` API.
+The old transition-calculus compatibility packages have been removed. New code
+should use the top-level `fluidft` API and the FluidFT runtime modules.
 
 ## Current Executable Scope
 
@@ -112,8 +110,8 @@ fluidctl --job tiny-ddp explain-plan --event '{"kind":"loss","rank":1}'
 ## Tests
 
 ```bash
-../.venv/bin/python -m pytest tests/unit/test_fluid_rlc_v01.py
-../.venv/bin/python -m compileall -q fluidft examples/tiny_ddp tests/unit/test_fluid_rlc_v01.py
+../.venv/bin/python -m pytest tests/unit/test_fluidft_v01.py
+../.venv/bin/python -m compileall -q fluidft examples/tiny_ddp tests/unit/test_fluidft_v01.py
 ```
 
 The default `/usr/bin/python3` on this cluster may not include `torch` or

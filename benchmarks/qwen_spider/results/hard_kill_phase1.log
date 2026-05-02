@@ -1,0 +1,160 @@
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+[r0] world=8 mesh=(dp=4,pp=1,tp=2)  dtype=bf16
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 14042.32it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 14594.95it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 13812.20it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 15086.94it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 12666.31it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 12427.40it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 12131.99it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 19412.77it/s]
+[r0] after TP wrap, per-rank params=8.16 GB (tp=2)
+[r0] model loaded + TP+DP+PP wrapped in 5.2s; per-rank params=2.04 GB
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[r0] layout: 8 devices, axes=(('dp', 4), ('tp', 2)), realizations=('data_parallel', 'tensor_parallel')
+[r0] step   0 loss=3.1528     55 tok  2725 ms 
+[r0]   ckpt step 0 in 45280 ms
+[r0] step   1 loss=0.9227    105 tok  1505 ms 
+/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/checkpoint/state_dict_saver.py:448: UserWarning: Detected an existing checkpoint in /tmp/qwen_spider_ckpt, overwriting since self.overwrite=True. Past version 2.5 of PyTorch, `overwrite` will default to False. Set this variable to True to maintain this functionality or False to raise when an existing checkpoint is found.
+  local_plan = storage_writer.prepare_local_plan(local_plan)
+/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/checkpoint/state_dict_saver.py:448: UserWarning: Detected an existing checkpoint in /tmp/qwen_spider_ckpt, overwriting since self.overwrite=True. Past version 2.5 of PyTorch, `overwrite` will default to False. Set this variable to True to maintain this functionality or False to raise when an existing checkpoint is found.
+  local_plan = storage_writer.prepare_local_plan(local_plan)
+/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/checkpoint/state_dict_saver.py:448: UserWarning: Detected an existing checkpoint in /tmp/qwen_spider_ckpt, overwriting since self.overwrite=True. Past version 2.5 of PyTorch, `overwrite` will default to False. Set this variable to True to maintain this functionality or False to raise when an existing checkpoint is found.
+  local_plan = storage_writer.prepare_local_plan(local_plan)
+/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/checkpoint/state_dict_saver.py:448: UserWarning: Detected an existing checkpoint in /tmp/qwen_spider_ckpt, overwriting since self.overwrite=True. Past version 2.5 of PyTorch, `overwrite` will default to False. Set this variable to True to maintain this functionality or False to raise when an existing checkpoint is found.
+  local_plan = storage_writer.prepare_local_plan(local_plan)
+/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/checkpoint/state_dict_saver.py:448: UserWarning: Detected an existing checkpoint in /tmp/qwen_spider_ckpt, overwriting since self.overwrite=True. Past version 2.5 of PyTorch, `overwrite` will default to False. Set this variable to True to maintain this functionality or False to raise when an existing checkpoint is found.
+  local_plan = storage_writer.prepare_local_plan(local_plan)
+/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/checkpoint/state_dict_saver.py:448: UserWarning: Detected an existing checkpoint in /tmp/qwen_spider_ckpt, overwriting since self.overwrite=True. Past version 2.5 of PyTorch, `overwrite` will default to False. Set this variable to True to maintain this functionality or False to raise when an existing checkpoint is found.
+  local_plan = storage_writer.prepare_local_plan(local_plan)
+/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/checkpoint/state_dict_saver.py:448: UserWarning: Detected an existing checkpoint in /tmp/qwen_spider_ckpt, overwriting since self.overwrite=True. Past version 2.5 of PyTorch, `overwrite` will default to False. Set this variable to True to maintain this functionality or False to raise when an existing checkpoint is found.
+  local_plan = storage_writer.prepare_local_plan(local_plan)
+/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/checkpoint/state_dict_saver.py:448: UserWarning: Detected an existing checkpoint in /tmp/qwen_spider_ckpt, overwriting since self.overwrite=True. Past version 2.5 of PyTorch, `overwrite` will default to False. Set this variable to True to maintain this functionality or False to raise when an existing checkpoint is found.
+  local_plan = storage_writer.prepare_local_plan(local_plan)
+[r0]   ckpt step 1 in 38345 ms
+[r0] step   2 loss=0.8812     66 tok  1268 ms 
+[r0]   ckpt step 2 in 39239 ms
+[r0] === fault injection at step 3: drop_dp_rank events=(ResourceEvent(id='evt-1', kind=<EventKind.LOSS: 'loss'>, subject='7', observed_at=0.0, epoch_seen=0, payload={}),) ===
+[r0] plan=dp:drop_structural_unit action=drop_structural_unit score=5.2 ops=['quiesce', 'rebuild_group', 'rebind_region', 'commit_epoch']
+[r5] plan=dp:drop_structural_unit action=drop_structural_unit score=5.2 ops=['quiesce', 'rebuild_group', 'rebind_region', 'commit_epoch']
+[r6] plan=dp:drop_structural_unit action=drop_structural_unit score=5.2 ops=['quiesce', 'rebuild_group', 'rebind_region', 'commit_epoch']
+[r4] plan=dp:drop_structural_unit action=drop_structural_unit score=5.2 ops=['quiesce', 'rebuild_group', 'rebind_region', 'commit_epoch']
+[r7] plan=dp:drop_structural_unit action=drop_structural_unit score=5.2 ops=['quiesce', 'rebuild_group', 'rebind_region', 'commit_epoch']
+[r1] plan=dp:drop_structural_unit action=drop_structural_unit score=5.2 ops=['quiesce', 'rebuild_group', 'rebind_region', 'commit_epoch']
+[r2] plan=dp:drop_structural_unit action=drop_structural_unit score=5.2 ops=['quiesce', 'rebuild_group', 'rebind_region', 'commit_epoch']
+[r3] plan=dp:drop_structural_unit action=drop_structural_unit score=5.2 ops=['quiesce', 'rebuild_group', 'rebind_region', 'commit_epoch']
+[r7] [FAULT INJECTION] simulating loss of rank 7 (os._exit)
+[r4] [SIGNAL_FILE] external killer fired; exiting 75
+[r6] [SIGNAL_FILE] external killer fired; exiting 75
+[r0] [SIGNAL_FILE] external killer fired; exiting 75
+[r1] [SIGNAL_FILE] external killer fired; exiting 75
+[r5] [SIGNAL_FILE] external killer fired; exiting 75
+[r3] [SIGNAL_FILE] external killer fired; exiting 75
+[r2] [SIGNAL_FILE] external killer fired; exiting 75
+W0501 07:14:35.623000 49483 vendor/pytorch/torch/distributed/elastic/multiprocessing/api.py:1014] Sending process 49593 closing signal SIGTERM
+W0501 07:14:35.624000 49483 vendor/pytorch/torch/distributed/elastic/multiprocessing/api.py:1014] Sending process 49594 closing signal SIGTERM
+W0501 07:14:35.624000 49483 vendor/pytorch/torch/distributed/elastic/multiprocessing/api.py:1014] Sending process 49595 closing signal SIGTERM
+W0501 07:14:35.624000 49483 vendor/pytorch/torch/distributed/elastic/multiprocessing/api.py:1014] Sending process 49596 closing signal SIGTERM
+W0501 07:14:35.624000 49483 vendor/pytorch/torch/distributed/elastic/multiprocessing/api.py:1014] Sending process 49597 closing signal SIGTERM
+W0501 07:14:35.624000 49483 vendor/pytorch/torch/distributed/elastic/multiprocessing/api.py:1014] Sending process 49599 closing signal SIGTERM
+W0501 07:14:35.624000 49483 vendor/pytorch/torch/distributed/elastic/multiprocessing/api.py:1014] Sending process 49612 closing signal SIGTERM
+E0501 07:14:39.006000 49483 vendor/pytorch/torch/distributed/elastic/multiprocessing/api.py:988] failed (exitcode: 75) local_rank: 6 (pid: 49600) of binary: /home/bq/projects/csproj/fluidft/vendor/pytorch/.venv/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/run.py", line 1020, in <module>
+    main()
+  File "/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 367, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/run.py", line 1016, in main
+    run(args)
+  File "/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/run.py", line 1007, in run
+    elastic_launch(
+  File "/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/launcher/api.py", line 194, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/home/bq/projects/csproj/fluidft/vendor/pytorch/torch/distributed/launcher/api.py", line 383, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+benchmarks/qwen_spider/train.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-05-01_07:14:39
+  host      : gpu003
+  rank      : 0 (local_rank: 0)
+  exitcode  : 75 (pid: 49593) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-05-01_07:14:39
+  host      : gpu003
+  rank      : 1 (local_rank: 1)
+  exitcode  : 75 (pid: 49594) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-05-01_07:14:39
+  host      : gpu003
+  rank      : 2 (local_rank: 2)
+  exitcode  : 75 (pid: 49595) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[4]:
+  time      : 2026-05-01_07:14:39
+  host      : gpu003
+  rank      : 3 (local_rank: 3)
+  exitcode  : 75 (pid: 49596) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[5]:
+  time      : 2026-05-01_07:14:39
+  host      : gpu003
+  rank      : 4 (local_rank: 4)
+  exitcode  : 75 (pid: 49597) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[6]:
+  time      : 2026-05-01_07:14:39
+  host      : gpu003
+  rank      : 5 (local_rank: 5)
+  exitcode  : 75 (pid: 49599) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[7]:
+  time      : 2026-05-01_07:14:39
+  host      : gpu003
+  rank      : 7 (local_rank: 7)
+  exitcode  : 7 (pid: 49612) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-05-01_07:14:35
+  host      : gpu003
+  rank      : 6 (local_rank: 6)
+  exitcode  : 75 (pid: 49600) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

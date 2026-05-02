@@ -1,0 +1,24 @@
+{"ts": 1777660520.972622, "event": "boot", "rank": 0, "world": 2, "pid": 43366}
+{"ts": 1777660522.2920983, "event": "fluidft_seam_armed"}
+{"ts": 1777660527.1211236, "event": "model_ready"}
+{"ts": 1777660527.6331854, "event": "step_committed", "step": 0, "loss": 3.330343008041382, "wall_s": 0.5109505653381348}
+{"ts": 1777660527.786995, "event": "step_committed", "step": 1, "loss": 1.9478981494903564, "wall_s": 0.15303277969360352}
+{"ts": 1777660527.8512073, "event": "step_committed", "step": 2, "loss": 1.6170153617858887, "wall_s": 0.06357216835021973}
+{"ts": 1777660527.915058, "event": "step_committed", "step": 3, "loss": 0.8853517174720764, "wall_s": 0.06329488754272461}
+{"ts": 1777660527.977813, "event": "step_committed", "step": 4, "loss": 0.7489836812019348, "wall_s": 0.06213998794555664}
+{"ts": 1777660528.0373936, "event": "step_committed", "step": 5, "loss": 0.6480213403701782, "wall_s": 0.05902695655822754}
+{"ts": 1777660528.0970278, "event": "step_committed", "step": 6, "loss": 0.4870085120201111, "wall_s": 0.059220314025878906}
+{"ts": 1777660528.1563969, "event": "step_committed", "step": 7, "loss": 0.4432043433189392, "wall_s": 0.05901598930358887}
+{"ts": 1777660528.2164133, "event": "step_committed", "step": 8, "loss": 0.4722301959991455, "wall_s": 0.05956554412841797}
+{"ts": 1777660528.279572, "event": "step_committed", "step": 9, "loss": 0.2556297481060028, "wall_s": 0.0628347396850586}
+{"ts": 1777660528.342665, "event": "step_committed", "step": 10, "loss": 0.3324967920780182, "wall_s": 0.06276917457580566}
+{"ts": 1777660528.4057171, "event": "step_committed", "step": 11, "loss": 0.4261462390422821, "wall_s": 0.06272387504577637}
+{"ts": 1777660528.46566, "event": "step_committed", "step": 12, "loss": 0.4626910388469696, "wall_s": 0.05953836441040039}
+{"ts": 1777660528.5250432, "event": "step_committed", "step": 13, "loss": 0.41459259390830994, "wall_s": 0.05906343460083008}
+{"ts": 1777660528.588134, "event": "step_committed", "step": 14, "loss": 0.2692337930202484, "wall_s": 0.06277322769165039}
+{"ts": 1777660528.6480556, "event": "step_committed", "step": 15, "loss": 0.4619128406047821, "wall_s": 0.05960822105407715}
+{"ts": 1777660528.8377357, "event": "step_committed", "step": 16, "loss": 0.4213407635688782, "wall_s": 0.18923687934875488}
+{"ts": 1777660528.9017518, "event": "step_committed", "step": 17, "loss": 0.2677139341831207, "wall_s": 0.06351447105407715}
+{"ts": 1777660528.9619067, "event": "step_committed", "step": 18, "loss": 0.3041335940361023, "wall_s": 0.05981612205505371}
+{"ts": 1777660529.0218108, "event": "step_committed", "step": 19, "loss": 0.30513256788253784, "wall_s": 0.05958366394042969}
+{"ts": 1777660529.1296296, "event": "exit", "completed_steps": 20, "exit_for_restart": false, "seam_fired": false}

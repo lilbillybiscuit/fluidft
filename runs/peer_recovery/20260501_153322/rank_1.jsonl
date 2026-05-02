@@ -1,0 +1,17 @@
+{"ts": 1777649602.729739, "event": "boot", "rank": 1, "is_new_rank1": false, "pid": 50559}
+{"ts": 1777649613.953991, "event": "phase1_ready"}
+{"ts": 1777649614.9301176, "event": "phase1_step", "step": 0, "loss": 3.7474043369293213, "wall_s": 0.9753515720367432}
+{"ts": 1777649614.9957156, "event": "phase1_step", "step": 1, "loss": 2.142141580581665, "wall_s": 0.06522607803344727}
+{"ts": 1777649615.0582888, "event": "phase1_step", "step": 2, "loss": 1.7971101999282837, "wall_s": 0.06234240531921387}
+{"ts": 1777649615.1201684, "event": "phase1_step", "step": 3, "loss": 1.4588078260421753, "wall_s": 0.06167125701904297}
+{"ts": 1777649624.1413324, "event": "boot", "rank": 1, "is_new_rank1": true, "pid": 51930}
+{"ts": 1777649625.5336013, "event": "phase3_dist_ready", "port": 47295}
+{"ts": 1777649628.5406857, "event": "phase3_pre_broadcast_checksum", "checksum": 1631000.375}
+{"ts": 1777649635.9689894, "event": "peer_transfer_done", "bytes_moved": 3236467080, "num_params": 291, "num_optim_tensors": 870, "wall_s": 7.427865028381348}
+{"ts": 1777649635.9699543, "event": "phase3_post_broadcast_checksum", "checksum": 1630937.125, "changed": true}
+{"ts": 1777649635.9770486, "event": "phase3_ddp_ready"}
+{"ts": 1777649636.1945965, "event": "phase3_step", "step": 0, "loss": 0.444489985704422, "wall_s": 0.21668767929077148}
+{"ts": 1777649636.2681623, "event": "phase3_step", "step": 1, "loss": 0.36025428771972656, "wall_s": 0.07321453094482422}
+{"ts": 1777649636.3365245, "event": "phase3_step", "step": 2, "loss": 0.38130098581314087, "wall_s": 0.06814289093017578}
+{"ts": 1777649636.4046607, "event": "phase3_step", "step": 3, "loss": 0.56890869140625, "wall_s": 0.06794095039367676}
+{"ts": 1777649636.4046974, "event": "exit", "phase1_losses": [], "phase3_losses": [0.444489985704422, 0.36025428771972656, 0.38130098581314087, 0.56890869140625]}

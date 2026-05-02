@@ -1,0 +1,16 @@
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Traceback (most recent call last):
+  File "/home/bq/projects/csproj/fluidft/benchmarks/3way/run_torchft.py", line 141, in <module>
+    main()
+  File "/home/bq/projects/csproj/fluidft/benchmarks/3way/run_torchft.py", line 46, in main
+    device = cuda_set_device(rank)
+  File "/home/bq/projects/csproj/fluidft/benchmarks/3way/common.py", line 233, in cuda_set_device
+    torch.cuda.set_device(local_rank)
+  File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py", line 569, in set_device
+    torch._C._cuda_setDevice(device)
+torch.AcceleratorError: CUDA error: invalid device ordinal
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

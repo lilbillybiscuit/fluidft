@@ -1,0 +1,1 @@
+{"event": "watchdog_force_exit", "ts": 1777648937.2281332, "signal": {"event": "rank_dead", "rank": 5, "pid": 40691, "ts": 1777648937.1537762}}

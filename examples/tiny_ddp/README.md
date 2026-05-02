@@ -1,4 +1,4 @@
-# Tiny Fluid-RLC DDP Demo
+# Tiny FluidFT DDP Demo
 
 Run locally:
 

@@ -1,0 +1,2 @@
+{"event": "supervisor_start", "rank_pid": {"1": 43367, "0": 43366}, "ts": 1777660527.1957405}
+{"event": "rank_dead", "rank": 1, "pid": 43367, "ts": 1777660529.1993876}

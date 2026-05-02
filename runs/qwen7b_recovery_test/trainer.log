@@ -1,0 +1,218 @@
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+W0501 19:56:57.016000 43606 torch/distributed/run.py:774] 
+W0501 19:56:57.016000 43606 torch/distributed/run.py:774] *****************************************
+W0501 19:56:57.016000 43606 torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0501 19:56:57.016000 43606 torch/distributed/run.py:774] *****************************************
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 17235.82it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 14804.50it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 17102.93it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 14981.55it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 16515.12it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 16915.53it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 16028.83it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 14898.20it/s]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+W0501 19:59:23.064000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 43701 closing signal SIGTERM
+W0501 19:59:23.067000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 43702 closing signal SIGTERM
+W0501 19:59:23.068000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 43703 closing signal SIGTERM
+W0501 19:59:23.069000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 43707 closing signal SIGTERM
+W0501 19:59:23.070000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 43708 closing signal SIGTERM
+W0501 19:59:23.071000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 43709 closing signal SIGTERM
+W0501 19:59:23.072000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 43710 closing signal SIGTERM
+E0501 19:59:25.320000 43606 torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: -9) local_rank: 3 (pid: 43706) of binary: /home/bq/projects/csproj/fluidft/.venv/bin/python
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 16719.41it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 15484.38it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s][transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 15451.40it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 14659.35it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 14669.79it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 18175.50it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 15276.92it/s]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 13868.38it/s]
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/home/bq/projects/csproj/fluidft/examples/qwen_1_5b/train.py", line 763, in <module>
+[rank6]:     main()
+[rank6]:   File "/home/bq/projects/csproj/fluidft/examples/qwen_1_5b/train.py", line 612, in main
+[rank6]:     model, optimizer, _scheduler, loader = sess.prepare_ddp(
+[rank6]:   File "/home/bq/projects/csproj/fluidft/fluidft/api/session.py", line 472, in prepare_ddp
+[rank6]:     prepared = adapter.prepare_ddp(
+[rank6]:   File "/home/bq/projects/csproj/fluidft/fluidft/backend/pytorch/adapter.py", line 379, in prepare_ddp
+[rank6]:     ddp_model = DDP(model, device_ids=device_ids, process_group=pg)
+[rank6]:   File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/nn/parallel/distributed.py", line 845, in __init__
+[rank6]:     _verify_param_shape_across_processes(self.process_group, parameters)
+[rank6]:   File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/utils.py", line 281, in _verify_param_shape_across_processes
+[rank6]:     return dist._verify_params_across_processes(process_group, tensors, logger)
+[rank6]: torch.distributed.DistBackendError: NCCL error in: /pytorch/torch/csrc/distributed/c10d/NCCLUtils.cpp:77, remote process exited or there was a network error, NCCL version 2.27.3
+[rank6]: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+[rank6]: Last error:
+[rank6]: socketPollConnect: connect to 127.0.0.1<40671> returned Connection refused, exceeded error retry count after 35 attempts
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/bq/projects/csproj/fluidft/examples/qwen_1_5b/train.py", line 763, in <module>
+[rank2]:     main()
+[rank2]:   File "/home/bq/projects/csproj/fluidft/examples/qwen_1_5b/train.py", line 612, in main
+[rank2]:     model, optimizer, _scheduler, loader = sess.prepare_ddp(
+[rank2]:   File "/home/bq/projects/csproj/fluidft/fluidft/api/session.py", line 472, in prepare_ddp
+[rank2]:     prepared = adapter.prepare_ddp(
+[rank2]:   File "/home/bq/projects/csproj/fluidft/fluidft/backend/pytorch/adapter.py", line 379, in prepare_ddp
+[rank2]:     ddp_model = DDP(model, device_ids=device_ids, process_group=pg)
+[rank2]:   File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/nn/parallel/distributed.py", line 845, in __init__
+[rank2]:     _verify_param_shape_across_processes(self.process_group, parameters)
+[rank2]:   File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/utils.py", line 281, in _verify_param_shape_across_processes
+[rank2]:     return dist._verify_params_across_processes(process_group, tensors, logger)
+[rank2]: torch.distributed.DistBackendError: NCCL error in: /pytorch/torch/csrc/distributed/c10d/NCCLUtils.cpp:77, remote process exited or there was a network error, NCCL version 2.27.3
+[rank2]: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+[rank2]: Last error:
+[rank2]: socketPollConnect: connect to 127.0.0.1<40671> returned Connection refused, exceeded error retry count after 35 attempts
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/home/bq/projects/csproj/fluidft/examples/qwen_1_5b/train.py", line 763, in <module>
+[rank7]:     main()
+[rank7]:   File "/home/bq/projects/csproj/fluidft/examples/qwen_1_5b/train.py", line 612, in main
+[rank7]:     model, optimizer, _scheduler, loader = sess.prepare_ddp(
+[rank7]:   File "/home/bq/projects/csproj/fluidft/fluidft/api/session.py", line 472, in prepare_ddp
+[rank7]:     prepared = adapter.prepare_ddp(
+[rank7]:   File "/home/bq/projects/csproj/fluidft/fluidft/backend/pytorch/adapter.py", line 379, in prepare_ddp
+[rank7]:     ddp_model = DDP(model, device_ids=device_ids, process_group=pg)
+[rank7]:   File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/nn/parallel/distributed.py", line 845, in __init__
+[rank7]:     _verify_param_shape_across_processes(self.process_group, parameters)
+[rank7]:   File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/utils.py", line 281, in _verify_param_shape_across_processes
+[rank7]:     return dist._verify_params_across_processes(process_group, tensors, logger)
+[rank7]: torch.distributed.DistBackendError: NCCL error in: /pytorch/torch/csrc/distributed/c10d/NCCLUtils.cpp:77, remote process exited or there was a network error, NCCL version 2.27.3
+[rank7]: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+[rank7]: Last error:
+[rank7]: socketPollConnect: connect to 127.0.0.1<40671> returned Connection refused, exceeded error retry count after 35 attempts
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/home/bq/projects/csproj/fluidft/examples/qwen_1_5b/train.py", line 763, in <module>
+[rank4]:     main()
+[rank4]:   File "/home/bq/projects/csproj/fluidft/examples/qwen_1_5b/train.py", line 612, in main
+[rank4]:     model, optimizer, _scheduler, loader = sess.prepare_ddp(
+[rank4]:   File "/home/bq/projects/csproj/fluidft/fluidft/api/session.py", line 472, in prepare_ddp
+[rank4]:     prepared = adapter.prepare_ddp(
+[rank4]:   File "/home/bq/projects/csproj/fluidft/fluidft/backend/pytorch/adapter.py", line 379, in prepare_ddp
+[rank4]:     ddp_model = DDP(model, device_ids=device_ids, process_group=pg)
+[rank4]:   File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/nn/parallel/distributed.py", line 845, in __init__
+[rank4]:     _verify_param_shape_across_processes(self.process_group, parameters)
+[rank4]:   File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/utils.py", line 281, in _verify_param_shape_across_processes
+[rank4]:     return dist._verify_params_across_processes(process_group, tensors, logger)
+[rank4]: torch.distributed.DistBackendError: NCCL error in: /pytorch/torch/csrc/distributed/c10d/NCCLUtils.cpp:77, remote process exited or there was a network error, NCCL version 2.27.3
+[rank4]: ncclRemoteError: A call failed possibly due to a network error or a remote process exiting prematurely.
+[rank4]: Last error:
+[rank4]: socketPollConnect: connect to 127.0.0.1<40671> returned Connection refused, exceeded error retry count after 35 attempts
+W0501 20:00:40.421000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 55863 closing signal SIGTERM
+W0501 20:00:40.422000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 55864 closing signal SIGTERM
+W0501 20:00:40.423000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 55866 closing signal SIGTERM
+W0501 20:00:40.425000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 55867 closing signal SIGTERM
+W0501 20:00:40.426000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 55868 closing signal SIGTERM
+W0501 20:00:40.427000 43606 torch/distributed/elastic/multiprocessing/api.py:900] Sending process 55870 closing signal SIGTERM
+E0501 20:00:41.958000 43606 torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 2 (pid: 55865) of binary: /home/bq/projects/csproj/fluidft/.venv/bin/python
+Traceback (most recent call last):
+  File "/home/bq/projects/csproj/fluidft/.venv/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+  File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+examples/qwen_1_5b/train.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-05-01_20:00:40
+  host      : gpu003
+  rank      : 6 (local_rank: 6)
+  exitcode  : 1 (pid: 55869)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-05-01_20:00:40
+  host      : gpu003
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 55865)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

@@ -1,0 +1,214 @@
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[2026-05-01 15:26:21,730] [INFO] [ft_launcher10418@gpu003] 
+**************************************
+Rendezvous info:
+--rdzv-backend=c10d --rdzv-endpoint=localhost:0 --rdzv-id=193b7481-38a6-40d1-a803-c158ce61499c
+**************************************
+
+[2026-05-01 15:26:21,731] [INFO] [ft_launcher10418@gpu003] Using nproc_per_node=8.
+[2026-05-01 15:26:21,731] [WARNING] [ft_launcher10418@gpu003] 
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+[2026-05-01 15:26:21,731] [INFO] [ft_launcher10418@gpu003] Starting elastic_operator with launch configs:
+  entrypoint       : /home/bq/projects/csproj/fluidft/benchmarks/3way/run_nvrx.py
+  min_nodes        : 1
+  max_nodes        : 1
+  nproc_per_node   : 8
+  run_id           : 193b7481-38a6-40d1-a803-c158ce61499c
+  rdzv_backend     : c10d
+  rdzv_endpoint    : localhost:0
+  rdzv_configs     : {'use_infra_group_rank': 'false', 'timeout': 900, 'join_timeout': 900, 'close_timeout': 600, 'read_timeout': 600, 'upscaling_enabled': True}
+  max_restarts     : 2
+  restart_policy   : any-failed
+  monitor_interval : 0.1
+  log_dir          : /tmp/torchelastic_gpvw95we
+  metrics_cfg      : {}
+
+[2026-05-01 15:26:21,732] [INFO] [ft_launcher10418@gpu003] Process 10418 hosts the TCP store for the C10d rendezvous backend.
+[2026-05-01 15:26:21,733] [INFO] [ft_launcher10418@gpu003] [default] starting workers for entrypoint: python
+[2026-05-01 15:26:21,737] [INFO] [ft_launcher10418@gpu003] The node 'gpu003_10418_0' attempts to join the next round of the rendezvous '193b7481-38a6-40d1-a803-c158ce61499c'.
+[2026-05-01 15:26:22,854] [INFO] [ft_launcher10418@gpu003] The node 'gpu003_10418_0' has joined round 0 of the rendezvous '193b7481-38a6-40d1-a803-c158ce61499c' as rank 0 in a world of size 1.
+[2026-05-01 15:26:22,855] [INFO] [ft_launcher10418@gpu003] Environment variable 'TORCHELASTIC_ENABLE_FILE_TIMER' not found. Do not start FileTimerServer.
+[2026-05-01 15:26:22,960] [INFO] [RankMonServer10528@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 15:26:23,093] [INFO] [ft_launcher10418@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 15:26:23,097] [INFO] [ft_launcher10418@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 15:26:23,182] [INFO] [RankMonServer10530@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 15:26:23,340] [INFO] [ft_launcher10418@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 15:26:23,344] [INFO] [ft_launcher10418@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 15:26:23,425] [INFO] [RankMonServer10536@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 15:26:23,537] [INFO] [ft_launcher10418@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 15:26:23,541] [INFO] [ft_launcher10418@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 15:26:23,628] [INFO] [RankMonServer10541@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 15:26:23,745] [INFO] [ft_launcher10418@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 15:26:23,749] [INFO] [ft_launcher10418@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 15:26:23,860] [INFO] [RankMonServer10559@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 15:26:24,072] [INFO] [ft_launcher10418@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 15:26:24,077] [INFO] [ft_launcher10418@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 15:26:24,212] [INFO] [RankMonServer10581@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 15:26:24,975] [INFO] [ft_launcher10418@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 15:26:24,979] [INFO] [ft_launcher10418@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 15:26:25,082] [INFO] [RankMonServer10591@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 15:26:25,192] [INFO] [ft_launcher10418@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 15:26:25,195] [INFO] [ft_launcher10418@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+[2026-05-01 15:26:25,257] [INFO] [RankMonServer10597@gpu003:<none>] Enable NIC health monitoring.
+[2026-05-01 15:26:25,451] [INFO] [ft_launcher10418@gpu003] gpu_pci_map: {0: '0000:03:00.0', 1: '0000:29:00.0', 2: '0000:59:00.0', 3: '0000:63:00.0', 4: '0000:7b:00.0', 5: '0000:a3:00.0', 6: '0000:d3:00.0', 7: '0000:e5:00.0'} ib_pci_map: {'mlx5_0': '0000:69:00.0', 'mlx5_1': '0000:09:00.0', 'mlx5_2': '0000:53:00.0', 'mlx5_3': '0000:35:00.0', 'mlx5_4': '0000:23:00.0', 'mlx5_5': '0000:f1:00.0', 'mlx5_6': '0000:8f:00.0', 'mlx5_7': '0000:cd:00.0', 'mlx5_8': '0000:9c:00.0'}
+[2026-05-01 15:26:25,455] [INFO] [ft_launcher10418@gpu003] gpu_ib_map: {0: 'mlx5_1', 1: 'mlx5_4', 2: 'mlx5_2', 3: 'mlx5_0', 4: 'mlx5_6', 5: 'mlx5_8', 6: 'mlx5_7', 7: 'mlx5_5'}
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[2026-05-01 15:26:35,783] [INFO] [ft_launcher10418@gpu003] Local rank: 6 Nic name: mlx5_7
+[2026-05-01 15:26:35,813] [INFO] [ft_launcher10418@gpu003] Local rank: 5 Nic name: mlx5_8
+[2026-05-01 15:26:35,898] [INFO] [ft_launcher10418@gpu003] Local rank: 4 Nic name: mlx5_6
+[2026-05-01 15:26:35,944] [INFO] [ft_launcher10418@gpu003] Local rank: 3 Nic name: mlx5_0
+[2026-05-01 15:26:35,956] [INFO] [ft_launcher10418@gpu003] Local rank: 7 Nic name: mlx5_5
+[2026-05-01 15:26:35,985] [INFO] [ft_launcher10418@gpu003] Local rank: 2 Nic name: mlx5_2
+[2026-05-01 15:26:35,985] [INFO] [ft_launcher10418@gpu003] Local rank: 1 Nic name: mlx5_4
+[2026-05-01 15:26:35,993] [INFO] [ft_launcher10418@gpu003] Local rank: 0 Nic name: mlx5_1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s][transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s][transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   1%|          | 2/339 [00:00<00:29, 11.36it/s]Loading weights:   1%|          | 2/339 [00:00<00:28, 11.70it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:05, 55.61it/s]Loading weights:   1%|          | 4/339 [00:00<00:35,  9.46it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:29, 11.36it/s]Loading weights:   8%|▊         | 28/339 [00:00<00:04, 68.50it/s]Loading weights:   0%|          | 1/339 [00:00<01:00,  5.60it/s]Loading weights:   1%|          | 2/339 [00:00<00:30, 11.11it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:09, 32.39it/s]Loading weights:   1%|          | 2/339 [00:00<00:33, 10.02it/s]Loading weights:   8%|▊         | 28/339 [00:00<00:02, 115.91it/s]Loading weights:  17%|█▋        | 58/339 [00:00<00:02, 134.30it/s]Loading weights:   1%|          | 2/339 [00:00<00:38,  8.80it/s]Loading weights:  29%|██▉       | 100/339 [00:00<00:01, 228.28it/s]Loading weights:  22%|██▏       | 76/339 [00:00<00:00, 325.03it/s]Loading weights:  22%|██▏       | 76/339 [00:00<00:00, 314.26it/s]Loading weights:  22%|██▏       | 76/339 [00:00<00:00, 302.82it/s]Loading weights:  33%|███▎      | 112/339 [00:00<00:00, 380.67it/s]Loading weights:   0%|          | 1/339 [00:00<01:51,  3.02it/s]Loading weights:  44%|████▎     | 148/339 [00:00<00:00, 349.79it/s]Loading weights:  26%|██▌       | 88/339 [00:00<00:00, 317.29it/s]Loading weights:  47%|████▋     | 160/339 [00:00<00:00, 512.53it/s]Loading weights:  47%|████▋     | 160/339 [00:00<00:00, 495.49it/s]Loading weights:  51%|█████     | 172/339 [00:00<00:00, 339.16it/s]Loading weights:  47%|████▋     | 160/339 [00:00<00:00, 482.74it/s]Loading weights:  61%|██████    | 207/339 [00:00<00:00, 419.50it/s]Loading weights:  22%|██▏       | 76/339 [00:00<00:01, 223.06it/s]Loading weights:  54%|█████▍    | 184/339 [00:00<00:00, 458.65it/s]Loading weights:  51%|█████     | 172/339 [00:00<00:00, 464.72it/s]Loading weights:  65%|██████▍   | 220/339 [00:00<00:00, 538.30it/s]Loading weights:  65%|██████▍   | 220/339 [00:00<00:00, 526.61it/s]Loading weights:  72%|███████▏  | 244/339 [00:00<00:00, 431.08it/s]Loading weights:  72%|███████▏  | 244/339 [00:00<00:00, 580.47it/s]Loading weights:  90%|████████▉ | 304/339 [00:00<00:00, 558.34it/s]Loading weights:  54%|█████▍    | 184/339 [00:00<00:00, 459.62it/s]Loading weights:  83%|████████▎ | 280/339 [00:00<00:00, 614.51it/s]Loading weights:  79%|███████▉  | 268/339 [00:00<00:00, 619.43it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 368.20it/s]
+Loading weights: 100%|██████████| 339/339 [00:01<00:00, 333.63it/s]
+Loading weights:  93%|█████████▎| 316/339 [00:00<00:00, 668.93it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 506.74it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 558.45it/s]
+Loading weights:  97%|█████████▋| 328/339 [00:00<00:00, 688.72it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 553.85it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 553.01it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 550.41it/s]
+Loading weights:  90%|████████▉ | 304/339 [00:00<00:00, 658.27it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 502.08it/s]
+[2026-05-01 15:26:45,818] [ALWAYS] [RankMonServer.Restarter] [NestedRestarter] name=[InJob] state=initialize
+[2026-05-01 15:26:52,890] [INFO] [RankMonServer10559@gpu003:4] Started periodic restart check.
+[2026-05-01 15:26:53,314] [ERROR] [ft_launcher10418@gpu003] failed (exitcode: -9) local_rank: 4 (pid: 10608) of binary: /home/bq/projects/csproj/fluidft/.venv/bin/python
+[2026-05-01 15:26:53,314] [INFO] [ft_launcher10418@gpu003] [default] Worker group UNHEALTHY. 2/2 attempts left; will restart worker group
+[2026-05-01 15:26:53,314] [INFO] [ft_launcher10418@gpu003] Stopping workers... Timeout = 30 sec.
+[2026-05-01 15:26:53,316] [WARNING] [ft_launcher10418@gpu003] Sending process 10604 closing signal SIGTERM
+[2026-05-01 15:26:53,316] [WARNING] [ft_launcher10418@gpu003] Sending process 10605 closing signal SIGTERM
+[2026-05-01 15:26:53,317] [WARNING] [ft_launcher10418@gpu003] Sending process 10606 closing signal SIGTERM
+[2026-05-01 15:26:53,319] [WARNING] [ft_launcher10418@gpu003] Sending process 10607 closing signal SIGTERM
+[2026-05-01 15:26:53,319] [WARNING] [ft_launcher10418@gpu003] Sending process 10609 closing signal SIGTERM
+[2026-05-01 15:26:53,320] [WARNING] [ft_launcher10418@gpu003] Sending process 10610 closing signal SIGTERM
+[2026-05-01 15:26:53,320] [WARNING] [ft_launcher10418@gpu003] Sending process 10611 closing signal SIGTERM
+[2026-05-01 15:26:55,711] [INFO] [RankMonServer10536@gpu003:2] Started periodic restart check.
+[2026-05-01 15:26:55,712] [INFO] [RankMonServer10536@gpu003:<none>] Received request from launcher to close worker IPC connection
+[2026-05-01 15:26:55,712] [WARNING] [RankMonServer10536@gpu003:<none>] No active connection to close
+[2026-05-01 15:26:55,715] [INFO] [RankMonServer10581@gpu003:5] Started periodic restart check.
+[2026-05-01 15:26:55,715] [INFO] [RankMonServer10581@gpu003:<none>] Received request from launcher to close worker IPC connection
+[2026-05-01 15:26:55,715] [WARNING] [RankMonServer10581@gpu003:<none>] No active connection to close
+[2026-05-01 15:26:55,716] [INFO] [RankMonServer10530@gpu003:1] Started periodic restart check.
+[2026-05-01 15:26:55,716] [INFO] [RankMonServer10591@gpu003:6] Started periodic restart check.
+[2026-05-01 15:26:55,716] [INFO] [RankMonServer10530@gpu003:<none>] Received request from launcher to close worker IPC connection
+[2026-05-01 15:26:55,716] [WARNING] [RankMonServer10530@gpu003:<none>] No active connection to close
+[2026-05-01 15:26:55,716] [INFO] [RankMonServer10559@gpu003:<none>] Received request from launcher to close worker IPC connection
+[2026-05-01 15:26:55,716] [INFO] [RankMonServer10591@gpu003:<none>] Received request from launcher to close worker IPC connection
+[2026-05-01 15:26:55,716] [WARNING] [RankMonServer10591@gpu003:<none>] No active connection to close
+[2026-05-01 15:26:55,716] [WARNING] [RankMonServer10559@gpu003:<none>] No active connection to close
+[2026-05-01 15:26:55,717] [INFO] [RankMonServer10541@gpu003:3] Started periodic restart check.
+[2026-05-01 15:26:55,717] [INFO] [RankMonServer10597@gpu003:7] Started periodic restart check.
+[2026-05-01 15:26:55,717] [ALWAYS] [RankMonServer.Restarter] [NestedRestarter] name=[InJob] state=handling stage=starting
+[2026-05-01 15:26:55,717] [INFO] [RankMonServer10528@gpu003:0] Started periodic restart check.
+[2026-05-01 15:26:55,717] [INFO] [RankMonServer10541@gpu003:<none>] Received request from launcher to close worker IPC connection
+[2026-05-01 15:26:55,717] [WARNING] [RankMonServer10541@gpu003:<none>] No active connection to close
+[2026-05-01 15:26:55,717] [INFO] [RankMonServer10597@gpu003:<none>] Received request from launcher to close worker IPC connection
+[2026-05-01 15:26:55,717] [WARNING] [RankMonServer10597@gpu003:<none>] No active connection to close
+[2026-05-01 15:26:55,717] [INFO] [RankMonServer10528@gpu003:<none>] Received request from launcher to close worker IPC connection
+[2026-05-01 15:26:55,717] [WARNING] [RankMonServer10528@gpu003:<none>] No active connection to close
+[2026-05-01 15:26:55,903] [INFO] [ft_launcher10418@gpu003] The node 'gpu003_10418_0' attempts to join the next round of the rendezvous '193b7481-38a6-40d1-a803-c158ce61499c'.
+[2026-05-01 15:26:56,125] [INFO] [ft_launcher10418@gpu003] The node 'gpu003_10418_0' has joined round 1 of the rendezvous '193b7481-38a6-40d1-a803-c158ce61499c' as rank 0 in a world of size 1.
+[2026-05-01 15:26:56,126] [INFO] [ft_launcher10418@gpu003] Environment variable 'TORCHELASTIC_ENABLE_FILE_TIMER' not found. Do not start FileTimerServer.
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/bq/projects/csproj/fluidft/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[2026-05-01 15:27:06,529] [INFO] [ft_launcher10418@gpu003] Local rank: 3 Nic name: mlx5_0
+[2026-05-01 15:27:06,548] [INFO] [ft_launcher10418@gpu003] Local rank: 2 Nic name: mlx5_2
+[2026-05-01 15:27:06,578] [INFO] [ft_launcher10418@gpu003] Local rank: 6 Nic name: mlx5_7
+[2026-05-01 15:27:06,638] [INFO] [ft_launcher10418@gpu003] Local rank: 4 Nic name: mlx5_6
+[2026-05-01 15:27:06,670] [INFO] [ft_launcher10418@gpu003] Local rank: 5 Nic name: mlx5_8
+[2026-05-01 15:27:06,760] [INFO] [ft_launcher10418@gpu003] Local rank: 1 Nic name: mlx5_4
+[2026-05-01 15:27:07,101] [INFO] [ft_launcher10418@gpu003] Local rank: 7 Nic name: mlx5_5
+[2026-05-01 15:27:07,107] [INFO] [ft_launcher10418@gpu003] Local rank: 0 Nic name: mlx5_1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s][transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:29, 11.28it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:  33%|███▎      | 112/339 [00:00<00:00, 490.12it/s][transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   1%|          | 2/339 [00:00<00:30, 11.06it/s]Loading weights:   1%|          | 2/339 [00:00<00:33, 10.10it/s]Loading weights:  65%|██████▍   | 220/339 [00:00<00:00, 707.97it/s]Loading weights:   1%|          | 2/339 [00:00<00:32, 10.46it/s]Loading weights:   1%|          | 2/339 [00:00<00:33, 10.15it/s]Loading weights:  29%|██▉       | 100/339 [00:00<00:00, 436.16it/s]Loading weights:  33%|███▎      | 112/339 [00:00<00:00, 449.96it/s]Loading weights:   0%|          | 1/339 [00:00<01:07,  5.02it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:  29%|██▉       | 100/339 [00:00<00:00, 421.27it/s]Loading weights:  97%|█████████▋| 328/339 [00:00<00:00, 811.23it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 685.65it/s]
+Loading weights:  61%|██████▏   | 208/339 [00:00<00:00, 670.33it/s]Loading weights:  33%|███▎      | 112/339 [00:00<00:00, 450.56it/s]Loading weights:  68%|██████▊   | 232/339 [00:00<00:00, 700.70it/s]Loading weights:  26%|██▌       | 88/339 [00:00<00:00, 357.43it/s]Loading weights:   0%|          | 1/339 [00:00<00:34,  9.90it/s]Loading weights:   0%|          | 1/339 [00:00<00:36,  9.15it/s]Loading weights:  61%|██████▏   | 208/339 [00:00<00:00, 668.21it/s]Loading weights:  93%|█████████▎| 316/339 [00:00<00:00, 809.74it/s]Loading weights:  61%|██████▏   | 208/339 [00:00<00:00, 635.80it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 681.68it/s]
+Loading weights: 100%|██████████| 339/339 [00:00<00:00, 667.75it/s]
+Loading weights:  58%|█████▊    | 196/339 [00:00<00:00, 620.01it/s]Loading weights:  96%|█████████▌| 324/339 [00:00<00:00, 840.13it/s]Loading weights:   1%|          | 2/339 [00:00<00:38,  8.77it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 675.53it/s]
+Loading weights:   1%|          | 2/339 [00:00<00:40,  8.23it/s]Loading weights:  93%|█████████▎| 316/339 [00:00<00:00, 763.58it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 646.11it/s]
+Loading weights:  91%|█████████ | 308/339 [00:00<00:00, 791.62it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 644.71it/s]
+Loading weights:  33%|███▎      | 112/339 [00:00<00:00, 455.83it/s]Loading weights:  29%|██▉       | 100/339 [00:00<00:00, 403.57it/s]Loading weights:  61%|██████▏   | 208/339 [00:00<00:00, 630.18it/s]Loading weights:  58%|█████▊    | 196/339 [00:00<00:00, 602.10it/s]Loading weights:  81%|████████  | 273/339 [00:00<00:00, 611.23it/s]Loading weights:  77%|███████▋  | 260/339 [00:00<00:00, 572.31it/s]Loading weights:  99%|█████████▉| 336/339 [00:01<00:00, 220.04it/s]Loading weights: 100%|██████████| 339/339 [00:01<00:00, 278.10it/s]
+Loading weights:  94%|█████████▍| 320/339 [00:01<00:00, 211.91it/s]Loading weights: 100%|██████████| 339/339 [00:01<00:00, 271.86it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[2026-05-01 15:27:16,891] [INFO] [RankMonServer10528@gpu003:0] Periodic restart check task cancelled.
+[2026-05-01 15:27:16,891] [ALWAYS] [RankMonServer.Restarter] [NestedRestarter] name=[InJob] state=handling stage=completed
+[2026-05-01 15:27:16,897] [INFO] [RankMonServer10559@gpu003:4] Periodic restart check task cancelled.
+[2026-05-01 15:27:16,899] [INFO] [RankMonServer10581@gpu003:5] Periodic restart check task cancelled.
+[2026-05-01 15:27:16,904] [INFO] [RankMonServer10536@gpu003:2] Periodic restart check task cancelled.
+[2026-05-01 15:27:16,904] [INFO] [RankMonServer10530@gpu003:1] Periodic restart check task cancelled.
+[2026-05-01 15:27:16,904] [INFO] [RankMonServer10591@gpu003:6] Periodic restart check task cancelled.
+[2026-05-01 15:27:16,905] [INFO] [RankMonServer10541@gpu003:3] Periodic restart check task cancelled.
+[2026-05-01 15:27:16,907] [INFO] [RankMonServer10597@gpu003:7] Periodic restart check task cancelled.
+[2026-05-01 15:27:44,997] [ALWAYS] [RankMonServer.Restarter] [NestedRestarter] name=[InJob] state=handling stage=starting
+[2026-05-01 15:27:44,997] [INFO] [RankMonServer10528@gpu003:0] Started periodic restart check.
+[2026-05-01 15:27:44,997] [INFO] [RankMonServer10541@gpu003:3] Started periodic restart check.
+[2026-05-01 15:27:44,997] [INFO] [RankMonServer10559@gpu003:4] Started periodic restart check.
+[2026-05-01 15:27:44,997] [INFO] [RankMonServer10597@gpu003:7] Started periodic restart check.
+[2026-05-01 15:27:44,998] [INFO] [RankMonServer10591@gpu003:6] Started periodic restart check.
+[2026-05-01 15:27:44,998] [INFO] [RankMonServer10581@gpu003:5] Started periodic restart check.
+[2026-05-01 15:27:44,998] [INFO] [RankMonServer10536@gpu003:2] Started periodic restart check.
+[2026-05-01 15:27:44,999] [INFO] [RankMonServer10530@gpu003:1] Started periodic restart check.
+[2026-05-01 15:27:49,016] [INFO] [ft_launcher10418@gpu003] [default] worker group successfully finished. Waiting 300 seconds for other agents to finish.
+[2026-05-01 15:27:49,177] [INFO] [ft_launcher10418@gpu003] Agent .run() is OK. No failures in the result. result=RunResult(state=<WorkerState.SUCCEEDED: 'SUCCEEDED'>, return_values={0: None, 1: None, 2: None, 3: None, 4: None, 5: None, 6: None, 7: None}, failures={})
+[2026-05-01 15:27:49,179] [INFO] [ft_launcher10418@gpu003] The node 'gpu003_10418_0' has closed the rendezvous '193b7481-38a6-40d1-a803-c158ce61499c'.
+[2026-05-01 15:27:49,179] [INFO] [ft_launcher10418@gpu003] Rendezvous don't have any nodes. Leaving the store hosting process...
+[2026-05-01 15:27:49,179] [ALWAYS] [RankMonServer.Restarter] [NestedRestarter] name=[InJob] state=aborted
+[2026-05-01 15:27:49,240] [INFO] [ft_launcher10418@gpu003] Agent exits with exit code = 0.

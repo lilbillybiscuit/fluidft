@@ -1,6 +1,6 @@
-# Fluid-RLC Architecture
+# FluidFT Architecture
 
-Fluid-RLC is a recovery-layout compiler. It observes resource events, solves
+FluidFT is a recovery-layout compiler. It observes resource events, solves
 for a valid target layout, certifies the plan, and executes only the subset the
 backend can realize safely.
 

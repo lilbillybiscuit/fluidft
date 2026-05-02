@@ -1,0 +1,13 @@
+size,mechanism,count
+512,bypass_unit,1
+512,fail_closed,3
+512,reshard,3
+4096,bypass_unit,1
+4096,fail_closed,3
+4096,reshard,3
+16384,bypass_unit,1
+16384,fail_closed,3
+16384,reshard,3
+100000,bypass_unit,1
+100000,fail_closed,3
+100000,reshard,3

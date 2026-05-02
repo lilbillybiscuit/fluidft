@@ -1,9 +1,7 @@
 # Recovery Layout Compiler
 
-FluidFT's canonical implementation is now the Fluid-RLC path exposed from the
-top-level `fluidft` package. The old `fluidft.compute`, `fluidft.recovery`, and
-`fluidft.control` packages are deprecated research surfaces and are not the
-source of truth for new runtime behavior.
+FluidFT's canonical implementation is exposed from the top-level `fluidft`
+package and the `fluidft.runtime` control services.
 
 ## Contract
 
@@ -12,7 +10,7 @@ Recover(LayoutState, ResourceEventBatch, RecoveryPolicy)
   -> RecoveryPlan(target LayoutState, TransitionIR, Certificate)
 ```
 
-On each event batch, Fluid-RLC must either:
+On each event batch, FluidFT must either:
 
 1. commit a certified recovery plan,
 2. restore from the latest committed checkpoint, or
@@ -46,7 +44,8 @@ unless a backend plugin declares and tests support.
 - `fluidft.planner`: target-layout solver and certification.
 - `fluidft.backend.pytorch`: DDP hook, variable-work sampler, DCP checkpoint
   manager, and PyTorch object registration.
-- `fluidft.runtime`: coordinator, rank commands, lifecycle state, and
+- `fluidft.runtime`: trainer-side control client, auto-started rank agent,
+  bootstrap/aggregator services, command streams, lifecycle state, and
   heartbeats.
 - `fluidft.launcher` / `fluidft.cli`: local launch and operator controls.
 

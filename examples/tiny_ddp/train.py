@@ -1,4 +1,4 @@
-"""Tiny local PyTorch DDP acceptance demo for Fluid-RLC.
+"""Tiny local PyTorch DDP acceptance demo for FluidFT.
 
 Runs on CPU with ``gloo`` under ``fluidrun`` and exercises the MVP path:
 session preparation, Fluid sampler, weighted DDP hook, boundary snapshots,

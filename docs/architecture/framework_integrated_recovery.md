@@ -44,12 +44,24 @@ are discarded.
 
 ## Control Plane
 
-The coordinator is the source of truth for membership, fault events, transition
-decisions, and recovery log ordering. Sidecars own external process lifecycle:
-kill, observe exit, and eventually restart. Training processes and framework
-runtimes emit boundary phase and recovery events.
+FluidFT's production control path is a delivery layer around the recovery
+runtime, not part of the planner or framework backend. The trainer process
+talks to a local `ControlPlane` client. In the lightweight Phase 1 design, that
+client auto-starts a per-rank `fluidft-agent` child process when
+`control="auto"` is selected. Rank 0 also auto-starts the default
+bootstrap/aggregator when no bootstrap address is provided. The trainer talks to
+the agent over Unix-socket HTTP/JSON; the agent joins the rank-0 aggregator and
+receives commands over bounded Server-Sent Events streams with `after_seq`
+polling fallback.
 
-Current implementation:
+The rank-0 bootstrap/aggregator is the first network hop. It assigns each rank
+agent a parent route, records durable recovery decisions in the control log,
+validates submitted plans against the durable log head, and fans out committed
+commands to children. A later deployment can split bootstrap, aggregator, and
+durable log services across a hierarchy, but the trainer-facing contract remains
+the same.
+
+Current trainer/runtime behavior:
 
 - Trainers emit `boundary_phase` events for `ready`, `forward`, `backward`,
   `optimizer_step`, `committed`, and `recovering`.
@@ -62,14 +74,14 @@ Current implementation:
 - A recovery lease requires all registered trainer ranks in the current
   membership epoch to acknowledge a kill-safe boundary before the coordinator
   emits a sidecar kill command.
-- Trainer control clients pause only when the coordinator returns a lease
-  action from a boundary report. Normal no-fault boundary reports still return
-  immediately. The pause releases when the coordinator emits
+- Trainer control clients pause only when the control plane returns a lease or
+  recovery action from a boundary report. Normal no-fault boundary reports still
+  return immediately. The pause releases when the control plane emits
   `recovery_requested`, so a surviving runtime rank can run the planner and
   submit the proposal.
-- The coordinator never accepts a benchmark-provided transition as the source
+- The control plane never accepts a benchmark-provided transition as the source
   of truth. It records an observed failure, requests recovery from the runtime,
-  and commits only a trainer-emitted `recovery_proposal`.
+  and commits only a trainer-emitted plan that survives log invalidation checks.
 - DDP/NCCL exceptions observed in the FluidFT Qwen loop are reported as
   `RecoveryEvent` records before applying the committed transition.
 
@@ -83,10 +95,13 @@ recovery_lease_granted
 fault_injected
 sidecar_command
 trainer_killed
-failure_observed
+resource_event_recorded
 recovery_requested
-recovery_proposal                  (from a surviving FluidFT runtime)
-transition_committed
+plan_submitted                     (from a surviving FluidFT runtime)
+plan_prepared
+plan_staged
+plan_committing
+plan_committed
 transition_applied                  (from surviving trainers)
 ```
 
@@ -95,6 +110,34 @@ fault injector from conflating "I want a kill" with "the transition happened,"
 and it gives survivor ranks a concrete place to pause outside collectives. The
 runtime proposal is where FluidFT's planner chooses transitions such as
 `DropUnit`, `Shrink`, or future resharding plans from the current logical state.
+
+The lightweight auto-agent path uses the following sequence for command
+delivery:
+
+```text
+trainer starts normally
+FluidSession.__enter__ starts rank-local fluidft-agent
+rank-0 aggregator is started if this is rank 0
+agent joins rank-0 bootstrap/master
+bootstrap returns parent route + after_seq
+agent opens SSE command stream to parent
+trainer emits events to local agent
+agent forwards durable records upstream
+aggregator validates plan submissions against durable log head
+aggregator appends plan_committed through CAS on epochs
+agent streams plan_committed back to trainer
+```
+
+If a stream breaks, the child reconnects with `after_seq` and polls until the
+stream is healthy again. If the local rank agent dies, the trainer pauses at the
+next safe boundary and restarts it. Trainers do not connect to etcd or any
+future durable store directly; only bootstrap/aggregator services do.
+
+The Phase-1 durable store can be memory, FluidFT-managed etcd, or an external
+etcd cluster. CAS-backed append sequencing is used for etcd so aggregator
+restarts cannot reuse durable sequence numbers, and plan commits CAS against the
+membership/layout epochs before advancing them. Rank 0 remains a Phase-1 SPOF;
+standby aggregator election from etcd state is the next control-plane phase.
 
 The coordinator does not perform framework collectives. Framework adapters own:
 

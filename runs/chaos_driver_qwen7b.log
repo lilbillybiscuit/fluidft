@@ -1,0 +1,15 @@
+[chaos] out_dir=runs/chaos/20260501_170641
+[chaos] model=Qwen/Qwen2.5-7B-Instruct world=8 period=90.0s rejoin=0.0s
+[chaos] cohort 1 ready at t=1777655217.4
+[chaos] kill #1 → rank 1 pid=59635 at step 544 t=90.3s
+[chaos] cohort 2 ready at t=93.8s
+[chaos]   recovery_latency = 22.80s (kill #1 → first post-restart step)
+[chaos] kill #2 → rank 6 pid=12983 at step 1133 t=203.9s
+[chaos] cohort 3 ready at t=207.4s
+[chaos]   recovery_latency = 23.30s (kill #2 → first post-restart step)
+[chaos] kill #3 → rank 5 pid=28734 at step 1739 t=318.3s
+[chaos] cohort 4 ready at t=324.8s
+[chaos]   recovery_latency = 0.15s (kill #3 → first post-restart step)
+[chaos] kill #4 → rank 2 pid=43365 at step 2192 t=416.1s
+[chaos] cohort 5 ready at t=420.1s
+[chaos]   recovery_latency = 24.49s (kill #4 → first post-restart step)

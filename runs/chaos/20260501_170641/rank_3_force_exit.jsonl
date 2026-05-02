@@ -1,0 +1,4 @@
+{"event": "watchdog_force_exit", "ts": 1777655307.8366377, "signal": {"event": "rank_dead", "rank": 1, "pid": 59635, "ts": 1777655307.7594862}}
+{"event": "watchdog_force_exit", "ts": 1777655421.4852653, "signal": {"event": "rank_dead", "rank": 6, "pid": 12983, "ts": 1777655421.3180666}}
+{"event": "watchdog_force_exit", "ts": 1777655535.81271, "signal": {"event": "rank_dead", "rank": 5, "pid": 28734, "ts": 1777655535.812001}}
+{"event": "watchdog_force_exit", "ts": 1777655633.7778625, "signal": {"event": "rank_dead", "rank": 2, "pid": 43365, "ts": 1777655633.579366}}

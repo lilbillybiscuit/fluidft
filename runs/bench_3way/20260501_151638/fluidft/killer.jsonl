@@ -1,0 +1,2 @@
+{"event": "killer_start", "victim": 5, "delay_s": 24.641694373048836, "ts": 1777648613.0515816}
+{"event": "process_already_gone", "victim": 5, "pid": 13211, "ts": 1777648637.7182333}

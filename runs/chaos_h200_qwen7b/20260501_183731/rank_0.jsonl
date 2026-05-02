@@ -1,0 +1,12 @@
+{"ts": 1777660652.3131866, "event": "boot", "rank": 0, "world": 2, "pid": 49110}
+{"ts": 1777660654.16875, "event": "fluidft_seam_armed"}
+{"ts": 1777660660.790956, "event": "model_ready"}
+{"ts": 1777660662.0098188, "event": "step_committed", "step": 0, "loss": 3.312039852142334, "wall_s": 1.1835980415344238}
+{"ts": 1777660662.1946256, "event": "step_committed", "step": 1, "loss": 1.4914969205856323, "wall_s": 0.18323516845703125}
+{"ts": 1777660662.3760808, "event": "step_committed", "step": 2, "loss": 0.9154178500175476, "wall_s": 0.18097758293151855}
+{"ts": 1777660662.5598338, "event": "step_committed", "step": 3, "loss": 0.3792860507965088, "wall_s": 0.18332433700561523}
+{"ts": 1777660662.7430015, "event": "step_committed", "step": 4, "loss": 0.21406859159469604, "wall_s": 0.18269681930541992}
+{"ts": 1777660662.922425, "event": "step_committed", "step": 5, "loss": 0.23049427568912506, "wall_s": 0.17903375625610352}
+{"ts": 1777660663.1029267, "event": "step_committed", "step": 6, "loss": 0.20024250447750092, "wall_s": 0.1800689697265625}
+{"ts": 1777660663.1067433, "event": "fatal", "err": "AttributeError(\"'RecoveryDecision' object has no attribute 'explanation'\")"}
+{"ts": 1777660663.9642458, "event": "exit", "completed_steps": 7, "exit_for_restart": true, "seam_fired": false}
