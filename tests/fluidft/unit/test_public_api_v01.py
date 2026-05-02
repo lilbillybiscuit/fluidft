@@ -138,6 +138,45 @@ def test_realization_registration_keeps_complex_axes_planning_only() -> None:
     )
 
 
+def test_fsdp_and_hsdp_realizations_are_registered() -> None:
+    """FSDP/HSDP now use the real ``FSDPRealization`` (live cross-mesh
+    reshard) plus a checkpoint fallback. Registration test: both kinds
+    show up as candidates of *some* shape (live or restore)."""
+    policy = fluid.RecoveryPolicy(allow=["reshard", "restore_checkpoint", "drop_structural_unit"])
+    state = _mesh_state(
+        world_size=4,
+        axes=(fluid.AxisSpec("dp", 2), fluid.AxisSpec("fsdp", 2, min_size=1)),
+        realizations=(
+            fluid.RealizationSpec("dp0", "data_parallel", ("dp",)),
+            fluid.RealizationSpec("fsdp0", "fsdp", ("fsdp",)),
+            fluid.RealizationSpec("hsdp0", "hsdp", ("dp", "fsdp")),
+        ),
+        policy=policy,
+        checkpoint=fluid.CheckpointRecord(
+            "ckpt-7",
+            "/checkpoints/ckpt-7",
+            step=7,
+            epoch=2,
+            status=fluid.CheckpointStatus.COMMITTED,
+        ),
+    )
+
+    assert fluid.FSDPParallel(axis="fsdp").kind == "fsdp"
+    assert fluid.HSDPParallel(replica_axis="dp", shard_axis="fsdp").axes == ("dp", "fsdp")
+
+    decision = fluid.recover(state, fluid.ResourceEvent.loss("1"), policy=policy)
+    assert decision.ok
+
+    all_plans = list(decision.candidates) + list(decision.rejected) + [decision.plan]
+    fsdp_plans = [p for p in all_plans if p.id.startswith("fsdp:")]
+    hsdp_plans = [p for p in all_plans if p.id.startswith("hsdp:")]
+    assert fsdp_plans, "FSDPRealization produced no candidates"
+    assert hsdp_plans, "HSDPRealization produced no candidates"
+    # Live reshard or checkpoint restore — both shapes are acceptable.
+    assert any("live_reshard" in p.id or "restore" in p.id for p in fsdp_plans)
+    assert any("live_reshard" in p.id or "restore" in p.id for p in hsdp_plans)
+
+
 def test_degrade_loss_join_and_checkpoint_fallback_planner_outcomes() -> None:
     degrade_policy = fluid.RecoveryPolicy(allow=["rebalance_work"])
     degrade_state = fluid.simple_dp_state(4, policy=degrade_policy)

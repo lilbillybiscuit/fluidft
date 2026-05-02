@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Summarize artifacts produced by run_fluid_rlc_scavenge_gpu.sbatch."""
+"""Summarize artifacts produced by run_fluidft_scavenge_gpu.sbatch."""
 
 from __future__ import annotations
 

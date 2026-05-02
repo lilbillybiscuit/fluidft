@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Small Fluid-RLC validation payload for scavenge_gpu Slurm jobs."""
+"""Small FluidFT validation payload for scavenge_gpu Slurm jobs."""
 
 from __future__ import annotations
 
@@ -52,7 +52,7 @@ def main(argv: list[str] | None = None) -> int:
     rank = int(os.environ.get("RANK", "0"))
     local_rank = int(os.environ.get("LOCAL_RANK", "0"))
     world_size = int(os.environ.get("WORLD_SIZE", "1"))
-    job_id = os.environ.get("FLUID_JOB_ID", f"fluid-rlc-{os.environ.get('SLURM_JOB_ID', 'local')}")
+    job_id = os.environ.get("FLUID_JOB_ID", f"fluidft-{os.environ.get('SLURM_JOB_ID', 'local')}")
     control_url = os.environ.get("FLUID_COORDINATOR_URL")
     events_path = run_dir / "events" / f"rank_{rank}.jsonl"
 

@@ -1,6 +1,9 @@
 from __future__ import annotations
 
+import time
 from dataclasses import replace
+
+import pytest
 
 import fluidft as fluid
 
@@ -117,7 +120,7 @@ def test_checkpoint_registry_uses_only_latest_committed_record():
 
 
 def test_pytorch_state_capture_records_regions_and_sources():
-    torch = __import__("torch")
+    torch = pytest.importorskip("torch")
     model = torch.nn.Sequential(torch.nn.Linear(2, 4), torch.nn.ReLU(), torch.nn.Linear(4, 1))
     optimizer = torch.optim.SGD(model.parameters(), lr=0.01)
     policy = fluid.RecoveryPolicy()
@@ -156,3 +159,41 @@ def test_committed_checkpoint_fallback_is_selected_when_live_state_unavailable()
     assert decision.plan.action == "restore_checkpoint"
     assert decision.plan.metadata["checkpoint_id"] == "ckpt-10"
     assert decision.plan.certificate.ok
+
+
+def test_dcp_checkpoint_manager_uses_committed_dcp_restore(tmp_path):
+    torch = pytest.importorskip("torch")
+    from fluidft.backend.pytorch.dcp import DCPCheckpointManager
+
+    model = torch.nn.Linear(2, 1)
+    optimizer = torch.optim.SGD(model.parameters(), lr=0.01)
+    for param in model.parameters():
+        param.data.fill_(7.0)
+
+    manager = DCPCheckpointManager(tmp_path)
+    record = manager.async_save(
+        step=3,
+        model=model,
+        optimizer=optimizer,
+        fluid_state={"epoch": 2, "global_step": 3},
+    )
+
+    latest = None
+    for _ in range(50):
+        latest = manager.latest_committed()
+        if latest is not None:
+            break
+        time.sleep(0.1)
+
+    assert latest is not None
+    assert latest.id == record.id
+    assert (tmp_path / record.id / ".metadata").exists()
+    assert (tmp_path / record.id / "fluid_state.json").exists()
+
+    for param in model.parameters():
+        param.data.zero_()
+
+    restored = manager.restore(model=model, optimizer=optimizer)
+
+    assert restored.id == record.id
+    assert all(float(param.detach().flatten()[0]) == 7.0 for param in model.parameters())

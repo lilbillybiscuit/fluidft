@@ -124,6 +124,21 @@ def test_coordinator_lifecycle_endpoints_and_degrade_plan(tmp_path):
         assert state["last_plan"]["id"] == "plan-1"
 
 
+def test_coordinator_rejects_invalid_plan_lifecycle_order(tmp_path):
+    job = "bad-lifecycle-it"
+    with running_coordinator(tmp_path) as base:
+        json_request("POST", base, "/v1/jobs/register", {"job_id": job})
+        req = request.Request(
+            f"{base}/v1/jobs/{job}/plans/plan-1/commit",
+            data=json.dumps({"rank": 0}).encode(),
+            headers={"content-type": "application/json"},
+            method="POST",
+        )
+
+        with pytest.raises(Exception):
+            request.urlopen(req, timeout=10)
+
+
 def test_fluidctl_status_checkpoint_and_inject_commands(tmp_path):
     job = "cli-it"
     with running_coordinator(tmp_path) as base:
@@ -163,6 +178,29 @@ def test_fluidctl_status_checkpoint_and_inject_commands(tmp_path):
         layout = run_fluidctl(base, job, "layout")
         assert layout["epoch"] == 1
         assert layout["last_plan"]["command"]["command"] == "UPDATE_WEIGHTS"
+
+
+def test_fluidctl_planner_simulate_writes_handoff_artifacts(tmp_path):
+    payload = run_fluidctl(
+        "http://127.0.0.1:9",
+        "unused",
+        "planner",
+        "simulate",
+        "--out-dir",
+        str(tmp_path / "planner"),
+    )
+
+    assert len(payload["scenarios"]) >= 10
+    ids = {item["id"] for item in payload["scenarios"]}
+    assert {
+        "slow_dp_replica",
+        "tp_rank_failure_state_recoverable",
+        "pp_stage_failure",
+        "cp_worker_failure",
+        "join_spare_devices",
+    } <= ids
+    for path in payload["artifacts"].values():
+        assert Path(path).exists()
 
 
 def test_checkpoint_latest_committed_registry_and_coordinator(tmp_path):
