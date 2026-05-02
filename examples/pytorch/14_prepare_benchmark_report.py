@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 from collections import Counter
 import json
 from pathlib import Path
@@ -132,6 +133,39 @@ def _write_markdown(summaries: list[dict], path: Path) -> None:
     path.write_text("\n".join(rows) + "\n")
 
 
+def _write_csv(summaries: list[dict], path: Path) -> None:
+    fields = [
+        "artifact",
+        "type",
+        "metric_steps",
+        "max_step",
+        "final_loss",
+        "recovery_s",
+        "elapsed_s",
+        "survivors",
+        "dropped",
+        "max_diff",
+    ]
+    with path.open("w", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer.writeheader()
+        for item in summaries:
+            writer.writerow(
+                {
+                    "artifact": item["path"],
+                    "type": item["type"],
+                    "metric_steps": item.get("metric_steps"),
+                    "max_step": item.get("max_step"),
+                    "final_loss": item.get("final_loss"),
+                    "recovery_s": item.get("recovery_s"),
+                    "elapsed_s": item.get("elapsed_s"),
+                    "survivors": item.get("survivors"),
+                    "dropped": item.get("dropped"),
+                    "max_diff": item.get("max_diff"),
+                }
+            )
+
+
 def _plot(summaries: list[dict], out_dir: Path) -> None:
     try:
         import matplotlib
@@ -173,11 +207,14 @@ def main() -> None:
     stamp = time.strftime("%Y%m%d-%H%M%S")
     json_path = out_dir / f"summary_{stamp}.json"
     md_path = out_dir / f"summary_{stamp}.md"
+    csv_path = out_dir / f"summary_{stamp}.csv"
     json_path.write_text(json.dumps({"summaries": summaries}, indent=2, sort_keys=True))
     _write_markdown(summaries, md_path)
+    _write_csv(summaries, csv_path)
     _plot(summaries, out_dir)
     print(f"wrote {json_path}")
     print(f"wrote {md_path}")
+    print(f"wrote {csv_path}")
 
 
 if __name__ == "__main__":

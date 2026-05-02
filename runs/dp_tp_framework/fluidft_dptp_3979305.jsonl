@@ -1,1 +1,0 @@
-{"dp": 3, "elapsed_s": 60.645347356796265, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 512, "loss": 1.6181315183639526, "rank": 0, "step": 0, "tp": 4}

@@ -1,2 +1,0 @@
-nodes=r102u21n01,r102u28n01,r108u16n01 framework=torchft_dptp dp=3 tp=4 jsonl=runs/dp_tp_framework/torchft_dptp_3979297.jsonl
-fault injection enabled ranks=8 after=1s signal=SIGKILL

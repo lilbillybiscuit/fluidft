@@ -1,1 +1,0 @@
-/var/spool/slurmd/job4117686/slurm_script: line 152: 3417841 Terminated              "${PYTHON_BIN}" -m fluidft.runtime.coordinator --host 0.0.0.0 --port "${coord_port}" --store "${RUN_DIR}/control_store.json" > "${RUN_DIR}/coordinator.log" 2>&1

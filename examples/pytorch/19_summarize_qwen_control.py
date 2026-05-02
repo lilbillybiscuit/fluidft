@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 from collections import defaultdict
 from pathlib import Path
@@ -236,6 +237,45 @@ def _write_markdown(summary: dict, path: Path) -> None:
     path.write_text("\n".join(lines) + "\n")
 
 
+def _write_csv(summary: dict, path: Path) -> None:
+    fields = [
+        "run",
+        "framework",
+        "completed",
+        "worker_generations",
+        "metric_count",
+        "eval_count",
+        "final_step",
+        "loss_delta",
+        "eval_loss_delta",
+        "eval_token_accuracy_delta",
+        "planning_elapsed_ms",
+        "fault_to_next_metric_s",
+        "committed_to_next_metric_s",
+    ]
+    with path.open("w", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer.writeheader()
+        for run_id, item in summary["runs"].items():
+            writer.writerow(
+                {
+                    "run": run_id,
+                    "framework": item["framework"],
+                    "completed": item["completed"],
+                    "worker_generations": item["worker_generations"],
+                    "metric_count": item["metric_count"],
+                    "eval_count": item["eval_count"],
+                    "final_step": item["final_step"],
+                    "loss_delta": item["loss_delta"],
+                    "eval_loss_delta": item["eval_loss_delta"],
+                    "eval_token_accuracy_delta": item["eval_token_accuracy_delta"],
+                    "planning_elapsed_ms": item["planning_elapsed_ms"],
+                    "fault_to_next_metric_s": item["fault_to_next_metric_s"],
+                    "committed_to_next_metric_s": item["committed_to_next_metric_s"],
+                }
+            )
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("jsonl")
@@ -249,10 +289,13 @@ def main() -> None:
     stem = src.stem
     json_path = out_dir / f"{stem}_summary.json"
     md_path = out_dir / f"{stem}_summary.md"
+    csv_path = out_dir / f"{stem}_summary.csv"
     json_path.write_text(json.dumps(summary, indent=2, sort_keys=True))
     _write_markdown(summary, md_path)
+    _write_csv(summary, csv_path)
     print(json_path)
     print(md_path)
+    print(csv_path)
 
 
 if __name__ == "__main__":

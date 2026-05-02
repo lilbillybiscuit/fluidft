@@ -1,3 +1,0 @@
-{"dp": 3, "elapsed_s": 2.9065701961517334, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 128, "loss": 0.8735322952270508, "rank": 0, "step": 0, "tp": 4, "tp_sizes": [4, 4, 4]}
-{"dp": 3, "elapsed_s": 3.1154377460479736, "event": "metric_step", "framework": "fluidft_dptp", "hidden": 128, "loss": 0.9874768853187561, "rank": 0, "step": 1, "tp": 4, "tp_sizes": [4, 4, 4]}
-{"dp": 3, "elapsed_s": 3.1312355995178223, "event": "complete", "framework": "fluidft_dptp", "rank": 0, "steps": 2, "tp": 4}
