@@ -1,0 +1,116 @@
+From: fluidft <fluidft@localhost>
+Subject: [PATCH 0003] c10d: FluidFT force-shutdown hook for in-process recovery
+
+Adds a FluidFT-specific force-shutdown binding used by the Python recovery
+runtime after the NCCL watchdog has reported a hard peer failure.  The binding
+is intentionally conservative: prefer a native per-PG FluidFT method when a
+future ProcessGroupNCCL implementation exposes one, otherwise use the process
+group's existing abort/shutdown method so Python can drive bounded teardown
+before forming survivor-only process groups.
+
+This patch is the ABI/API anchor for the fuller NCCL abort-and-continue mode:
+the Python side calls `torch.distributed._fluidft.force_shutdown_process_group`
+and does not depend on the exact C++ teardown implementation.
+
+---
+ torch/csrc/distributed/c10d/init.cpp | 39 +++++++++++++++++++++++++++
+ torch/distributed/_fluidft.py        | 39 +++++++++++++++++++++++++++
+ 2 files changed, 78 insertions(+)
+
+diff --git a/torch/csrc/distributed/c10d/init.cpp b/torch/csrc/distributed/c10d/init.cpp
+--- a/torch/csrc/distributed/c10d/init.cpp
++++ b/torch/csrc/distributed/c10d/init.cpp
+@@ -1035,6 +1035,45 @@
+   module.def("_fluidft_clear_reducer_bucket_callback", []() {
+     ::c10d::fluidft::FluidftRegistry::instance().clear_reducer_bucket_callback();
+   });
++
++  module.def(
++      "_fluidft_force_shutdown",
++      [](py::object process_group, double timeout_s) {
++        py::dict out;
++        out["timeout_s"] = timeout_s;
++        if (process_group.is_none()) {
++          out["status"] = "skipped";
++          out["reason"] = "no_process_group";
++          return out;
++        }
++        try {
++          if (py::hasattr(process_group, "_fluidft_force_shutdown")) {
++            process_group.attr("_fluidft_force_shutdown")(timeout_s);
++            out["status"] = "applied";
++            out["method"] = "_fluidft_force_shutdown";
++            return out;
++          }
++          if (py::hasattr(process_group, "abort")) {
++            process_group.attr("abort")();
++            out["status"] = "applied";
++            out["method"] = "abort";
++            return out;
++          }
++          if (py::hasattr(process_group, "shutdown")) {
++            process_group.attr("shutdown")();
++            out["status"] = "applied";
++            out["method"] = "shutdown";
++            return out;
++          }
++        } catch (const py::error_already_set& e) {
++          out["status"] = "failed";
++          out["error"] = e.what();
++          return out;
++        }
++        out["status"] = "skipped";
++        out["reason"] = "no_shutdown_method";
++        return out;
++      },
++      py::arg("process_group") = py::none(),
++      py::arg("timeout_s") = 2.0);
+ 
+   // Bindings for GroupRegistry.hpp
+diff --git a/torch/distributed/_fluidft.py b/torch/distributed/_fluidft.py
+--- a/torch/distributed/_fluidft.py
++++ b/torch/distributed/_fluidft.py
+@@ -41,6 +41,7 @@ __all__ = [
+     "set_bridge_pg_provider",
+     "clear_bridge_pg_provider",
++    "force_shutdown_process_group",
+     "reshard_dtensor",
+     "reshard_dtensors_batched",
+ ]
+@@ -89,6 +90,44 @@ def clear_bridge_pg_provider():
+     _fluidft_clear_bridge_pg_provider()
+ 
+ 
++def force_shutdown_process_group(pg=None, *, timeout_s=2.0):
++    """Best-effort shutdown hook for FluidFT in-process recovery."""
++    import torch.distributed as dist
++    try:
++        from torch._C import _distributed_c10d as c10d
++        native = getattr(c10d, "_fluidft_force_shutdown", None)
++        if native is not None:
++            if pg is None and dist.is_available() and dist.is_initialized():
++                pg = dist.group.WORLD
++            return native(pg, timeout_s)
++    except Exception:
++        pass
++
++    if pg is None and dist.is_available() and dist.is_initialized():
++        pg = dist.group.WORLD
++    if pg is None:
++        return {"status": "skipped", "reason": "no_process_group"}
++    for name in ("_fluidft_force_shutdown", "abort", "shutdown"):
++        method = getattr(pg, name, None)
++        if method is None:
++            continue
++        try:
++            try:
++                method(timeout_s=timeout_s)
++            except TypeError:
++                method()
++            return {"status": "applied", "method": name}
++        except Exception as exc:
++            return {"status": "failed", "method": name, "error": repr(exc)}
++    return {"status": "skipped", "reason": "no_shutdown_method"}
++
++
+ def reshard_dtensor(dtensor, target_mesh, target_placements):

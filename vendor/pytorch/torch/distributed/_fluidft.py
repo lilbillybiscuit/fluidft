@@ -42,7 +42,9 @@ __all__ = [
     "clear_reducer_bucket_callback",
     "set_bridge_pg_provider",
     "clear_bridge_pg_provider",
+    "force_shutdown_process_group",
     "reshard_dtensor",
+    "reshard_dtensors_batched",
 ]
 
 
@@ -88,6 +90,44 @@ def clear_bridge_pg_provider():
     _fluidft_clear_bridge_pg_provider()
 
 
+def force_shutdown_process_group(pg=None, *, timeout_s=2.0):
+    """Best-effort shutdown hook for FluidFT in-process recovery.
+
+    Newer rebuilt FluidFT PyTorch wheels may provide a native
+    ``_fluidft_force_shutdown`` binding.  When running against a wheel without
+    that binding, fall back to the existing process-group methods used by
+    ``destroy_process_group``.
+    """
+    import torch.distributed as dist
+    try:
+        from torch._C import _distributed_c10d as c10d
+        native = getattr(c10d, "_fluidft_force_shutdown", None)
+        if native is not None:
+            if pg is None and dist.is_available() and dist.is_initialized():
+                pg = dist.group.WORLD
+            return native(pg, timeout_s)
+    except Exception:
+        pass
+
+    if pg is None and dist.is_available() and dist.is_initialized():
+        pg = dist.group.WORLD
+    if pg is None:
+        return {"status": "skipped", "reason": "no_process_group"}
+    for name in ("_fluidft_force_shutdown", "abort", "shutdown"):
+        method = getattr(pg, name, None)
+        if method is None:
+            continue
+        try:
+            try:
+                method(timeout_s=timeout_s)
+            except TypeError:
+                method()
+            return {"status": "applied", "method": name}
+        except Exception as exc:
+            return {"status": "failed", "method": name, "error": repr(exc)}
+    return {"status": "skipped", "reason": "no_shutdown_method"}
+
+
 def reshard_dtensor(dtensor, target_mesh, target_placements):
     """Redistribute a DTensor onto a *different* DeviceMesh.
 
@@ -112,3 +152,65 @@ def reshard_dtensor(dtensor, target_mesh, target_placements):
             "registered. Call torch.distributed._fluidft.set_bridge_pg_provider(...) first."
         )
     return dtensor.redistribute(device_mesh=target_mesh, placements=target_placements)
+
+
+def reshard_dtensors_batched(dtensors, target_mesh, target_placements):
+    """Coalesced cross-mesh reshard of multiple DTensors.
+
+    Equivalent in observable behavior to::
+
+        [reshard_dtensor(d, target_mesh, pl) for d, pl in zip(...)]
+
+    but for the GROW path (target mesh contains ranks not in source mesh) it
+    issues ONE NCCL bridge broadcast per dtype instead of one per tensor.
+    Per-tensor NCCL launch overhead is the dominant cost when recovering
+    many small/medium state tensors (param + Adam moments × N layers), so
+    this typically delivers a large speedup over per-tensor reshard.
+
+    All input DTensors must share the same source DeviceMesh.
+
+    Args:
+        dtensors: list of DTensors to reshard.
+        target_mesh: destination DeviceMesh (may grow, shrink, or replace ranks).
+        target_placements: either a single ``list[Placement]`` applied to all
+            tensors, or a ``list[list[Placement]]`` of per-tensor placements.
+
+    Returns:
+        A new ``list[DTensor]`` (same length and order as ``dtensors``).
+    """
+    import torch.distributed.tensor as dt_mod
+    from torch.distributed.tensor._redistribute import (
+        _fluidft_batched_cross_mesh,
+        _fluidft_get_bridge_pg,
+    )
+
+    if not dtensors:
+        return []
+    for d in dtensors:
+        if not isinstance(d, dt_mod.DTensor):
+            raise TypeError(
+                f"reshard_dtensors_batched expects DTensors, got {type(d)}"
+            )
+
+    src_ranks = set(int(r) for r in dtensors[0].device_mesh.mesh.flatten().tolist())
+    dst_ranks = set(int(r) for r in target_mesh.mesh.flatten().tolist())
+    if not dst_ranks.issubset(src_ranks) and _fluidft_get_bridge_pg() is None:
+        raise RuntimeError(
+            "reshard_dtensors_batched: target mesh contains new ranks "
+            f"{sorted(dst_ranks - src_ranks)} but no bridge-PG provider is "
+            "registered. Call torch.distributed._fluidft.set_bridge_pg_provider(...) first."
+        )
+
+    if (
+        target_placements
+        and not isinstance(target_placements[0], (list, tuple))
+    ):
+        per_tensor = [list(target_placements) for _ in dtensors]
+    else:
+        if len(target_placements) != len(dtensors):
+            raise ValueError(
+                "per-tensor target_placements must match len(dtensors)"
+            )
+        per_tensor = [list(p) for p in target_placements]
+
+    return _fluidft_batched_cross_mesh(dtensors, target_mesh, per_tensor)

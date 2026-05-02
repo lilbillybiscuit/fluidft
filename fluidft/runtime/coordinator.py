@@ -1,4 +1,12 @@
-"""Small HTTP coordinator for Fluid-RLC v0.1."""
+# pragma: legacy
+"""Small HTTP coordinator for FluidFT v0.1.
+
+NOTE (legacy): the bench harness in ``examples/real_bench_common.py`` and the
+old spare-rank polling path still talk to this Coordinator. New code should
+route through the substrate aggregator (``fluidft.runtime.aggregator``) and
+the per-rank ``LocalAgentControlPlane``. This file is preserved to keep the
+benchmarking flow working — do not extend it.
+"""
 
 from __future__ import annotations
 
@@ -11,6 +19,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
+
+from fluidft.ir import PlanState
 
 
 @dataclass
@@ -133,6 +143,17 @@ class Coordinator:
         action: str,
         body: dict[str, Any],
     ) -> dict[str, Any]:
+        """Per-rank ACK collection plus optional quorum enforcement.
+
+        Quorum is opt-in: pass ``expected_world_size`` in the body of any
+        action call to require N distinct ranks ACK that action before the
+        plan transitions. Pass ``ack=false`` (with optional ``reason``) to
+        record a NACK; one NACK forces an immediate ABORTED transition and
+        fans out the abort to other ranks via plan state.
+
+        Without ``expected_world_size``, the coordinator preserves the
+        prior single-ACK transition behavior for backward compatibility.
+        """
         if action not in {"prepare", "stage", "commit", "abort"}:
             raise ValueError(f"unsupported plan lifecycle action: {action}")
         job = self.jobs.setdefault(job_id, JobState(job_id))
@@ -142,23 +163,72 @@ class Coordinator:
                 "id": plan_id,
                 "state": "draft",
                 "acks": {"prepare": [], "stage": [], "commit": [], "abort": []},
+                "nacks": {"prepare": [], "stage": [], "commit": [], "abort": []},
                 "created_at": time.time(),
             },
         )
-        transition = {
-            "prepare": "prepared",
-            "stage": "staged",
-            "commit": "committed",
-            "abort": "aborted",
-        }[action]
+        plan.setdefault("nacks", {"prepare": [], "stage": [], "commit": [], "abort": []})
         rank = body.get("rank")
+        ack_value = body.get("ack", True)
+        is_nack = ack_value is False or str(ack_value).lower() == "false"
+        expected = body.get("expected_world_size")
+        if expected is None:
+            expected = plan.get("expected_world_size")
+        else:
+            expected = int(expected)
+            plan["expected_world_size"] = expected
+
         if rank is not None:
-            plan["acks"].setdefault(action, []).append(str(rank))
-        plan["state"] = transition
+            target_bucket = plan["nacks"] if is_nack else plan["acks"]
+            target_bucket.setdefault(action, []).append(str(rank))
+            if is_nack and "reason" in body:
+                plan.setdefault("nack_reasons", []).append({
+                    "rank": str(rank),
+                    "action": action,
+                    "reason": body["reason"],
+                })
+
+        if is_nack:
+            current = PlanState(str(plan.get("state", "draft")))
+            if current not in {PlanState.COMMITTED, PlanState.ABORTED, PlanState.FAILED}:
+                _validate_lifecycle_transition(current, PlanState.ABORTED)
+                plan["state"] = PlanState.ABORTED.value
+                plan["aborted_at"] = time.time()
+                plan["payload"] = body
+            job.last_plan = plan
+            self._save()
+            return plan
+
+        current = PlanState(str(plan.get("state", "draft")))
+        transition = {
+            "prepare": PlanState.PREPARED,
+            "stage": PlanState.STAGED,
+            "commit": PlanState.COMMITTING,
+            "abort": PlanState.ABORTED,
+        }[action]
+
+        if expected is not None and expected > 1:
+            unique_acks = len(set(plan["acks"][action]))
+            if unique_acks < int(expected):
+                plan.setdefault("awaiting_quorum", {})[action] = {
+                    "acks": unique_acks,
+                    "expected": int(expected),
+                }
+                plan["updated_at"] = time.time()
+                plan["payload"] = body
+                self._save()
+                return plan
+            plan.get("awaiting_quorum", {}).pop(action, None)
+
+        _validate_lifecycle_transition(current, transition)
+        plan["state"] = transition.value
         plan["updated_at"] = time.time()
         plan["payload"] = body
         if action == "commit":
+            _validate_lifecycle_transition(PlanState.COMMITTING, PlanState.COMMITTED)
             job.epoch += 1
+            plan["state"] = PlanState.COMMITTED.value
+            plan["committed_at"] = time.time()
             plan["epoch"] = job.epoch
         job.last_plan = plan
         self._save()
@@ -353,3 +423,17 @@ def _plan_from_job(job: JobState, event: dict[str, Any]) -> dict[str, Any]:
     payload["epoch"] = job.epoch
     payload["command"] = "DRY_RUN"
     return payload
+
+
+def _validate_lifecycle_transition(current: PlanState, target: PlanState) -> None:
+    allowed = {
+        PlanState.DRAFT: {PlanState.PREPARED, PlanState.ABORTED, PlanState.FAILED},
+        PlanState.PREPARED: {PlanState.STAGED, PlanState.ABORTED, PlanState.FAILED},
+        PlanState.STAGED: {PlanState.COMMITTING, PlanState.ABORTED, PlanState.FAILED},
+        PlanState.COMMITTING: {PlanState.COMMITTED, PlanState.FAILED},
+        PlanState.COMMITTED: set(),
+        PlanState.ABORTED: set(),
+        PlanState.FAILED: set(),
+    }
+    if target not in allowed[current]:
+        raise ValueError(f"invalid plan lifecycle transition: {current.value} -> {target.value}")

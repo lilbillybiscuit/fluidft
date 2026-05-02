@@ -1613,6 +1613,143 @@ def _fluidft_cross_mesh_redistribute(
     return _fluidft_slice_for_spec(full, target_spec)
 
 
+def _fluidft_batched_cross_mesh(
+    dtensors,
+    target_mesh,
+    per_tensor_target_placements,
+):
+    """Cross-mesh redistribute of N DTensors using one bridge broadcast per dtype.
+
+    All ``dtensors`` must share the same source ``DeviceMesh``; ``target_mesh``
+    is the destination mesh (may overlap, grow, shrink, or fully replace
+    source ranks). Per-tensor source/target placements may differ.
+
+    Returns a list of new DTensors (same length and order as ``dtensors``).
+    Each result lives on ``target_mesh``; ranks not in ``target_mesh`` get an
+    empty DTensor placeholder.
+
+    Implementation notes:
+      * For the GROW path (target adds new ranks), tensors are bucketed by
+        dtype; each bucket is materialized into a single contiguous staging
+        buffer on the publisher and then broadcast in ONE NCCL call over the
+        bridge process group, amortizing per-call overhead across the bucket.
+      * For the SHRINK / same-set path, the bridge PG is not needed and each
+        tensor is materialized + sliced via the existing helpers (no batching
+        win there since the in-mesh all-gather already coalesces).
+    """
+    from collections import defaultdict
+    from functools import reduce
+    import operator
+    from torch.distributed.tensor._api import DTensor
+
+    if not dtensors:
+        return []
+
+    src_mesh = dtensors[0].device_mesh
+    for dt in dtensors:
+        if dt.device_mesh != src_mesh:
+            raise RuntimeError(
+                "_fluidft_batched_cross_mesh: all input DTensors must share "
+                "the same source DeviceMesh"
+            )
+    src_ranks = set(int(r) for r in src_mesh.mesh.flatten().tolist())
+    dst_ranks = set(int(r) for r in target_mesh.mesh.flatten().tolist())
+    in_src = src_mesh._is_current_rank_part_of_mesh()
+    in_dst = target_mesh._is_current_rank_part_of_mesh()
+    is_grow = not dst_ranks.issubset(src_ranks)
+
+    target_specs = []
+    for dt, tgt_pl in zip(dtensors, per_tensor_target_placements):
+        target_specs.append(
+            DTensorSpec(
+                target_mesh,
+                tuple(tgt_pl),
+                tensor_meta=dt._spec.tensor_meta,
+            )
+        )
+
+    device = dtensors[0]._local_tensor.device
+    results = [None] * len(dtensors)
+
+    def _empty_result(i):
+        spec = target_specs[i]
+        meta = spec.tensor_meta
+        local = torch.empty(0, dtype=meta.dtype, device=device)
+        return DTensor(local, spec, requires_grad=dtensors[i].requires_grad)
+
+    if not in_src and not in_dst:
+        return [_empty_result(i) for i in range(len(dtensors))]
+
+    if is_grow:
+        provider_out = _fluidft_get_bridge_pg()
+        if provider_out is None:
+            raise RuntimeError(
+                "_fluidft_batched_cross_mesh: grow path requires an active "
+                "bridge process group; call set_bridge_pg_provider(...)"
+            )
+        bridge_pg, publisher_global_rank = provider_out
+
+        buckets: dict = defaultdict(list)
+        for i, dt in enumerate(dtensors):
+            buckets[dt.dtype].append(i)
+
+        for dtype, idxs in buckets.items():
+            full_shapes = [
+                tuple(dtensors[i]._spec.tensor_meta.shape) for i in idxs
+            ]
+            full_numels = [
+                int(reduce(operator.mul, s, 1)) if s else 1 for s in full_shapes
+            ]
+            offsets = [0]
+            for n in full_numels:
+                offsets.append(offsets[-1] + n)
+            total = offsets[-1]
+
+            buf = torch.empty(total, dtype=dtype, device=device)
+
+            if in_src:
+                for k, i in enumerate(idxs):
+                    full = _fluidft_materialize_full(
+                        dtensors[i]._local_tensor, dtensors[i]._spec
+                    )
+                    buf[offsets[k] : offsets[k + 1]].copy_(full.reshape(-1))
+
+            if in_src or in_dst:
+                torch.distributed.broadcast(
+                    buf, src=publisher_global_rank, group=bridge_pg
+                )
+
+            for k, i in enumerate(idxs):
+                if not in_dst:
+                    results[i] = _empty_result(i)
+                    continue
+                full = buf[offsets[k] : offsets[k + 1]].view(full_shapes[k])
+                local = _fluidft_slice_for_spec(full, target_specs[i])
+                results[i] = DTensor(
+                    local.contiguous(),
+                    target_specs[i],
+                    requires_grad=dtensors[i].requires_grad,
+                )
+        return results
+
+    # Shrink / same-set path: no bridge PG needed; per-tensor gather + slice.
+    for i, dt in enumerate(dtensors):
+        if in_src:
+            full = _fluidft_materialize_full(dt._local_tensor, dt._spec)
+            if in_dst:
+                local = _fluidft_slice_for_spec(full, target_specs[i])
+                results[i] = DTensor(
+                    local.contiguous(),
+                    target_specs[i],
+                    requires_grad=dt.requires_grad,
+                )
+            else:
+                results[i] = _empty_result(i)
+        else:
+            results[i] = _empty_result(i)
+    return results
+
+
 def _fluidft_grow_redistribute(
     local_tensor: torch.Tensor,
     current_spec: DTensorSpec,

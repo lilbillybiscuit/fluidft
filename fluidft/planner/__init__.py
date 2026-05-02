@@ -1,4 +1,4 @@
-"""Fluid-RLC target-layout planner."""
+"""FluidFT target-layout planner."""
 
 from fluidft.planner.solver import RecoveryDecision, RecoverySolver, canonicalize_events, recover
 

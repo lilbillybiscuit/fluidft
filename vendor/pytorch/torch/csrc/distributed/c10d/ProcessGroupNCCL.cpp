@@ -2412,6 +2412,28 @@ void ProcessGroupNCCL::Watchdog::runLoop() {
         // Print the traceback of the collective at call time
         work.printTraceback();
 
+        // FluidFT recovery seam: DDP async all-reduce failures surface here,
+        // not through WorkNCCL::wait().  Give FluidFT a chance to abort NCCL
+        // locally, notify Python, and continue toward a survivor-only rebuild
+        // instead of sleeping for the flight-recorder dump and tearing down
+        // the whole process.
+        auto fluidftMode =
+            fluidft::recordNcclWorkException(work.pgDesc_, work.seq_);
+        if (fluidftMode == fluidft::HandledMode::kSwallow) {
+          LOG(ERROR) << c10::str(
+              pg_->logPrefix(),
+              "FluidFT swallowed NCCL watchdog exception for work sequence id: ",
+              work.seq_);
+          work.abort();
+          pg_->abortComms();
+          work.handleException(CleanUpOnly);
+          it = pg_->workMetaList_.erase(it);
+          pg_->heartbeatMonitor_->setLastWorkListUpdateTime(
+              std::chrono::steady_clock::now());
+          heartbeat_++;
+          continue;
+        }
+
         // broadcast remote error signal to all other ranks in this specific PG.
         // key/signal to write in the tcpstore is a string and pg specific:
         // format is: remote_error:pg_uid

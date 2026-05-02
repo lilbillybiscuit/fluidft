@@ -1,4 +1,4 @@
-"""Fluid-RLC parallelism realization plugins."""
+"""FluidFT parallelism realization plugins."""
 
 from fluidft.realization.base import *
 

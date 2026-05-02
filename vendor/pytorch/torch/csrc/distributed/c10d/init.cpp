@@ -1036,6 +1036,47 @@ Example:
     ::c10d::fluidft::FluidftRegistry::instance().clear_reducer_bucket_callback();
   });
 
+  module.def(
+      "_fluidft_force_shutdown",
+      [](py::object process_group, double timeout_s) {
+        py::dict out;
+        out["timeout_s"] = timeout_s;
+        if (process_group.is_none()) {
+          out["status"] = "skipped";
+          out["reason"] = "no_process_group";
+          return out;
+        }
+        try {
+          if (py::hasattr(process_group, "_fluidft_force_shutdown")) {
+            process_group.attr("_fluidft_force_shutdown")(timeout_s);
+            out["status"] = "applied";
+            out["method"] = "_fluidft_force_shutdown";
+            return out;
+          }
+          if (py::hasattr(process_group, "abort")) {
+            process_group.attr("abort")();
+            out["status"] = "applied";
+            out["method"] = "abort";
+            return out;
+          }
+          if (py::hasattr(process_group, "shutdown")) {
+            process_group.attr("shutdown")();
+            out["status"] = "applied";
+            out["method"] = "shutdown";
+            return out;
+          }
+        } catch (const py::error_already_set& e) {
+          out["status"] = "failed";
+          out["error"] = e.what();
+          return out;
+        }
+        out["status"] = "skipped";
+        out["reason"] = "no_shutdown_method";
+        return out;
+      },
+      py::arg("process_group") = py::none(),
+      py::arg("timeout_s") = 2.0);
+
   // Bindings for GroupRegistry.hpp
   //
   // Register a process group in the native registry. Process groups registered

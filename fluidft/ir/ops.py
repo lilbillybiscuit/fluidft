@@ -1,4 +1,4 @@
-"""Transition IR and lifecycle states for Fluid-RLC."""
+"""Transition IR and lifecycle states for FluidFT."""
 
 from __future__ import annotations
 
@@ -24,22 +24,33 @@ class OpKind(str, Enum):
     MARK_FAILED = "mark_failed"
     MARK_DEGRADED = "mark_degraded"
     LEASE_DEVICES = "lease_devices"
+    LEASE_SPARE = "lease_spare"
     ADMIT_UNIT = "admit_unit"
     HOLD_SPARE = "hold_spare"
     QUIESCE = "quiesce"
     ABORT_BOUNDARY = "abort_boundary"
     RESTORE_BOUNDARY = "restore_boundary"
     COPY_REGION = "copy_region"
+    COPY_SHARD_FROM_PEER = "copy_shard_from_peer"
     REPARTITION_REGION = "repartition_region"
     REBIND_REGION = "rebind_region"
     REBUILD_GROUP = "rebuild_group"
+    BUILD_PER_REPLICA_TP_GROUP = "build_per_replica_tp_group"
+    BUILD_DEVICE_MESH = "build_device_mesh"
+    RESHARD_DTENSOR = "reshard_dtensor"
+    REBUILD_LOCAL_MODULES = "rebuild_local_modules"
+    VALIDATE_SHARD_MAP = "validate_shard_map"
     INSTALL_DDP_HOOK = "install_ddp_hook"
+    INSTALL_LOGICAL_REDUCER = "install_logical_reducer"
     UPDATE_SAMPLER_WEIGHTS = "update_sampler_weights"
     LOAD_CHECKPOINT = "load_checkpoint"
     WAIT_CHECKPOINT_COMMIT = "wait_checkpoint_commit"
     COMMIT_EPOCH = "commit_epoch"
     FAIL_CLOSED = "fail_closed"
     EXIT_FOR_RESTART = "exit_for_restart"
+    MIGRATE_PP_LAYERS = "migrate_pp_layers"
+    REBUILD_PIPELINE_SCHEDULE = "rebuild_pipeline_schedule"
+    UPDATE_PIPELINE_RANKS = "update_pipeline_ranks"
 
 
 @dataclass(frozen=True)
@@ -84,6 +95,23 @@ class RecoveryPlan:
     state: PlanState = PlanState.DRAFT
     explanation: str = ""
     metadata: dict[str, Any] = field(default_factory=dict)
+
+    def transition(self, state: PlanState | str) -> "RecoveryPlan":
+        from dataclasses import replace
+
+        next_state = state if isinstance(state, PlanState) else PlanState(str(state))
+        allowed = {
+            PlanState.DRAFT: {PlanState.PREPARED, PlanState.ABORTED, PlanState.FAILED},
+            PlanState.PREPARED: {PlanState.STAGED, PlanState.ABORTED, PlanState.FAILED},
+            PlanState.STAGED: {PlanState.COMMITTING, PlanState.ABORTED, PlanState.FAILED},
+            PlanState.COMMITTING: {PlanState.COMMITTED, PlanState.FAILED},
+            PlanState.COMMITTED: set(),
+            PlanState.ABORTED: set(),
+            PlanState.FAILED: set(),
+        }
+        if next_state not in allowed[self.state]:
+            raise ValueError(f"invalid plan transition: {self.state.value} -> {next_state.value}")
+        return replace(self, state=next_state)
 
     def as_dict(self) -> dict[str, Any]:
         return {

@@ -63,7 +63,7 @@ class Certificate:
             f"{item.name}: {item.reason}" if item.reason else item.name
             for item in self.failures
         )
-        raise RuntimeError(f"uncertified Fluid-RLC recovery plan: {details}")
+        raise RuntimeError(f"uncertified FluidFT recovery plan: {details}")
 
     def as_dict(self) -> dict[str, Any]:
         return {"ok": self.ok, "items": [item.as_dict() for item in self.items]}

@@ -1,2 +1,2 @@
-"""Fluid-RLC launchers."""
+"""FluidFT launchers."""
 

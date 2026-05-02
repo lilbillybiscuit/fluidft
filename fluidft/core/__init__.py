@@ -1,4 +1,4 @@
-"""Core Fluid-RLC state and certificate types."""
+"""Core FluidFT state and certificate types."""
 
 from fluidft.core.certificates import Certificate, CertificateItem
 from fluidft.core.state import *  # noqa: F403

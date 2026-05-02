@@ -1,2 +1,2 @@
-"""Fluid-RLC CLI package."""
+"""FluidFT CLI package."""
 

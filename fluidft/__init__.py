@@ -1,6 +1,6 @@
-"""Fluid-RLC / FluidFT public API.
+"""FluidFT public API.
 
-Fluid-RLC is a recovery-layout compiler for distributed ML. It is a
+FluidFT is a recovery-layout compiler for distributed ML. It is a
 control-plane library plus planner plus PyTorch backend, not a replacement
 training framework. The central object is ``LayoutState``: device graph,
 mesh/organization, parallelism realizations, state regions, ownership/sources,
@@ -33,10 +33,11 @@ from fluidft.api.policy import (
     RepairKind,
     Replayable,
 )
-from fluidft.api.session import FluidSession, session
+from fluidft.api.session import FluidSession, RecoveryRequested, session
 from fluidft.backend.pytorch import (
     DCPCheckpointManager,
     FluidDistributedSampler,
+    ProcessGroupManager,
     PyTorchBackendAdapter,
     WeightedDDPState,
     install_weighted_hook,
@@ -68,6 +69,10 @@ from fluidft.core.state import (
     ResourceEvent,
     SourceTable,
     Shard,
+    ShardIdentity,
+    ShardMap,
+    ShardTransfer,
+    ShardTransferPlan,
     StateRegion,
     StorageRef,
     TopologyGraph,
@@ -79,53 +84,22 @@ from fluidft.realization import (
     ContextParallel,
     DataParallel,
     ExpertParallel,
+    FSDPParallel,
+    HSDPParallel,
     PipelineParallel,
     TensorParallel,
+    TensorParallelRealization,
 )
-from fluidft.runtime import Coordinator, Heartbeat
+from fluidft.runtime import (
+    Coordinator,
+    ExecutedOp,
+    Heartbeat,
+    ManagedWorker,
+    RecoveryExecutionRecord,
+    RecoveryPlanExecutor,
+    WorkerAgent,
+)
 from fluidft.sim import fake_dp_cluster
-
-
-DataParallelRealization = DataParallel
-RecoveryCertificate = Certificate
-RecoveryObjective = ObjectiveWeights
-RuntimeState = LayoutState
-FaultEvent = ResourceEvent
-
-_LEGACY_ALIASES = {
-    "Axis": "fluidft.compute.objects",
-    "TypedDeviceMesh": "fluidft.compute.objects",
-    "Layout": "fluidft.compute.objects",
-    "Scope": "fluidft.compute.objects",
-    "Shrink": "fluidft.compute.transitions",
-    "Grow": "fluidft.compute.transitions",
-    "DropUnit": "fluidft.compute.transitions",
-    "Rebalance": "fluidft.compute.transitions",
-    "RepartitionStage": "fluidft.compute.transitions",
-    "Swap": "fluidft.compute.transitions",
-    "Bypass": "fluidft.compute.transitions",
-    "CheckpointFallback": "fluidft.compute.transitions",
-    "Policy": "fluidft.compute.policy",
-    "AxisPolicy": "fluidft.compute.policy",
-}
-
-
-def __getattr__(name: str):
-    if name in _LEGACY_ALIASES:
-        import importlib
-        import warnings
-
-        warnings.warn(
-            f"fluidft.{name} is a deprecated compatibility alias; use the Fluid-RLC "
-            "top-level policy/session/recover API for new code.",
-            DeprecationWarning,
-            stacklevel=2,
-        )
-        module = importlib.import_module(_LEGACY_ALIASES[name])
-        value = getattr(module, name)
-        globals()[name] = value
-        return value
-    raise AttributeError(name)
 
 
 __all__ = [
@@ -148,20 +122,22 @@ __all__ = [
     "CostEstimate",
     "DCPCheckpointManager",
     "DataParallel",
-    "DataParallelRealization",
     "Degraded",
     "Device",
     "DeviceState",
     "EventKind",
     "Exact",
     "ExpertParallel",
+    "ExecutedOp",
+    "FSDPParallel",
     "FallbackPolicy",
-    "FaultEvent",
     "FluidDistributedSampler",
     "FluidSession",
     "Heartbeat",
+    "HSDPParallel",
     "LatestCommittedCheckpoint",
     "LayoutState",
+    "ManagedWorker",
     "MeshSpec",
     "Minimize",
     "ObjectiveWeights",
@@ -175,16 +151,18 @@ __all__ = [
     "Preservation",
     "PreservationMode",
     "ProcessGroupRegistry",
+    "ProcessGroupManager",
     "ProcessGroupSpec",
     "PropagationMode",
     "PropagationPolicy",
     "PyTorchBackendAdapter",
     "RealizationSpec",
     "Recompute",
-    "RecoveryCertificate",
     "RecoveryDecision",
-    "RecoveryObjective",
+    "RecoveryExecutionRecord",
     "RecoveryPlan",
+    "RecoveryRequested",
+    "RecoveryPlanExecutor",
     "RecoveryPolicy",
     "RecoverySolver",
     "RecoverySource",
@@ -193,15 +171,20 @@ __all__ = [
     "RepairKind",
     "Replayable",
     "ResourceEvent",
-    "RuntimeState",
     "SourceTable",
     "Shard",
+    "ShardIdentity",
+    "ShardMap",
+    "ShardTransfer",
+    "ShardTransferPlan",
     "StateRegion",
     "StorageRef",
     "TensorParallel",
+    "TensorParallelRealization",
     "TopologyGraph",
     "TransitionIROp",
     "WeightedDDPState",
+    "WorkerAgent",
     "canonicalize_events",
     "fake_dp_cluster",
     "install_weighted_hook",

@@ -1,4 +1,4 @@
-"""User-facing Fluid-RLC policy model."""
+"""User-facing FluidFT policy model."""
 
 from __future__ import annotations
 
@@ -145,6 +145,8 @@ _ACTION_ALIASES = {
     "grow": RepairKind.ADMIT_UNIT.value,
     "grow_replica": RepairKind.ADMIT_UNIT.value,
     "reshard": RepairKind.RESHARD.value,
+    "tp_same_shape_swap": RepairKind.SWAP_SPARE.value,
+    "tp_reduced_shape_repair": RepairKind.RESHARD.value,
     "checkpoint": RepairKind.RESTORE_CHECKPOINT.value,
     "checkpoint_restore": RepairKind.RESTORE_CHECKPOINT.value,
     "restore_checkpoint": RepairKind.RESTORE_CHECKPOINT.value,

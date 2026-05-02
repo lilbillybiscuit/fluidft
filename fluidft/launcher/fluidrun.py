@@ -1,4 +1,4 @@
-"""Local Fluid-RLC launcher."""
+"""Local FluidFT launcher."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Core recoverable layout-state model for Fluid-RLC v0.1."""
+"""Core recoverable layout-state model for FluidFT v0.1."""
 
 from __future__ import annotations
 
@@ -199,17 +199,55 @@ class MeshSpec:
         return replace(self, axes=axes, device_ids=device_ids)
 
 
+ReplicaStatus = Literal["active", "degraded", "repairing", "dropped"]
+
+
+@dataclass(frozen=True)
+class ReplicaLayout:
+    """Per-DP-replica layout (`liverecovery.md` §5).
+
+    Carries the replica's local TP degree and rank list so heterogeneous
+    layouts (e.g. R0 at TP=4, R1 at TP=2) can be expressed first-class
+    on the same world.
+    """
+
+    replica_id: str
+    tp_degree: int
+    ranks: tuple[int, ...]
+    tp_group_id: str = ""
+    status: ReplicaStatus = "active"
+    work_weight: float = 1.0
+
+    def as_dict(self) -> dict[str, Any]:
+        return {
+            "replica_id": self.replica_id,
+            "tp_degree": int(self.tp_degree),
+            "ranks": list(self.ranks),
+            "tp_group_id": self.tp_group_id,
+            "status": self.status,
+            "work_weight": float(self.work_weight),
+        }
+
+
 @dataclass(frozen=True)
 class Organization:
     kind: Literal["rectangular_mesh", "piecewise_mesh", "role_graph"] = "rectangular_mesh"
     meshes: dict[str, MeshSpec] = field(default_factory=dict)
     role_graph: Any = None
+    replicas: dict[str, ReplicaLayout] = field(default_factory=dict)
 
     @property
     def primary_mesh(self) -> MeshSpec:
         if not self.meshes:
             raise ValueError("organization has no mesh")
         return next(iter(self.meshes.values()))
+
+    @property
+    def is_heterogeneous(self) -> bool:
+        if not self.replicas:
+            return False
+        sizes = {layout.tp_degree for layout in self.replicas.values() if layout.status != "dropped"}
+        return len(sizes) > 1
 
 
 @dataclass(frozen=True)
@@ -255,6 +293,201 @@ class StateRegion:
 
 
 @dataclass(frozen=True)
+class ShardIdentity:
+    """Stable logical identity for one materialized shard of a state region."""
+
+    logical_tensor_id: str
+    region_id: RegionId
+    fqn: str | None
+    global_shape: tuple[int, ...]
+    dtype: str | None
+    placement: tuple[str, ...] = ()
+    mesh_name: str = "train"
+    mesh_axis_names: tuple[str, ...] = ()
+    mesh_axis_types: tuple[str, ...] = ()
+    mesh_shape: tuple[int, ...] = ()
+    shard_offsets: tuple[int, ...] = ()
+    shard_shape: tuple[int, ...] = ()
+    owner_ranks: tuple[int, ...] = ()
+    version: int = 0
+    optimizer_slot_for: str | None = None
+
+    @property
+    def byte_size_estimate(self) -> int:
+        numel = reduce(mul, self.shard_shape, 1) if self.shard_shape else 0
+        return int(numel * _dtype_size_bytes(self.dtype))
+
+    def interval(self, dim: int = 0) -> tuple[int, int]:
+        if not self.shard_offsets or not self.shard_shape:
+            return (0, self.global_shape[dim] if self.global_shape else 0)
+        start = int(self.shard_offsets[dim])
+        return start, start + int(self.shard_shape[dim])
+
+    def as_dict(self) -> dict[str, Any]:
+        return {
+            "logical_tensor_id": self.logical_tensor_id,
+            "region_id": self.region_id,
+            "fqn": self.fqn,
+            "global_shape": list(self.global_shape),
+            "dtype": self.dtype,
+            "placement": list(self.placement),
+            "mesh_name": self.mesh_name,
+            "mesh_axis_names": list(self.mesh_axis_names),
+            "mesh_axis_types": list(self.mesh_axis_types),
+            "mesh_shape": list(self.mesh_shape),
+            "shard_offsets": list(self.shard_offsets),
+            "shard_shape": list(self.shard_shape),
+            "owner_ranks": list(self.owner_ranks),
+            "version": self.version,
+            "optimizer_slot_for": self.optimizer_slot_for,
+        }
+
+    @classmethod
+    def from_dict(cls, data: dict[str, Any]) -> "ShardIdentity":
+        return cls(
+            logical_tensor_id=str(data["logical_tensor_id"]),
+            region_id=str(data["region_id"]),
+            fqn=data.get("fqn"),
+            global_shape=tuple(int(v) for v in data.get("global_shape", ())),
+            dtype=data.get("dtype"),
+            placement=tuple(str(v) for v in data.get("placement", ())),
+            mesh_name=str(data.get("mesh_name", "train")),
+            mesh_axis_names=tuple(str(v) for v in data.get("mesh_axis_names", ())),
+            mesh_axis_types=tuple(str(v) for v in data.get("mesh_axis_types", ())),
+            mesh_shape=tuple(int(v) for v in data.get("mesh_shape", ())),
+            shard_offsets=tuple(int(v) for v in data.get("shard_offsets", ())),
+            shard_shape=tuple(int(v) for v in data.get("shard_shape", ())),
+            owner_ranks=tuple(int(v) for v in data.get("owner_ranks", ())),
+            version=int(data.get("version", 0)),
+            optimizer_slot_for=data.get("optimizer_slot_for"),
+        )
+
+
+@dataclass(frozen=True)
+class ShardTransfer:
+    target: ShardIdentity
+    sources: tuple[ShardIdentity, ...]
+    mode: Literal["local_reuse", "direct_transfer", "bridge_collective", "checkpoint_fallback"]
+    overlap_ranges: tuple[tuple[int, int], ...] = ()
+    reason: str = ""
+
+    def as_dict(self) -> dict[str, Any]:
+        return {
+            "target": self.target.as_dict(),
+            "sources": [source.as_dict() for source in self.sources],
+            "mode": self.mode,
+            "overlap_ranges": [list(item) for item in self.overlap_ranges],
+            "reason": self.reason,
+        }
+
+
+@dataclass(frozen=True)
+class ShardTransferPlan:
+    source_epoch: int
+    target_epoch: int
+    transfers: tuple[ShardTransfer, ...] = ()
+    fallback_required: bool = False
+
+    @property
+    def modes(self) -> tuple[str, ...]:
+        return tuple(dict.fromkeys(item.mode for item in self.transfers))
+
+    def as_dict(self) -> dict[str, Any]:
+        return {
+            "source_epoch": self.source_epoch,
+            "target_epoch": self.target_epoch,
+            "fallback_required": self.fallback_required,
+            "modes": list(self.modes),
+            "transfers": [item.as_dict() for item in self.transfers],
+        }
+
+
+@dataclass(frozen=True)
+class ShardMap:
+    epoch: int
+    shards: tuple[ShardIdentity, ...] = ()
+
+    def for_region(self, region_id: RegionId) -> tuple[ShardIdentity, ...]:
+        return tuple(item for item in self.shards if item.region_id == region_id)
+
+    def target_regions(self) -> tuple[RegionId, ...]:
+        return tuple(dict.fromkeys(item.region_id for item in self.shards))
+
+    def as_dict(self) -> dict[str, Any]:
+        return {"epoch": self.epoch, "shards": [item.as_dict() for item in self.shards]}
+
+    @classmethod
+    def from_dict(cls, data: dict[str, Any]) -> "ShardMap":
+        return cls(
+            epoch=int(data.get("epoch", 0)),
+            shards=tuple(ShardIdentity.from_dict(item) for item in data.get("shards", ())),
+        )
+
+    def plan_transfer_to(
+        self,
+        target: "ShardMap",
+        *,
+        failed_ranks: set[int] | frozenset[int] = frozenset(),
+        checkpoint_available: bool = False,
+    ) -> ShardTransferPlan:
+        failed = set(failed_ranks)
+        transfers: list[ShardTransfer] = []
+        fallback_required = False
+        for target_shard in target.shards:
+            candidates = tuple(
+                source
+                for source in self.for_region(target_shard.region_id)
+                if _interval_overlap(source.interval(), target_shard.interval()) is not None
+            )
+            live = tuple(
+                source
+                for source in candidates
+                if any(rank not in failed for rank in source.owner_ranks)
+            )
+            overlaps = tuple(
+                overlap
+                for source in live
+                for overlap in (_interval_overlap(source.interval(), target_shard.interval()),)
+                if overlap is not None
+            )
+            if not live:
+                fallback_required = True
+                transfers.append(
+                    ShardTransfer(
+                        target=target_shard,
+                        sources=candidates,
+                        mode="checkpoint_fallback",
+                        reason="no surviving source shard owner",
+                    )
+                )
+                continue
+            if any(set(source.owner_ranks) & set(target_shard.owner_ranks) - failed for source in live):
+                mode: Literal["local_reuse", "direct_transfer", "bridge_collective", "checkpoint_fallback"] = "local_reuse"
+            elif len(live) == 1:
+                mode = "direct_transfer"
+            else:
+                mode = "bridge_collective"
+            transfers.append(
+                ShardTransfer(
+                    target=target_shard,
+                    sources=live,
+                    mode=mode,
+                    overlap_ranges=overlaps,
+                )
+            )
+        if fallback_required and not checkpoint_available:
+            # Keep the transfer plan explicit. Certification decides whether a
+            # checkpoint fallback is legal for the current policy/state.
+            pass
+        return ShardTransferPlan(
+            source_epoch=self.epoch,
+            target_epoch=target.epoch,
+            transfers=tuple(transfers),
+            fallback_required=fallback_required,
+        )
+
+
+@dataclass(frozen=True)
 class StorageRef:
     kind: Literal["device", "cpu", "local_ssd", "remote_checkpoint", "peer", "recompute"]
     location: str
@@ -297,10 +530,11 @@ class SourceTable:
 class ProcessGroupSpec:
     id: str
     members: tuple[int, ...]
-    backend: Literal["nccl", "gloo", "ucc"] = "nccl"
+    backend: str = "nccl"
     purpose: str = "data"
     epoch: int = 0
     creation_order: int = 0
+    transport: Literal["auto", "c10d", "torchcomms"] = "auto"
 
 
 @dataclass(frozen=True)
@@ -363,6 +597,7 @@ class CheckpointRegistry:
 
 class EventKind(str, Enum):
     LOSS = "loss"
+    AXIS_LOSS = "axis_loss"
     NODE_LOSS = "node_loss"
     DEGRADE = "degrade"
     JOIN = "join"
@@ -386,9 +621,61 @@ class ResourceEvent:
         return cls(id=f"loss:{device_id}", kind=EventKind.LOSS, subject=device_id, payload=payload)
 
     @classmethod
+    def axis_loss(
+        cls,
+        axis: str,
+        axis_index: int,
+        *,
+        dp_index: int | None = None,
+        subject: DeviceId | str | None = None,
+        **payload: Any,
+    ) -> "ResourceEvent":
+        body = {"axis": axis, "axis_index": int(axis_index), **payload}
+        if dp_index is not None:
+            body["dp_index"] = int(dp_index)
+        event_subject = str(axis_index) if subject is None else subject
+        return cls(
+            id=f"axis_loss:{axis}:{axis_index}:dp:{dp_index}",
+            kind=EventKind.AXIS_LOSS,
+            subject=event_subject,
+            payload=body,
+        )
+
+    @classmethod
     def degrade(cls, device_id: DeviceId, alpha: float, **payload: Any) -> "ResourceEvent":
         body = {"alpha": float(alpha), **payload}
         return cls(id=f"degrade:{device_id}", kind=EventKind.DEGRADE, subject=device_id, payload=body)
+
+    @classmethod
+    def preempt(
+        cls,
+        device_id: DeviceId,
+        deadline_ms: float,
+        *,
+        observed_at: float | None = None,
+        **payload: Any,
+    ) -> "ResourceEvent":
+        """A scheduler-driven preempt with a deadline.
+
+        ``deadline_ms`` is the wall-clock window the scheduler has left
+        the rank before reclaiming it. The canonicalizer in
+        ``fluidft.planner.solver`` rewrites elapsed preempts to ``loss``
+        and stamps still-future ones with ``effective_deadline_ms`` so
+        realizations can prefer reshapes that finish in time.
+        """
+
+        import time
+
+        if observed_at is None:
+            observed_at = time.time()
+        body = {"deadline_ms": float(deadline_ms), "observed_at": float(observed_at), **payload}
+        return cls(
+            id=f"preempt:{device_id}",
+            kind=EventKind.PREEMPT,
+            subject=device_id,
+            observed_at=float(observed_at),
+            payload=body,
+        )
 
     @property
     def subjects(self) -> tuple[str, ...]:
@@ -407,6 +694,7 @@ class LayoutState:
     realizations: tuple[RealizationSpec, ...] = ()
     layout: Any = None
     regions: dict[RegionId, StateRegion] = field(default_factory=dict)
+    shard_maps: dict[RegionId, ShardMap] = field(default_factory=dict)
     ownership: OwnershipTable = field(default_factory=OwnershipTable)
     sources: SourceTable = field(default_factory=SourceTable)
     groups: ProcessGroupRegistry = field(default_factory=ProcessGroupRegistry)
@@ -423,6 +711,19 @@ class LayoutState:
     def active_devices(self) -> dict[DeviceId, Device]:
         return {k: d for k, d in self.devices.items() if d.active_like}
 
+    @property
+    def replicas(self) -> dict[str, ReplicaLayout]:
+        """Active replica layouts; lazily derived from the mesh if not set."""
+        if self.organization.replicas:
+            return self.organization.replicas
+        return derive_uniform_replicas(self.mesh)
+
+    def replica_for_rank(self, rank: int) -> ReplicaLayout | None:
+        for layout in self.replicas.values():
+            if rank in layout.ranks:
+                return layout
+        return None
+
     def mark_events(self, events: tuple[ResourceEvent, ...]) -> "LayoutState":
         devices = dict(self.devices)
         failed: set[str] = set()
@@ -430,11 +731,11 @@ class LayoutState:
         degraded: dict[str, float] = {}
         for event in events:
             kind = str(event.kind)
-            if kind.endswith("LOSS") or kind == EventKind.LOSS.value or kind == "loss":
+            if kind in {EventKind.LOSS.value, "loss", "EventKind.LOSS"}:
                 failed.update(event.subjects)
-            elif kind == EventKind.NODE_LOSS.value or kind == "node_loss":
+            elif kind in {EventKind.NODE_LOSS.value, "node_loss", "EventKind.NODE_LOSS"}:
                 node_failed.update(event.subjects)
-            elif kind == EventKind.DEGRADE.value or kind == "degrade":
+            elif kind in {EventKind.DEGRADE.value, "degrade", "EventKind.DEGRADE"}:
                 degraded[event.subjects[0]] = float(event.payload.get("alpha", 1.0))
         for device_id, device in list(devices.items()):
             if device_id in failed or device.node_id in node_failed:
@@ -446,6 +747,78 @@ class LayoutState:
                     degraded=Degraded(alpha=degraded[device_id]),
                 )
         return replace(self, devices=devices)
+
+
+def derive_uniform_replicas(mesh: MeshSpec) -> dict[str, ReplicaLayout]:
+    """Derive uniform per-replica layouts from a homogeneous DP×TP mesh."""
+    if "dp" not in mesh.axis_names:
+        return {}
+    if "tp" not in mesh.axis_names:
+        # treat each DP entry as a replica with TP=1
+        dp_index = mesh.axis_names.index("dp")
+        dp_size = mesh.shape[dp_index]
+        out: dict[str, ReplicaLayout] = {}
+        for dp_value in range(dp_size):
+            replica_id = f"R{dp_value}"
+            ranks = tuple(int(d) for d in mesh.device_ids if str(d).isdigit())
+            ranks = tuple(r for r in ranks if r // 1 == dp_value) if dp_size > 1 else ranks
+            out[replica_id] = ReplicaLayout(
+                replica_id=replica_id,
+                tp_degree=1,
+                ranks=ranks,
+                tp_group_id=f"tp:R{dp_value}",
+            )
+        return out
+    dp_index = mesh.axis_names.index("dp")
+    tp_index = mesh.axis_names.index("tp")
+    dp_size = mesh.shape[dp_index]
+    tp_size = mesh.shape[tp_index]
+    coords: dict[str, tuple[int, ...]] = {}
+    shape = mesh.shape
+    for linear_index, device_id in enumerate(mesh.device_ids):
+        remaining = linear_index
+        rev: list[int] = []
+        for size in reversed(shape):
+            rev.append(remaining % size)
+            remaining //= size
+        coords[str(device_id)] = tuple(reversed(rev))
+    out: dict[str, ReplicaLayout] = {}
+    for dp_value in range(dp_size):
+        ranks = tuple(
+            int(device_id)
+            for device_id, coord in sorted(coords.items(), key=lambda x: x[1])
+            if coord[dp_index] == dp_value and str(device_id).isdigit()
+        )
+        replica_id = f"R{dp_value}"
+        out[replica_id] = ReplicaLayout(
+            replica_id=replica_id,
+            tp_degree=int(tp_size),
+            ranks=ranks,
+            tp_group_id=f"tp:R{dp_value}",
+        )
+    _ = tp_index  # keep linter happy
+    return out
+
+
+def _interval_overlap(a: tuple[int, int], b: tuple[int, int]) -> tuple[int, int] | None:
+    start = max(int(a[0]), int(b[0]))
+    end = min(int(a[1]), int(b[1]))
+    if start >= end:
+        return None
+    return start, end
+
+
+def _dtype_size_bytes(dtype: str | None) -> int:
+    if not dtype:
+        return 4
+    value = str(dtype).lower()
+    if any(token in value for token in ("float64", "double", "int64", "long")):
+        return 8
+    if any(token in value for token in ("float16", "bfloat16", "half", "int16", "short")):
+        return 2
+    if any(token in value for token in ("int8", "uint8", "bool")):
+        return 1
+    return 4
 
 
 def simple_dp_state(
@@ -523,14 +896,21 @@ __all__ = [
     "RealizationSpec",
     "RecoverySource",
     "Replicate",
+    "ReplicaLayout",
+    "ReplicaStatus",
     "RegionId",
     "RegionKind",
     "ResourceEvent",
+    "ShardIdentity",
+    "ShardMap",
+    "ShardTransfer",
+    "ShardTransferPlan",
     "SourceTable",
     "Shard",
     "StateRegion",
     "StorageRef",
     "TopologyGraph",
     "UnitId",
+    "derive_uniform_replicas",
     "simple_dp_state",
 ]

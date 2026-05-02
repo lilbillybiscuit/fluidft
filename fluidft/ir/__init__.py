@@ -1,4 +1,4 @@
-"""Fluid-RLC transition IR."""
+"""FluidFT transition IR."""
 
 from fluidft.ir.ops import CostEstimate, OpKind, PlanState, RecoveryPlan, TransitionIROp
 

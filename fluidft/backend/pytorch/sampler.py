@@ -1,4 +1,4 @@
-"""Variable-work distributed sampler for Fluid-RLC."""
+"""Variable-work distributed sampler for FluidFT."""
 
 from __future__ import annotations
 

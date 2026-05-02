@@ -1,4 +1,4 @@
-"""PyTorch DDP weighted aggregation hook for Fluid-RLC."""
+"""PyTorch DDP weighted aggregation hook for FluidFT."""
 
 from __future__ import annotations
 
@@ -11,11 +11,13 @@ class WeightedDDPState:
     process_group: Any = None
     rank_to_weight: dict[int, float] = field(default_factory=dict)
     local_rank: int | None = None
+    group_ranks: tuple[int, ...] = ()
     version: int = 0
 
     @property
     def total_weight(self) -> float:
-        return sum(max(0.0, float(v)) for v in self.rank_to_weight.values())
+        ranks = self.group_ranks or tuple(self.rank_to_weight)
+        return sum(max(0.0, float(self.rank_to_weight.get(rank, 1.0))) for rank in ranks)
 
     @property
     def local_weight(self) -> float:
@@ -37,7 +39,11 @@ class WeightedDDPState:
             self.version = int(version)
 
     def set_rank_weights(self, weights: dict[int, float], version: int | None = None) -> None:
-        self.rank_to_weight = {int(k): float(v) for k, v in weights.items()}
+        normalized = {int(k): float(v) for k, v in weights.items()}
+        if self.group_ranks:
+            for rank in self.group_ranks:
+                normalized.setdefault(int(rank), 1.0)
+        self.rank_to_weight = normalized
         if version is not None:
             self.version = int(version)
 
@@ -45,12 +51,14 @@ class WeightedDDPState:
         return {
             "rank_to_weight": dict(self.rank_to_weight),
             "local_rank": self.local_rank,
+            "group_ranks": list(self.group_ranks),
             "version": self.version,
         }
 
     def load_state_dict(self, state: dict[str, Any]) -> None:
         self.rank_to_weight = {int(k): float(v) for k, v in state.get("rank_to_weight", {}).items()}
         self.local_rank = state.get("local_rank")
+        self.group_ranks = tuple(int(v) for v in state.get("group_ranks", ()))
         self.version = int(state.get("version", 0))
 
 
@@ -83,4 +91,25 @@ def install_weighted_hook(ddp_module, state: WeightedDDPState) -> WeightedDDPSta
     return state
 
 
-__all__ = ["WeightedDDPState", "install_weighted_hook", "weighted_allreduce_hook"]
+# Sentinel for the heterogeneous-DP gradient reducer integration.
+#
+# When ``True``, ``PyTorchBackendAdapter.backend_features()`` advertises
+# ``logical_reducer``, which lets the planner emit ``tp_reduced_shape_repair``
+# candidates that produce a heterogeneous-TP DP mesh (one replica at a
+# smaller TP degree than its peers). Setting this flag *requires* a DDP
+# comm hook that delegates per-bucket gradient reduction to
+# ``LogicalIntervalReducer.reduce_grad`` — otherwise gradients are silently
+# mis-reduced across the heterogeneous mesh.
+#
+# Today the reducer math (``backend/pytorch/reducer.py``) is implemented
+# and unit-tested but the DDP hot-path integration is not landed. The
+# flag stays False until a hook delegates to ``LogicalIntervalReducer``.
+_HETEROGENEOUS_REDUCER_HOOK_INSTALLED: bool = False
+
+
+__all__ = [
+    "WeightedDDPState",
+    "install_weighted_hook",
+    "weighted_allreduce_hook",
+    "_HETEROGENEOUS_REDUCER_HOOK_INSTALLED",
+]

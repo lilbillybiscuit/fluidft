@@ -1,4 +1,4 @@
-"""Command line client for Fluid-RLC coordinator."""
+"""Command line client for FluidFT coordinator."""
 
 from __future__ import annotations
 
@@ -31,6 +31,13 @@ def main(argv: list[str] | None = None) -> None:
     sub.add_parser("layout")
     sub.add_parser("checkpoints")
 
+    planner = sub.add_parser("planner")
+    planner_sub = planner.add_subparsers(dest="planner_cmd", required=True)
+    simulate = planner_sub.add_parser("simulate")
+    simulate.add_argument("--layout", default=None, help="optional JSON/YAML layout scenario")
+    simulate.add_argument("--events", default=None, help="optional JSON/YAML event scenario")
+    simulate.add_argument("--out-dir", default=None, help="write JSON/CSV artifacts to this directory")
+
     inject = sub.add_parser("inject")
     inject_sub = inject.add_subparsers(dest="inject_cmd", required=True)
     loss = inject_sub.add_parser("loss")
@@ -56,6 +63,21 @@ def main(argv: list[str] | None = None) -> None:
     lifecycle.add_argument("--rank", type=int, default=None)
 
     args = parser.parse_args(argv)
+    if args.cmd == "planner" and args.planner_cmd == "simulate":
+        from fluidft.sim import scenario_from_files, simulate_scenarios, write_artifacts
+
+        if args.layout or args.events:
+            if not (args.layout and args.events):
+                raise SystemExit("--layout and --events must be provided together")
+            results = simulate_scenarios([scenario_from_files(args.layout, args.events)])
+        else:
+            results = simulate_scenarios()
+        payload = {"scenarios": results}
+        if args.out_dir:
+            payload["artifacts"] = write_artifacts(results, args.out_dir)
+        print(json.dumps(payload, indent=2, sort_keys=True))
+        return
+
     base = args.url.rstrip("/")
     if args.cmd in {"status", "devices", "layout", "checkpoints"}:
         payload = _json_request("GET", f"{base}/v1/jobs/{args.job}/state")
