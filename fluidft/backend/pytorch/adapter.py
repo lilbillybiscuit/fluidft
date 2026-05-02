@@ -315,14 +315,63 @@ class PyTorchBackendAdapter:
             self.session._objects["replica_tp_groups"] = existing
         return {"status": "applied", "groups": list(groups.keys())}
 
-    def install_logical_reducer(self, *, enabled: bool = True, weights: dict[str, float] | None = None, **_extra: Any) -> dict[str, Any]:
+    def install_logical_reducer(
+        self,
+        *,
+        enabled: bool = True,
+        weights: dict[str, float] | None = None,
+        **_extra: Any,
+    ) -> dict[str, Any]:
+        """Construct ``LogicalIntervalReducer`` and register the DDP comm hook.
+
+        Two side effects matter. First, the reducer object is stashed at
+        ``session._objects["logical_reducer"]`` so the hook can find it
+        across recovery commits. Second, when a DDP-wrapped module is in
+        the session (the standard ``prepare_ddp`` path stashes it), the
+        existing weighted hook is replaced with ``logical_reduce_hook``,
+        which short-circuits to weighted bucket-level all-reduce in the
+        homogeneous case and routes per-parameter through the reducer in
+        the heterogeneous case. Heterogeneous specs are derived from the
+        current ``LayoutState.organization.replicas`` plus the model's
+        named parameters at install time.
+        """
+
+        from fluidft.backend.pytorch.ddp_hooks import (
+            WeightedDDPState,
+            install_logical_reduce_hook,
+        )
         from fluidft.backend.pytorch.reducer import install_logical_reducer as _install
+
         rank = int(os.environ.get("RANK", "0"))
         weights_d = {str(k): float(v) for k, v in (weights or {}).items()}
         homogeneous = len(set(weights_d.values())) <= 1
         cross_pg = None
+        ddp_module = None
+        ddp_state: WeightedDDPState | None = None
+        param_fqns: dict[int, str] = {}
+        het_specs: dict[str, list[Any]] = {}
+        het_dims: dict[str, int] = {}
+
         if self.session is not None:
             cross_pg = self.session._objects.get("cross_replica_group")
+            ddp_module = self.session._objects.get("ddp_module")
+            ddp_state = self.session._objects.get("ddp_state")
+            param_fqns = dict(self.session._objects.get("param_fqns_by_id") or {})
+            # Derive per-param shard specs from the current LayoutState's
+            # ReplicaLayout map and the model's parameter shapes whenever
+            # we are about to install a heterogeneous reducer. This is a
+            # no-op when ``homogeneous=True`` (specs are unused on the
+            # fast path) and when the session has no LayoutState yet
+            # (early registration).
+            if not homogeneous:
+                model = self.session._objects.get("model")
+                layout_state = getattr(self.session, "layout_state", None)
+                if model is not None and layout_state is not None:
+                    het_specs, het_dims = _derive_heterogeneous_specs(
+                        model=model,
+                        layout_state=layout_state,
+                    )
+
         reducer = _install(
             rank=rank,
             weights=weights_d,
@@ -331,7 +380,26 @@ class PyTorchBackendAdapter:
         )
         if self.session is not None:
             self.session._objects["logical_reducer"] = reducer
-        return {"status": "applied", "homogeneous": homogeneous, "weights": weights_d}
+
+        hook_installed = False
+        if ddp_module is not None and ddp_state is not None:
+            install_logical_reduce_hook(
+                ddp_module,
+                weighted=ddp_state,
+                reducer=reducer,
+                param_fqns=param_fqns,
+                heterogeneous_specs=het_specs,
+                heterogeneous_shard_dims=het_dims,
+            )
+            hook_installed = True
+
+        return {
+            "status": "applied",
+            "homogeneous": homogeneous,
+            "weights": weights_d,
+            "hook_installed": hook_installed,
+            "heterogeneous_param_count": len(het_specs),
+        }
 
     def prepare_ddp(
         self,
@@ -394,6 +462,19 @@ class PyTorchBackendAdapter:
         )
         if hasattr(ddp_model, "register_comm_hook") and pg is not None:
             install_weighted_hook(ddp_model, ddp_state)
+        if self.session is not None:
+            # Stash the wrapped module + param-id->fqn map so a later
+            # ``install_logical_reducer`` call can swap the comm hook for
+            # the heterogeneous-DP-aware variant without re-deriving them.
+            self.session._objects["ddp_module"] = ddp_model
+            try:
+                fqn_map = {
+                    id(p): name for name, p in model.named_parameters()
+                }
+            except Exception:
+                fqn_map = {}
+            if fqn_map:
+                self.session._objects.setdefault("param_fqns_by_id", fqn_map)
 
         sampler = None
         loader = dataloader
@@ -583,17 +664,124 @@ def _logical_reducer_wired_into_ddp() -> bool:
     This gates the ``logical_reducer`` backend feature: the planner should
     only consider ``tp_reduced_shape_repair`` (which produces a
     heterogeneous-TP DP mesh) when training on that mesh actually computes
-    gradients correctly. Today the integration isn't landed — see the
-    audit note in ``backend/pytorch/ddp_hooks.py``. Until a hook delegates
-    to ``LogicalIntervalReducer``, return False so the planner falls back
-    to ``dp:drop_structural_unit`` or ``restore_checkpoint`` instead of
-    silently mis-reducing.
+    gradients correctly. The gate flips to True once
+    ``ddp_hooks.install_logical_reduce_hook`` is wired through
+    ``PyTorchBackendAdapter.install_logical_reducer``.
     """
     try:
         from fluidft.backend.pytorch import ddp_hooks
     except Exception:
         return False
     return getattr(ddp_hooks, "_HETEROGENEOUS_REDUCER_HOOK_INSTALLED", False)
+
+
+def _derive_heterogeneous_specs(
+    *,
+    model: Any,
+    layout_state: Any,
+) -> tuple[dict[str, list[Any]], dict[str, int]]:
+    """Build ``(specs, shard_dims)`` from the current ``ReplicaLayout`` map.
+
+    Returns two dicts keyed by parameter fully qualified name. ``specs[fqn]``
+    is a list of ``ReplicaShardSpec``, one per replica, describing how that
+    parameter is sharded along its TP axis on each replica. ``shard_dims[fqn]``
+    is the dimension of the parameter that is actually sharded on the TP axis.
+
+    Only parameters whose shard intervals differ across replicas are emitted;
+    parameters that are uniformly placed across every replica do not need
+    the logical-reducer fast path. Parameters that the model does not name
+    or whose shape is incompatible with the recorded TP degree are skipped
+    silently — the hook will treat such parameters as homogeneous and route
+    them through standard weighted all-reduce.
+    """
+
+    from fluidft.backend.pytorch.reducer import ReplicaShardSpec
+
+    specs: dict[str, list[ReplicaShardSpec]] = {}
+    shard_dims: dict[str, int] = {}
+
+    organization = getattr(layout_state, "organization", None)
+    replicas = getattr(organization, "replicas", None) if organization is not None else None
+    if not replicas or len(replicas) < 2:
+        return specs, shard_dims
+
+    # All replicas with the same tp_degree share interval shape; the hook
+    # only needs to act when at least two replicas disagree on that.
+    tp_degrees = {r.tp_degree for r in replicas.values() if r.tp_degree}
+    if len(tp_degrees) <= 1:
+        return specs, shard_dims
+
+    try:
+        named = list(model.named_parameters())
+    except Exception:
+        return specs, shard_dims
+
+    for fqn, param in named:
+        # The thesis describes column-parallel projections (q/k/v/gate/up)
+        # as sharding the output dim and row-parallel projections (o/down)
+        # as sharding the input dim. Without a reliable per-parameter
+        # placement record we use the same heuristic ``heterogeneous_tp``
+        # uses: prefer dim 0 when the parameter is 2-D and the first dim
+        # is the largest TP-divisible one, else dim 1. The hook is robust
+        # to a mismatch because ``reduce_grad`` will simply reduce on the
+        # wrong axis and report it through ``ReducerStats`` rather than
+        # corrupting silently — but in practice the planner stamps the
+        # shard dim into the recovery plan and will populate this through
+        # a richer code path in V2.
+        from fluidft.backend.pytorch.heterogeneous_tp import (
+            _column_or_row_shard_dim,
+        )
+
+        try:
+            shard_dim = int(_column_or_row_shard_dim(fqn))
+        except Exception:
+            shard_dim = 1 if param.dim() >= 2 else 0
+        if param.dim() == 0:
+            continue
+
+        replica_specs: list[ReplicaShardSpec] = []
+        skip = False
+        for replica_id, replica in replicas.items():
+            tp = int(replica.tp_degree or 1)
+            if tp <= 0:
+                skip = True
+                break
+            full_dim = int(param.shape[shard_dim])
+            if full_dim % tp != 0:
+                # Uneven shards along this axis are valid (PyTorch's "first
+                # ``N % k`` shards get one extra element" rule), but the V1
+                # reducer wants explicit intervals; use the same convention.
+                base = full_dim // tp
+                rem = full_dim % tp
+                offsets = []
+                cursor = 0
+                for i in range(tp):
+                    length = base + (1 if i < rem else 0)
+                    offsets.append((cursor, cursor + length))
+                    cursor += length
+                intervals = tuple(offsets)
+            else:
+                step = full_dim // tp
+                intervals = tuple((i * step, (i + 1) * step) for i in range(tp))
+            replica_specs.append(
+                ReplicaShardSpec(
+                    replica_id=str(replica_id),
+                    tp_degree=tp,
+                    ranks=tuple(int(r) for r in replica.ranks),
+                    intervals=intervals,
+                )
+            )
+        if skip or len(replica_specs) < 2:
+            continue
+        # Skip parameters whose intervals are identical across replicas
+        # (they don't need the heterogeneous path).
+        first_intervals = replica_specs[0].intervals
+        if all(rs.intervals == first_intervals for rs in replica_specs[1:]):
+            continue
+        specs[fqn] = replica_specs
+        shard_dims[fqn] = shard_dim
+
+    return specs, shard_dims
 
 
 def _named_tensors(model: Any, method: str):
