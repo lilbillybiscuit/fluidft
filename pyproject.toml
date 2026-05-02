@@ -10,6 +10,14 @@ readme = "README.md"
 requires-python = ">=3.10"
 authors = [{name = "Bill Qian"}]
 license = {text = "MIT"}
+# Torch is intentionally pinned loosely here: the planner, certificate, IR,
+# realization, and matrix harness all run against any torch >= 2.4 (and most
+# of the test suite imports no torch at all). The hardware experiments and
+# the in-process abort path require the vendored FluidFT fork at
+# ``vendor/pytorch/`` (torch 2.13.0a0 with three additive patches; see
+# ``patches/README.md`` and Section 6.5 of the thesis). Install the fork in
+# editable mode from that subdirectory; the wider pip dependency below is
+# only what the planner-only path needs.
 dependencies = [
     "torch>=2.4",
     "numpy>=1.24",

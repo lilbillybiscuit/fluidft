@@ -4,14 +4,25 @@ This directory holds the targeted modifications to upstream PyTorch that the
 performance evaluation in the thesis relies on. Each patch is small and
 isolated, applied against a pinned upstream commit.
 
+## Canonical baseline: vendored fork at `torch==2.13.0a0+git1f19af4`
+
+The thesis numbers and CI both run against the vendored PyTorch tree at
+`vendor/pytorch/`, which carries all three patches pre-applied to
+`torch==2.13.0a0+git1f19af4`. Building from `vendor/pytorch/` is the
+supported path for reproducing the hardware experiments. The standalone
+diffs in this directory are the same patches re-formatted against
+`torch==2.11.0+cu130` for users who are pinned to an older release-channel
+PyTorch and want to apply them by hand; expect to rebase if your wheel is
+on a different version.
+
 ## Inventory and status
 
 | ID | What | Rationale | Status |
 |---|---|---|---|
-| 0001 | `DeviceMesh.mesh_dim_types` | First-class axis type metadata on the upstream object so the planner doesn't carry a side dict. | **Applied** (in-place to installed `torch==2.11.0+cu130`) |
-| 0002 | Cross-mesh `DTensor.redistribute` (shrink **and** grow subcases) | Remove the `NotImplementedError` at `torch/distributed/tensor/_redistribute.py:1462` and route to `_fluidft_cross_mesh_redistribute`. That helper handles two subcases: (a) **shrink** -- `target_mesh.ranks ⊆ current_mesh.ranks` -- via one allgather on the source mesh + a local slice on the target mesh, the canonical post-`Shrink` path; (b) **grow** -- `target_mesh.ranks ⊄ current_mesh.ranks` -- via `_fluidft_grow_redistribute`, which expects a bridge process group spanning `source ∪ target` and a publisher rank, then runs allgather-on-source + broadcast-on-bridge + slice-on-target. The bridge PG is supplied by `fluidft.ops.bridge_pg` through a module-level provider hook. | **Applied** (in-place to installed `torch==2.11.0+cu130`) |
-| 0003 | NCCL abort-and-continue API anchor | Adds the FluidFT force-shutdown hook used after NCCL reports a hard peer failure. The Python runtime calls this before survivor-only Gloo/NCCL rebuild. Full bounded NCCL watchdog teardown still requires rebuilding the vendored fork with the C++ side of this patch. | **Applied in vendor tree / rebuild required for wheel** |
-| 0004 | Dynamic pipeline stage repartitioning | Add `redistribute_stages(new_assignment, source_state)` to `torch.distributed.pipelining` for in-place layer movement and schedule rebuild. Without this, Staged Shrink degrades to checkpoint-roundtrip (minutes). | **Pending** (P4) |
+| 0001 | `DeviceMesh.mesh_dim_types` | First-class axis type metadata on the upstream object so the planner doesn't carry a side dict. | **Applied** (vendor/pytorch/, `torch==2.13.0a0`); standalone diff targets `torch==2.11.0+cu130` |
+| 0002 | Cross-mesh `DTensor.redistribute` (shrink **and** grow subcases) | Remove the `NotImplementedError` at `torch/distributed/tensor/_redistribute.py:1462` and route to `_fluidft_cross_mesh_redistribute`. That helper handles two subcases: (a) **shrink** -- `target_mesh.ranks ⊆ current_mesh.ranks` -- via one allgather on the source mesh + a local slice on the target mesh, the canonical post-`Shrink` path; (b) **grow** -- `target_mesh.ranks ⊄ current_mesh.ranks` -- via `_fluidft_grow_redistribute`, which expects a bridge process group spanning `source ∪ target` and a publisher rank, then runs allgather-on-source + broadcast-on-bridge + slice-on-target. The bridge PG is supplied by `fluidft.ops.bridge_pg` through a module-level provider hook. | **Applied** (vendor/pytorch/, `torch==2.13.0a0`); standalone diff targets `torch==2.11.0+cu130` |
+| 0003 | NCCL abort-and-continue hooks (C++ + Python) | Adds the thread-safe registry in `torch/csrc/distributed/c10d/fluidft_recovery.{h,cpp}`, calls into it from `ProcessGroupNCCL::WorkNCCL::wait` and the DDP reducer, and exposes `set_exception_callback` / `set_reducer_bucket_callback` / `set_bridge_pg_provider` / `force_shutdown_process_group` under `torch.distributed._fluidft`. This is what the FluidFT `AbortMonitor` calls into to interrupt a stuck NCCL collective on peer death. | **Applied** (vendor/pytorch/, `torch==2.13.0a0`); requires a from-source build for the C++ side |
+| 0004 | Dynamic pipeline stage repartitioning | Add `redistribute_stages(new_assignment, source_state)` to `torch.distributed.pipelining` for in-place layer movement and schedule rebuild. Without this, Staged Shrink lowers to checkpoint round-trip (minutes); the executor delegates around the missing primitive via FluidFT's own `PipelineRuntime`. | **Pending** |
 
 ## Why we don't fork what already exists
 
@@ -25,13 +36,24 @@ The patches we **do** carry are real upstream gaps — features that genuinely
 do not exist in stock PyTorch and that the grammar's quoted recovery latencies
 cannot achieve without them.
 
-## Pinned commit
+## Reproducing the thesis results: use the vendored fork
 
-We target `torch==2.11.0+cu130` from PyPI as the baseline. Patches are
-expected to apply cleanly against the corresponding upstream tag. If you need
-a different baseline, expect to manually rebase the diffs.
+The hardware experiments in Chapter 5 (the SIGKILL recovery trace, the
+inline cross-mesh recovery sweep, the arrangement matrix, the DP-peer
+recovery sweep) all use the vendored PyTorch fork at `vendor/pytorch/`,
+which is `torch==2.13.0a0+git1f19af4` with all three patches pre-applied.
+That fork must be built from source (CUDA build) for the C++ side of
+patch 0003 to take effect; the build instructions are in `vendor/README.md`.
 
-## Apply
+The planner-only experiments (capacity cliff, state availability,
+matrix harness, 100k-rank scale simulation) and the unit/property test
+suites are torch-version-agnostic and run against any release-channel
+PyTorch wheel ≥ 2.4.
+
+## Applying the standalone diffs to a different baseline
+
+If you are pinned to a different upstream PyTorch and want to apply the
+patches by hand:
 
 ```bash
 cd /path/to/your/pytorch
@@ -41,9 +63,9 @@ done
 # Then rebuild from source. See https://github.com/pytorch/pytorch#from-source
 ```
 
-The current patch files in this directory are placeholders; they will be
-filled in as each forked feature lands (P2 / P3 / P4 in the implementation
-plan).
+Expect to rebase the diffs if you are not on `torch==2.11.0+cu130`. Patch
+0003 is C++-and-pybind heavy and will only take effect after a full
+from-source rebuild of `torch._C` and `libtorch_cpu`.
 
 ## Empirical note on `ncclCommSplit` (April 2026)
 
