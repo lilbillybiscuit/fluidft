@@ -5,6 +5,15 @@ __pycache__/
 *.egg-info/
 .ipynb_checkpoints/
 *.tfevents.*
+.venv/
+
+# transient experiment scratch (HF cache, raw bench logs, multi-GB checkpoint files)
+scratch/
+tests/fluidft_seam/results/*.bak.*
+runs/bench_3way/*/nvrx/ckpt.pt
+runs/bench_3way/*/fluidft/ckpt.pt
+runs/bench_3way/*/torchft/ckpt.pt
+*.ckpt.pt
 
 # vendored upstream forks: ignore build artifacts, venvs, caches
 vendor/pytorch/.venv/
